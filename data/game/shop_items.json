@@ -3363,7 +3363,7 @@
     }
    },
    "DebuffDuration": {
-    "value": 8.0,
+    "value": 7.0,
     "label": "Debuff Duration",
     "postfix": "s",
     "scale": {
@@ -5695,7 +5695,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 45.0,
+    "value": 52.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -5950,7 +5950,7 @@
     "scale": {
      "class_name": "scale_function_healing_spirit_scale",
      "subclass_name": "TotalHealthRegen_scale_function",
-     "stat_scale": 1.1
+     "stat_scale": 1.25
     }
    },
    "RegenDuration": {
@@ -6705,7 +6705,7 @@
   "description": {},
   "properties": {
    "AbilityCooldown": {
-    "value": 90.0,
+    "value": 105.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -8222,7 +8222,7 @@
   "is_active": false,
   "components": [],
   "description": {
-   "desc": "Block the next debuff that would apply movement lock, Stun, Chained, Immobilize, or Sleep and become Unstoppable. Also gain a Barrier and bonus move speed"
+   "desc": "Block the next debuff that would apply movement lock, Stun, Chained, Immobilize, Sleep, or Fear and become Unstoppable. Also gain a Barrier and bonus move speed"
   },
   "properties": {
    "AbilityCooldown": {
@@ -10697,7 +10697,7 @@
      "class_name": "scale_function_single_stat",
      "subclass_name": "SecondaryDamage_scale_function",
      "specific_stat_scale_type": "ELevelUpBoons",
-     "stat_scale": 1.24
+     "stat_scale": 1.12
     }
    }
   },
@@ -11284,7 +11284,7 @@
     "provided_property_type": "MODIFIER_VALUE_BONUS_BULLET_DAMAGE_LONG_RANGE_MIN_RANGE"
    },
    "BonusAttackRangePercent": {
-    "value": 20.0,
+    "value": 18.0,
     "label": "Weapon Fall-off Range",
     "postfix": "%",
     "provided_property_type": "MODIFIER_VALUE_BONUS_ATTACK_RANGE_PERCENT"
@@ -11763,7 +11763,7 @@
     }
    },
    "DamagePerChain": {
-    "value": 43.0,
+    "value": 37.0,
     "label": "Shock Damage",
     "scale": {
      "class_name": "scale_function_tech_damage",
@@ -11773,7 +11773,7 @@
     }
    },
    "BonusPerChain": {
-    "value": 43.0,
+    "value": 37.0,
     "label": "Damage on Jump",
     "scale": {
      "class_name": "scale_function_tech_damage",

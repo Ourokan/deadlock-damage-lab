@@ -4,198 +4,198 @@
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 17.9 | 19.6 | +0% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Bullet Resist Shredder, Restorative Shot | Extra Regen | Extra Health |
-| 10k | 10% | 17.9 | 19.6 | +0% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Bullet Resist Shredder, Restorative Shot | Extra Regen | Extra Health |
-| 10k | 25% | 17.9 | 19.6 | +0% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Bullet Resist Shredder, Restorative Shot | Extra Regen | Extra Health |
-| 18k | 0% | 20.3 | 31.1 | +18% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Bullet Resist Shredder, Restorative Shot | Extra Regen, Warp Stone | Spirit Resilience, Enchanter's Emblem |
-| 18k | 10% | 20.3 | 31.1 | +18% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Bullet Resist Shredder, Restorative Shot | Extra Regen, Warp Stone | Spirit Resilience, Enchanter's Emblem |
-| 18k | 25% | 20.3 | 31.1 | +18% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Bullet Resist Shredder, Restorative Shot | Extra Regen, Warp Stone | Spirit Resilience, Enchanter's Emblem |
-| 27k | 0% | 35.9 | 41.7 | +1% | Melee Charge, Stalker, Close Quarters, Hunter's Aura, Bullet Resist Shredder, Warp Stone | Battle Vest, Superior Duration, Restorative Shot | Healing Booster, Spirit Snatch, Rebuttal |
-| 27k | 10% | 35.9 | 42.0 | -7% | Melee Charge, Stalker, Close Quarters, Hunter's Aura, Bullet Resist Shredder, Warp Stone | Battle Vest, Superior Duration | Fury Trance, Suppressor |
-| 27k | 25% | 35.9 | 42.4 | -11% | Melee Charge, Stalker, Close Quarters, Hunter's Aura, Bullet Resist Shredder, Warp Stone | Battle Vest, Superior Duration, Restorative Shot | Fury Trance, Suppressor, Rusted Barrel |
-| 37k | 0% | 29.3 | 36.3 | +10% | Melee Charge, Stalker, Lifestrike, Close Quarters, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker | Healing Booster, Spirit Snatch |
-| 37k | 10% | 29.3 | 36.3 | +10% | Melee Charge, Stalker, Lifestrike, Close Quarters, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker | Healing Booster, Spirit Snatch |
-| 37k | 25% | 29.3 | 36.3 | +10% | Melee Charge, Stalker, Lifestrike, Close Quarters, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker | Healing Booster, Spirit Snatch |
-| 50k | 0% | 30.7 | 41.0 | +2% | Stalker, Crushing Fists, Lifestrike, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Close Quarters, Berserker, Plated Armor | Fury Trance, Spellbreaker, Healing Booster |
-| 50k | 10% | 30.7 | 41.0 | +2% | Stalker, Crushing Fists, Lifestrike, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Close Quarters, Berserker, Plated Armor | Fury Trance, Spellbreaker, Healing Booster |
-| 50k | 25% | 30.7 | 41.0 | +2% | Stalker, Crushing Fists, Lifestrike, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Close Quarters, Berserker, Plated Armor | Fury Trance, Spellbreaker, Healing Booster |
+| 10k | 0% | 18.1 | 23.5 | +11% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Extra Regen, Bullet Resist Shredder | Extra Health, Enchanter's Emblem |
+| 10k | 10% | 18.1 | 24.4 | -5% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Melee Lifesteal (upgraded to Lifestrike), Extra Regen, Bullet Resist Shredder | Lifestrike |
+| 10k | 25% | 18.1 | 24.4 | -5% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Melee Lifesteal (upgraded to Lifestrike), Extra Regen, Bullet Resist Shredder | Lifestrike |
+| 18k | 0% | 21.7 | 23.8 | +8% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Bullet Resist Shredder, Warp Stone, Restorative Shot | Battle Vest | Enchanter's Emblem |
+| 18k | 10% | 21.7 | 23.8 | +8% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Bullet Resist Shredder, Warp Stone, Restorative Shot | Battle Vest | Enchanter's Emblem |
+| 18k | 25% | 21.7 | 23.8 | +8% | Melee Charge, Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Bullet Resist Shredder, Warp Stone, Restorative Shot | Battle Vest | Enchanter's Emblem |
+| 27k | 0% | 22.3 | 42.9 | +8% | Melee Charge, Stalker, Close Quarters, Hunter's Aura, Bullet Resist Shredder, Warp Stone | Battle Vest, Phantom Strike | Lifestrike, Suppressor, Healing Booster, Enchanter's Emblem |
+| 27k | 10% | 22.3 | 42.9 | +8% | Melee Charge, Stalker, Close Quarters, Hunter's Aura, Bullet Resist Shredder, Warp Stone | Battle Vest, Phantom Strike | Lifestrike, Suppressor, Healing Booster, Enchanter's Emblem |
+| 27k | 25% | 22.3 | 42.9 | +8% | Melee Charge, Stalker, Close Quarters, Hunter's Aura, Bullet Resist Shredder, Warp Stone | Battle Vest, Phantom Strike | Lifestrike, Suppressor, Healing Booster, Enchanter's Emblem |
+| 37k | 0% | 31.1 | 37.0 | +10% | Melee Charge, Stalker, Close Quarters, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker | Healing Booster, Spirit Snatch |
+| 37k | 10% | 31.1 | 37.0 | +10% | Melee Charge, Stalker, Close Quarters, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker | Healing Booster, Spirit Snatch |
+| 37k | 25% | 31.1 | 37.0 | +10% | Melee Charge, Stalker, Close Quarters, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker | Healing Booster, Spirit Snatch |
+| 50k | 0% | 32.2 | 39.5 | +16% | Stalker, Crushing Fists, Lifestrike, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker, Spellbreaker | Siphon Bullets, Metal Skin, Healing Booster |
+| 50k | 10% | 32.2 | 39.5 | +16% | Stalker, Crushing Fists, Lifestrike, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker, Spellbreaker | Siphon Bullets, Metal Skin, Healing Booster |
+| 50k | 25% | 32.2 | 39.5 | +16% | Stalker, Crushing Fists, Lifestrike, Phantom Strike, Spirit Resilience, Hunter's Aura, Superior Duration, Bullet Resist Shredder, Warp Stone | Battle Vest, Berserker, Spellbreaker | Siphon Bullets, Metal Skin, Healing Booster |
 
 ## Bebop
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 11.2 | 20.9 | +1% | Stalker, Spirit Strike | Spirit Strike (upgraded to Spirit Snatch), Mystic Burst, Extra Regen, Headhunter | Spirit Shielding, Spirit Snatch, Enchanter's Emblem |
-| 10k | 10% | 11.2 | 20.9 | +1% | Stalker, Spirit Strike | Spirit Strike (upgraded to Spirit Snatch), Mystic Burst, Extra Regen, Headhunter | Spirit Shielding, Spirit Snatch, Enchanter's Emblem |
-| 10k | 25% | 11.2 | 28.0 | -19% | Stalker, Spirit Strike | Mystic Burst, Extra Regen, Headhunter | Bullet Resilience, Extra Health, Enchanter's Emblem |
-| 18k | 0% | 15.9 | 34.8 | +5% | Stalker, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed, Extra Regen | Suppressor, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
-| 18k | 10% | 15.9 | 34.8 | +5% | Stalker, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed, Extra Regen | Suppressor, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
-| 18k | 25% | 15.9 | 34.8 | +5% | Stalker, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed, Extra Regen | Suppressor, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
-| 27k | 0% | 21.1 | 38.5 | +0% | Stalker, Slowing Hex, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Mystic Burst, Enduring Speed (upgraded to Juggernaut), Extra Regen, Bullet Resist Shredder, Trophy Collector, Swift Striker | Battle Vest, Juggernaut, Suppressor, Enchanter's Emblem |
-| 27k | 10% | 21.1 | 38.5 | +0% | Stalker, Slowing Hex, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Mystic Burst, Enduring Speed (upgraded to Juggernaut), Extra Regen, Bullet Resist Shredder, Trophy Collector, Swift Striker | Battle Vest, Juggernaut, Suppressor, Enchanter's Emblem |
-| 27k | 25% | 21.1 | 38.5 | +0% | Stalker, Slowing Hex, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Mystic Burst, Enduring Speed (upgraded to Juggernaut), Extra Regen, Bullet Resist Shredder, Trophy Collector, Swift Striker | Battle Vest, Juggernaut, Suppressor, Enchanter's Emblem |
-| 37k | 0% | 24.5 | 43.9 | +1% | Stalker, Spirit Resilience, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Trophy Collector, Fortitude, Swift Striker | Colossus, Bullet Resilience, Enchanter's Emblem, Rebuttal |
-| 37k | 10% | 24.5 | 45.8 | -7% | Stalker, Spirit Resilience, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Bullet Resist Shredder, Trophy Collector, Fortitude, Swift Striker | Juggernaut, Bullet Resilience, Dispel Magic, Enchanter's Emblem, Rebuttal |
-| 37k | 25% | 24.5 | 45.4 | -11% | Stalker, Spirit Resilience, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Bullet Resist Shredder, Trophy Collector, Fortitude, Swift Striker | Juggernaut, Metal Skin, Healing Booster, Bullet Resilience, Rebuttal |
-| 50k | 0% | 20.1 | 53.0 | +0% | Spirit Resilience, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Tankbuster, Enduring Speed (upgraded to Juggernaut), Cursed Relic, Trophy Collector, Fortitude | Juggernaut, Metal Skin, Spellbreaker, Healing Booster, Bullet Resilience, Weighted Shots, Enchanter's Emblem |
-| 50k | 10% | 20.1 | 53.0 | +0% | Spirit Resilience, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Tankbuster, Enduring Speed (upgraded to Juggernaut), Cursed Relic, Trophy Collector, Fortitude | Juggernaut, Metal Skin, Spellbreaker, Healing Booster, Bullet Resilience, Weighted Shots, Enchanter's Emblem |
-| 50k | 25% | 20.1 | 53.0 | +0% | Spirit Resilience, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Tankbuster, Enduring Speed (upgraded to Juggernaut), Cursed Relic, Trophy Collector, Fortitude | Juggernaut, Metal Skin, Spellbreaker, Healing Booster, Bullet Resilience, Weighted Shots, Enchanter's Emblem |
+| 10k | 0% | 11.2 | 22.3 | +3% | Stalker, Spirit Strike | Spirit Strike (upgraded to Spirit Snatch), Mystic Burst, Extra Regen, Headhunter | Melee Lifesteal, Spirit Snatch, Extra Health, Enchanter's Emblem |
+| 10k | 10% | 11.2 | 22.3 | +3% | Stalker, Spirit Strike | Spirit Strike (upgraded to Spirit Snatch), Mystic Burst, Extra Regen, Headhunter | Melee Lifesteal, Spirit Snatch, Extra Health, Enchanter's Emblem |
+| 10k | 25% | 11.2 | 27.0 | -19% | Stalker, Spirit Strike | Mystic Burst, Extra Regen, Headhunter | Bullet Resilience, Extra Health, Enchanter's Emblem |
+| 18k | 0% | 16.2 | 34.4 | +5% | Stalker, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed, Extra Regen | Suppressor, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
+| 18k | 10% | 16.2 | 34.4 | +5% | Stalker, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed, Extra Regen | Suppressor, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
+| 18k | 25% | 16.2 | 34.4 | +5% | Stalker, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed, Extra Regen | Suppressor, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
+| 27k | 0% | 19.6 | 30.0 | +2% | Stalker, Slowing Hex, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Extra Regen, Bullet Resist Shredder, Trophy Collector, Fleetfoot | Fury Trance, Rescue Beam, Suppressor, Rusted Barrel |
+| 27k | 10% | 19.6 | 35.0 | -6% | Stalker, Slowing Hex, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Mystic Burst, Enduring Speed (upgraded to Juggernaut), Extra Regen, Bullet Resist Shredder, Trophy Collector, Fleetfoot | Juggernaut, Metal Skin, Enchanter's Emblem |
+| 27k | 25% | 19.6 | 35.0 | -6% | Stalker, Slowing Hex, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Mystic Burst, Enduring Speed (upgraded to Juggernaut), Extra Regen, Bullet Resist Shredder, Trophy Collector, Fleetfoot | Juggernaut, Metal Skin, Enchanter's Emblem |
+| 37k | 0% | 21.6 | 43.7 | +1% | Stalker, Spirit Resilience, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Hunter's Aura, Bullet Resist Shredder, Trophy Collector, Fleetfoot, Fortitude | Juggernaut, Siphon Bullets, Colossus, Enchanter's Emblem, Rebuttal |
+| 37k | 10% | 21.6 | 47.7 | -6% | Stalker, Spirit Resilience, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Hunter's Aura, Bullet Resist Shredder, Trophy Collector, Fleetfoot, Fortitude | Juggernaut, Metal Skin, Suppressor, Spellbreaker, Rusted Barrel, Bullet Resilience |
+| 37k | 25% | 21.6 | 47.6 | -13% | Stalker, Spirit Resilience, Enduring Speed, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Hunter's Aura, Bullet Resist Shredder, Trophy Collector, Fleetfoot, Fortitude | Juggernaut, Metal Skin, Spellbreaker, Healing Booster, Rusted Barrel, Bullet Resilience |
+| 50k | 0% | 20.0 | 52.4 | +1% | Spirit Resilience, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Cursed Relic, Trophy Collector, Fortitude, Crippling Headshot | Juggernaut, Metal Skin, Spellbreaker, Healing Booster, Bullet Resilience, Weighted Shots, Enchanter's Emblem |
+| 50k | 10% | 20.0 | 52.4 | +1% | Spirit Resilience, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Cursed Relic, Trophy Collector, Fortitude, Crippling Headshot | Juggernaut, Metal Skin, Spellbreaker, Healing Booster, Bullet Resilience, Weighted Shots, Enchanter's Emblem |
+| 50k | 25% | 20.0 | 52.4 | +1% | Spirit Resilience, Spirit Snatch, Headhunter | Veil Walker, Slowing Hex, Enduring Speed (upgraded to Juggernaut), Cursed Relic, Trophy Collector, Fortitude, Crippling Headshot | Juggernaut, Metal Skin, Spellbreaker, Healing Booster, Bullet Resilience, Weighted Shots, Enchanter's Emblem |
 
 ## Billy
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 13.0 | 13.0 | +0% | Stalker, Cultist Sacrifice, Close Quarters, Melee Lifesteal | - | - |
-| 10k | 10% | 13.0 | 14.0 | -2% | Stalker, Cultist Sacrifice, Close Quarters, Melee Lifesteal | Battle Vest | Enchanter's Emblem |
-| 10k | 25% | 13.0 | 14.0 | -2% | Stalker, Cultist Sacrifice, Close Quarters, Melee Lifesteal | Battle Vest | Enchanter's Emblem |
-| 18k | 0% | 30.6 | 32.0 | +1% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Snatch | Bullet Resist Shredder | Spirit Sap |
-| 18k | 10% | 30.6 | 33.6 | -1% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Snatch | Bullet Resist Shredder | Suppressor |
-| 18k | 25% | 30.6 | 33.6 | -1% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Snatch | Bullet Resist Shredder | Suppressor |
-| 27k | 0% | 36.7 | 38.3 | +0% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Bullet Resist Shredder, Spirit Snatch | - | Rebuttal |
-| 27k | 10% | 36.7 | 39.8 | -5% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Bullet Resist Shredder, Spirit Snatch | Melee Charge | Rusted Barrel, Enchanter's Emblem |
-| 27k | 25% | 36.7 | 42.3 | -16% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Bullet Resist Shredder, Spirit Snatch | Melee Charge, Rapid Recharge | Bullet Resilience, Extra Charge, Enchanter's Emblem |
-| 37k | 0% | 33.2 | 43.7 | +0% | Stalker, Cultist Sacrifice, Rapid Recharge, Battle Vest, Lifestrike, Spirit Resilience, Bullet Resist Shredder, Spirit Snatch | Crushing Fists, Point Blank, Healbane | Siphon Bullets, Bullet Resilience, Enchanter's Emblem, Rebuttal |
-| 37k | 10% | 33.2 | 43.7 | +0% | Stalker, Cultist Sacrifice, Rapid Recharge, Battle Vest, Lifestrike, Spirit Resilience, Bullet Resist Shredder, Spirit Snatch | Crushing Fists, Point Blank, Healbane | Siphon Bullets, Bullet Resilience, Enchanter's Emblem, Rebuttal |
-| 37k | 25% | 33.2 | 45.1 | -16% | Stalker, Cultist Sacrifice, Rapid Recharge, Battle Vest, Lifestrike, Spirit Resilience, Bullet Resist Shredder, Spirit Snatch | Crushing Fists, Point Blank, Healbane | Silencer, Suppressor, Bullet Resilience, Rebuttal |
-| 50k | 0% | 43.1 | 52.0 | +2% | Cultist Sacrifice, Rapid Recharge, Crushing Fists, Lifestrike, Spirit Resilience, Spirit Snatch | Stalker, Greater Expansion, Point Blank, Colossus, Bullet Resist Shredder | Siphon Bullets, Suppressor, Spellbreaker, Escalating Resilience, Enchanter's Emblem |
-| 50k | 10% | 43.1 | 52.2 | -7% | Cultist Sacrifice, Rapid Recharge, Crushing Fists, Lifestrike, Spirit Resilience, Spirit Snatch | Stalker, Point Blank, Colossus, Bullet Resist Shredder | Silencer, Juggernaut, Suppressor, Enchanter's Emblem |
-| 50k | 25% | 43.1 | 54.5 | -18% | Cultist Sacrifice, Rapid Recharge, Crushing Fists, Lifestrike, Spirit Resilience, Spirit Snatch | Stalker, Greater Expansion, Battle Vest, Point Blank, Colossus, Bullet Resist Shredder | Debuff Reducer, Silencer, Juggernaut, Metal Skin, Suppressor, Enchanter's Emblem |
+| 10k | 0% | 12.6 | 12.6 | +0% | Stalker, Cultist Sacrifice, Battle Vest, Close Quarters, Melee Lifesteal | - | - |
+| 10k | 10% | 12.6 | 12.6 | +0% | Stalker, Cultist Sacrifice, Battle Vest, Close Quarters, Melee Lifesteal | - | - |
+| 10k | 25% | 12.6 | 12.6 | +0% | Stalker, Cultist Sacrifice, Battle Vest, Close Quarters, Melee Lifesteal | - | - |
+| 18k | 0% | 41.6 | 44.0 | +1% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Snatch | Bullet Resist Shredder | Spirit Sap |
+| 18k | 10% | 41.6 | 45.5 | -3% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Snatch | Bullet Resist Shredder | Enchanter's Emblem |
+| 18k | 25% | 41.6 | 45.5 | -3% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Snatch | Bullet Resist Shredder | Enchanter's Emblem |
+| 27k | 0% | 44.5 | 53.8 | +0% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Resilience, Spirit Snatch | Rapid Recharge, Slowing Hex, Bullet Resist Shredder | Suppressor, Extra Charge, Enchanter's Emblem, Headhunter |
+| 27k | 10% | 44.5 | 53.8 | +0% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Resilience, Spirit Snatch | Rapid Recharge, Slowing Hex, Bullet Resist Shredder | Suppressor, Extra Charge, Enchanter's Emblem, Headhunter |
+| 27k | 25% | 44.5 | 53.2 | -21% | Stalker, Cultist Sacrifice, Battle Vest, Lifestrike, Close Quarters, Spirit Resilience, Spirit Snatch | Rapid Recharge, Slowing Hex, Bullet Resist Shredder | Suppressor, Rusted Barrel, Superior Cooldown, Enchanter's Emblem |
+| 37k | 0% | 41.9 | 53.6 | +2% | Stalker, Cultist Sacrifice, Rapid Recharge, Battle Vest, Lifestrike, Spirit Resilience, Spirit Snatch | Crushing Fists, Slowing Hex, Healbane, Bullet Resist Shredder | Siphon Bullets, Metal Skin, Suppressor, Enchanter's Emblem |
+| 37k | 10% | 41.9 | 53.6 | +2% | Stalker, Cultist Sacrifice, Rapid Recharge, Battle Vest, Lifestrike, Spirit Resilience, Spirit Snatch | Crushing Fists, Slowing Hex, Healbane, Bullet Resist Shredder | Siphon Bullets, Metal Skin, Suppressor, Enchanter's Emblem |
+| 37k | 25% | 41.9 | 56.0 | -13% | Stalker, Cultist Sacrifice, Rapid Recharge, Battle Vest, Lifestrike, Spirit Resilience, Spirit Snatch | Crushing Fists, Close Quarters, Slowing Hex, Healbane, Bullet Resist Shredder | Silencer, Metal Skin, Suppressor, Enchanter's Emblem, Rebuttal |
+| 50k | 0% | 37.0 | 51.9 | +3% | Cultist Sacrifice, Rapid Recharge, Crushing Fists, Lifestrike, Spirit Resilience, Spirit Snatch | Stalker, Greater Expansion, Point Blank, Healbane, Bullet Resist Shredder | Debuff Reducer, Silencer, Siphon Bullets, Escalating Resilience, Enchanter's Emblem |
+| 50k | 10% | 37.0 | 52.0 | -10% | Cultist Sacrifice, Rapid Recharge, Crushing Fists, Lifestrike, Spirit Resilience, Spirit Snatch | Stalker, Greater Expansion, Point Blank, Healbane, Bullet Resist Shredder | Juggernaut, Suppressor, Spellbreaker, Enchanter's Emblem, Headhunter |
+| 50k | 25% | 37.0 | 53.7 | -16% | Cultist Sacrifice, Rapid Recharge, Crushing Fists, Lifestrike, Spirit Resilience, Spirit Snatch | Stalker, Greater Expansion, Point Blank, Healbane, Bullet Resist Shredder | Silencer, Suppressor, Spellbreaker, Bullet Resilience, Enchanter's Emblem |
 
 ## Celeste
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 10.8 | 10.8 | +0% | Torment Pulse, Mystic Expansion, Mystic Burst, Extra Regen, High-Velocity Rounds | - | - |
-| 10k | 10% | 10.8 | 10.8 | +0% | Torment Pulse, Mystic Expansion, Mystic Burst, Extra Regen, High-Velocity Rounds | - | - |
-| 10k | 25% | 10.8 | 10.8 | +0% | Torment Pulse, Mystic Expansion, Mystic Burst, Extra Regen, High-Velocity Rounds | - | - |
-| 18k | 0% | 12.4 | 19.1 | +0% | Spirit Shielding, Torment Pulse, Opening Rounds, Healbane, Extra Regen | Greater Expansion, Mystic Burst | Spirit Sap, Suppressor, Enchanter's Emblem |
-| 18k | 10% | 12.4 | 19.5 | -3% | Spirit Shielding, Torment Pulse, Opening Rounds, Healbane, Extra Regen | Spirit Lifesteal, Greater Expansion, Mystic Burst | Fury Trance, Suppressor, Enchanter's Emblem |
-| 18k | 25% | 12.4 | 20.6 | -10% | Spirit Shielding, Torment Pulse, Opening Rounds, Healbane, Extra Regen | Spirit Lifesteal, Greater Expansion, Mystic Burst | Suppressor, Spirit Resilience, Enchanter's Emblem |
-| 27k | 0% | 19.3 | 32.4 | +1% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Mystic Burst, Restorative Locket, Extra Regen, Witchmail | Melee Lifesteal, Spirit Resilience, Bullet Resilience, Enchanter's Emblem, Rebuttal |
-| 27k | 10% | 19.3 | 32.5 | -1% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Mystic Burst, Restorative Locket, Extra Regen, Witchmail | Spirit Resilience, Rusted Barrel, Bullet Resilience, Enchanter's Emblem, Rebuttal |
-| 27k | 25% | 19.3 | 32.5 | -1% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Mystic Burst, Restorative Locket, Extra Regen, Witchmail | Spirit Resilience, Rusted Barrel, Bullet Resilience, Enchanter's Emblem, Rebuttal |
-| 37k | 0% | 19.7 | 31.5 | +7% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Spirit Lifesteal (upgraded to Infuser), Suppressor, Restorative Locket, Tankbuster, Extra Regen, Witchmail | Mystic Shot, Infuser, Spirit Resilience, Bullet Resilience, Extra Health |
-| 37k | 10% | 19.7 | 32.2 | -9% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Restorative Locket, Tankbuster, Extra Regen, Witchmail | Juggernaut, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
-| 37k | 25% | 19.7 | 34.2 | -15% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Restorative Locket, Tankbuster, Extra Regen, Escalating Exposure, Witchmail | Juggernaut, Siphon Bullets, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
-| 50k | 0% | 16.0 | 27.7 | +4% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane, Escalating Exposure, Witchmail | Suppressor, Restorative Locket, Tankbuster, Spiritual Overflow | Metal Skin, Spirit Resilience, Bullet Resilience, Toxic Bullets |
-| 50k | 10% | 16.0 | 30.8 | -8% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane, Escalating Exposure, Witchmail | Suppressor, Restorative Locket, Tankbuster, Spellslinger | Spirit Resilience, Bullet Resilience, Toxic Bullets, Spirit Rend |
-| 50k | 25% | 16.0 | 34.2 | -23% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane, Escalating Exposure, Witchmail | Suppressor, Restorative Locket, Tankbuster, Spellslinger, Spiritual Overflow | Siphon Bullets, Infuser, Spirit Resilience, Bullet Resilience |
+| 10k | 0% | 10.4 | 10.6 | +3% | Spirit Shielding, Mystic Expansion, Mystic Burst, Extra Regen, High-Velocity Rounds | Torment Pulse | Spirit Snatch |
+| 10k | 10% | 10.4 | 14.1 | -8% | Spirit Shielding, Mystic Expansion, Mystic Burst, Extra Regen, High-Velocity Rounds | Torment Pulse | Fury Trance |
+| 10k | 25% | 10.4 | 15.2 | -17% | Spirit Shielding, Mystic Expansion, Mystic Burst, Extra Regen, High-Velocity Rounds | Torment Pulse | Spirit Resilience |
+| 18k | 0% | 12.2 | 17.1 | +1% | Spirit Shielding, Torment Pulse, Mystic Expansion, Mystic Burst, Opening Rounds, Healbane, Extra Regen | Weapon Shielding, Swift Striker | Suppressor, Enchanter's Emblem |
+| 18k | 10% | 12.2 | 17.6 | -5% | Spirit Shielding, Torment Pulse, Mystic Expansion, Mystic Burst, Opening Rounds, Healbane, Extra Regen | Weapon Shielding, Spirit Lifesteal, Swift Striker | Spirit Resilience, Enchanter's Emblem |
+| 18k | 25% | 12.2 | 17.6 | -5% | Spirit Shielding, Torment Pulse, Mystic Expansion, Mystic Burst, Opening Rounds, Healbane, Extra Regen | Weapon Shielding, Spirit Lifesteal, Swift Striker | Spirit Resilience, Enchanter's Emblem |
+| 27k | 0% | 12.2 | 29.1 | +2% | Spirit Shielding, Torment Pulse, Spirit Lifesteal, Greater Expansion, Opening Rounds, Healbane | Weapon Shielding, Spirit Shredder, Mystic Burst, Extra Regen, Swift Striker | Mystic Shot, Spirit Resilience, Bullet Resilience, Enchanter's Emblem |
+| 27k | 10% | 12.2 | 29.1 | +2% | Spirit Shielding, Torment Pulse, Spirit Lifesteal, Greater Expansion, Opening Rounds, Healbane | Weapon Shielding, Spirit Shredder, Mystic Burst, Extra Regen, Swift Striker | Mystic Shot, Spirit Resilience, Bullet Resilience, Enchanter's Emblem |
+| 27k | 25% | 12.2 | 29.1 | +2% | Spirit Shielding, Torment Pulse, Spirit Lifesteal, Greater Expansion, Opening Rounds, Healbane | Weapon Shielding, Spirit Shredder, Mystic Burst, Extra Regen, Swift Striker | Mystic Shot, Spirit Resilience, Bullet Resilience, Enchanter's Emblem |
+| 37k | 0% | 11.8 | 11.8 | +0% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | - | - |
+| 37k | 10% | 11.8 | 27.8 | -7% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Weapon Shielding, Tankbuster, Extra Regen, Escalating Exposure, Swift Striker | Battle Vest, Siphon Bullets, Spirit Resilience, Restorative Shot, Enchanter's Emblem |
+| 37k | 25% | 11.8 | 30.9 | -25% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Healbane | Weapon Shielding, Tankbuster, Spellslinger, Extra Regen, Swift Striker | Metal Skin, Cold Front, Spirit Resilience, Bullet Resilience, Enchanter's Emblem |
+| 50k | 0% | 11.9 | 30.5 | +22% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Spellslinger, Healbane, Escalating Exposure | Counterspell, Tankbuster, Spiritual Overflow, Witchmail | Metal Skin, Infuser, Spirit Resilience, Toxic Bullets, Spirit Rend |
+| 50k | 10% | 11.9 | 30.5 | +22% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Spellslinger, Healbane, Escalating Exposure | Counterspell, Tankbuster, Spiritual Overflow, Witchmail | Metal Skin, Infuser, Spirit Resilience, Toxic Bullets, Spirit Rend |
+| 50k | 25% | 11.9 | 30.5 | +22% | Spirit Shielding, Torment Pulse, Greater Expansion, Opening Rounds, Spellslinger, Healbane, Escalating Exposure | Counterspell, Tankbuster, Spiritual Overflow, Witchmail | Metal Skin, Infuser, Spirit Resilience, Toxic Bullets, Spirit Rend |
 
 ## Mo & Krill
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 19.3 | 21.2 | +0% | Quicksilver Reload, Cold Front, Mystic Burst, Trophy Collector | Healbane | Spirit Lifesteal |
-| 10k | 10% | 19.3 | 21.2 | +0% | Quicksilver Reload, Cold Front, Mystic Burst, Trophy Collector | Healbane | Spirit Lifesteal |
-| 10k | 25% | 19.3 | 21.2 | +0% | Quicksilver Reload, Cold Front, Mystic Burst, Trophy Collector | Healbane | Spirit Lifesteal |
-| 18k | 0% | 19.9 | 28.6 | +4% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Extra Spirit, Warp Stone | Spirit Lifesteal, Suppressor, Enchanter's Emblem |
-| 18k | 10% | 19.9 | 29.4 | -4% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Extra Spirit, Warp Stone | Suppressor, Spirit Resilience |
-| 18k | 25% | 19.9 | 29.4 | -4% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Extra Spirit, Warp Stone | Suppressor, Spirit Resilience |
-| 27k | 0% | 25.9 | 36.7 | +5% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Superior Duration, Superior Cooldown, Warp Stone | Infuser, Rusted Barrel, Bullet Resilience |
-| 27k | 10% | 25.9 | 36.7 | +5% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Superior Duration, Superior Cooldown, Warp Stone | Infuser, Rusted Barrel, Bullet Resilience |
-| 27k | 25% | 25.9 | 36.7 | +5% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Superior Duration, Superior Cooldown, Warp Stone | Infuser, Rusted Barrel, Bullet Resilience |
-| 37k | 0% | 22.4 | 32.9 | +8% | Quicksilver Reload, Torment Pulse, Mystic Burst, Healbane, Superior Duration, Trophy Collector, Superior Cooldown, Warp Stone | Improved Spirit, Phantom Strike, Cold Front | Metal Skin, Escalating Exposure, Enchanter's Emblem |
-| 37k | 10% | 22.4 | 32.9 | -8% | Quicksilver Reload, Torment Pulse, Mystic Burst, Healbane, Superior Duration, Trophy Collector, Superior Cooldown, Warp Stone | Improved Spirit, Phantom Strike, Cold Front | Spirit Sap, Metal Skin, Infuser |
-| 37k | 25% | 22.4 | 35.5 | -19% | Quicksilver Reload, Torment Pulse, Mystic Burst, Healbane, Superior Duration, Trophy Collector, Superior Cooldown, Warp Stone | Improved Spirit, Phantom Strike, Cold Front | Metal Skin, Cheat Death, Enchanter's Emblem |
-| 50k | 0% | 26.7 | 39.3 | +28% | Quicksilver Reload, Torment Pulse, Tankbuster, Spirit Resilience, Healbane, Superior Duration, Trophy Collector, Warp Stone | Improved Spirit, Transcendent Cooldown, Arctic Blast | Ethereal Shift, Escalating Exposure, Enchanter's Emblem |
-| 50k | 10% | 26.7 | 39.3 | +28% | Quicksilver Reload, Torment Pulse, Tankbuster, Spirit Resilience, Healbane, Superior Duration, Trophy Collector, Warp Stone | Improved Spirit, Transcendent Cooldown, Arctic Blast | Ethereal Shift, Escalating Exposure, Enchanter's Emblem |
-| 50k | 25% | 26.7 | 40.1 | -16% | Quicksilver Reload, Torment Pulse, Tankbuster, Spirit Resilience, Healbane, Superior Duration, Trophy Collector, Warp Stone | Improved Spirit, Scourge, Arctic Blast | Disarming Hex, Ethereal Shift, Escalating Exposure |
+| 10k | 0% | 19.8 | 21.6 | +3% | Quicksilver Reload, Cold Front, Mystic Burst, Trophy Collector | Healbane | Enchanter's Emblem |
+| 10k | 10% | 19.8 | 21.6 | +3% | Quicksilver Reload, Cold Front, Mystic Burst, Trophy Collector | Healbane | Enchanter's Emblem |
+| 10k | 25% | 19.8 | 21.6 | +3% | Quicksilver Reload, Cold Front, Mystic Burst, Trophy Collector | Healbane | Enchanter's Emblem |
+| 18k | 0% | 19.4 | 25.9 | +0% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Warp Stone | Spirit Resilience, Restorative Shot |
+| 18k | 10% | 19.4 | 29.3 | -4% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Extra Spirit, Warp Stone | Suppressor, Spirit Resilience |
+| 18k | 25% | 19.4 | 29.3 | -4% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector | Mystic Expansion, Extra Spirit, Warp Stone | Suppressor, Spirit Resilience |
+| 27k | 0% | 23.4 | 32.2 | +18% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector, Warp Stone | Mystic Expansion, Superior Duration, Superior Cooldown | Bullet Resilience, Extra Health, Headhunter |
+| 27k | 10% | 23.4 | 33.1 | -6% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector, Warp Stone | Mystic Expansion, Superior Duration, Superior Cooldown | Rescue Beam, Bullet Resilience, Rebuttal |
+| 27k | 25% | 23.4 | 33.1 | -6% | Quicksilver Reload, Torment Pulse, Cold Front, Mystic Burst, Healbane, Trophy Collector, Warp Stone | Mystic Expansion, Superior Duration, Superior Cooldown | Rescue Beam, Bullet Resilience, Rebuttal |
+| 37k | 0% | 21.6 | 33.0 | +4% | Quicksilver Reload, Torment Pulse, Mystic Burst, Healbane, Superior Duration, Trophy Collector, Superior Cooldown, Warp Stone | Improved Spirit, Phantom Strike, Cold Front | Metal Skin, Suppressor, Escalating Exposure |
+| 37k | 10% | 21.6 | 33.7 | -9% | Quicksilver Reload, Torment Pulse, Mystic Burst, Healbane, Superior Duration, Trophy Collector, Superior Cooldown, Warp Stone | Improved Spirit, Phantom Strike, Cold Front | Infuser, Mystic Vulnerability, Bullet Resilience |
+| 37k | 25% | 21.6 | 35.6 | -19% | Quicksilver Reload, Torment Pulse, Mystic Burst, Healbane, Superior Duration, Trophy Collector, Superior Cooldown, Warp Stone | Improved Spirit, Phantom Strike, Cold Front | Metal Skin, Cheat Death, Enchanter's Emblem |
+| 50k | 0% | 29.1 | 39.0 | +2% | Quicksilver Reload, Torment Pulse, Spirit Resilience, Healbane, Superior Duration, Trophy Collector, Warp Stone | Transcendent Cooldown, Greater Expansion, Tankbuster, Arctic Blast | Ethereal Shift, Escalating Exposure, Cheat Death, Rebuttal |
+| 50k | 10% | 29.1 | 39.0 | +2% | Quicksilver Reload, Torment Pulse, Spirit Resilience, Healbane, Superior Duration, Trophy Collector, Warp Stone | Transcendent Cooldown, Greater Expansion, Tankbuster, Arctic Blast | Ethereal Shift, Escalating Exposure, Cheat Death, Rebuttal |
+| 50k | 25% | 29.1 | 39.0 | +2% | Quicksilver Reload, Torment Pulse, Spirit Resilience, Healbane, Superior Duration, Trophy Collector, Warp Stone | Transcendent Cooldown, Greater Expansion, Tankbuster, Arctic Blast | Ethereal Shift, Escalating Exposure, Cheat Death, Rebuttal |
 
 ## Rat King
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 14.9 | 21.2 | +2% | Cultist Sacrifice, Opening Rounds, Extra Health | Sprint Boots, Swift Striker | Enchanter's Emblem, Rebuttal |
-| 10k | 10% | 14.9 | 21.2 | +2% | Cultist Sacrifice, Opening Rounds, Extra Health | Sprint Boots, Swift Striker | Enchanter's Emblem, Rebuttal |
-| 10k | 25% | 14.9 | 21.2 | +2% | Cultist Sacrifice, Opening Rounds, Extra Health | Sprint Boots, Swift Striker | Enchanter's Emblem, Rebuttal |
-| 18k | 0% | 17.4 | 25.8 | +14% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Fortitude | Titanic Magazine, Extra Regen, Fleetfoot, Swift Striker | Rusted Barrel, Enchanter's Emblem, Headhunter |
-| 18k | 10% | 17.4 | 29.0 | -9% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Fortitude | Titanic Magazine, Extra Regen, Fleetfoot, Swift Striker | Battle Vest, Spirit Resilience, Rusted Barrel |
-| 18k | 25% | 17.4 | 29.9 | -14% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Fortitude | Titanic Magazine, Extra Regen, Fleetfoot, Swift Striker | Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
-| 27k | 0% | 22.0 | 22.2 | +3% | Cultist Sacrifice, Berserker, Opening Rounds, Enduring Speed, Ballistic Enchantment, Fleetfoot, Fortitude, Swift Striker | Spirit Resilience | Fury Trance |
-| 27k | 10% | 22.0 | 22.2 | +3% | Cultist Sacrifice, Berserker, Opening Rounds, Enduring Speed, Ballistic Enchantment, Fleetfoot, Fortitude, Swift Striker | Spirit Resilience | Fury Trance |
-| 27k | 25% | 22.0 | 25.1 | -13% | Cultist Sacrifice, Berserker, Opening Rounds, Enduring Speed, Ballistic Enchantment, Fleetfoot, Fortitude, Swift Striker | Titanic Magazine | Enchanter's Emblem |
-| 37k | 0% | 37.0 | 37.0 | +0% | Cultist Sacrifice, Berserker, Opening Rounds, Spirit Resilience, Enduring Speed, Ballistic Enchantment, Fleetfoot, Fortitude, Swift Striker | - | - |
-| 37k | 10% | 37.0 | 38.5 | -6% | Cultist Sacrifice, Berserker, Opening Rounds, Spirit Resilience, Enduring Speed, Ballistic Enchantment, Fleetfoot, Fortitude, Swift Striker | Battle Vest | Enchanter's Emblem |
-| 37k | 25% | 37.0 | 40.2 | -19% | Cultist Sacrifice, Berserker, Opening Rounds, Spirit Resilience, Enduring Speed, Ballistic Enchantment, Fleetfoot, Fortitude, Swift Striker | Battle Vest, Titanic Magazine | Bullet Lifesteal, Enchanter's Emblem |
-| 50k | 0% | 41.6 | 49.9 | +3% | Cultist Sacrifice, Juggernaut, Siphon Bullets, Berserker, Spirit Resilience, Ballistic Enchantment, Fortitude | Opening Rounds, Fleetfoot, Plated Armor, Swift Striker | Debuff Reducer, Silencer, Enchanter's Emblem, Headhunter |
-| 50k | 10% | 41.6 | 50.1 | -6% | Cultist Sacrifice, Juggernaut, Siphon Bullets, Berserker, Spirit Resilience, Ballistic Enchantment, Fortitude | Opening Rounds, Titanic Magazine, Fleetfoot, Swift Striker | Debuff Reducer, Healing Booster, Enchanter's Emblem, Headhunter |
-| 50k | 25% | 41.6 | 50.1 | -6% | Cultist Sacrifice, Juggernaut, Siphon Bullets, Berserker, Spirit Resilience, Ballistic Enchantment, Fortitude | Opening Rounds, Titanic Magazine, Fleetfoot, Swift Striker | Debuff Reducer, Healing Booster, Enchanter's Emblem, Headhunter |
+| 10k | 0% | 19.0 | 20.1 | +3% | Cultist Sacrifice, Opening Rounds, Extra Health | Extra Regen | Rebuttal |
+| 10k | 10% | 19.0 | 21.3 | -3% | Cultist Sacrifice, Opening Rounds, Extra Health | Battle Vest, Extra Regen | Enchanter's Emblem, Rebuttal |
+| 10k | 25% | 19.0 | 21.3 | -3% | Cultist Sacrifice, Opening Rounds, Extra Health | Battle Vest, Extra Regen | Enchanter's Emblem, Rebuttal |
+| 18k | 0% | 19.8 | 24.6 | +1% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Fortitude | Battle Vest, Extra Regen, Fleetfoot, Swift Striker | Bullet Lifesteal, Grit, Escalating Resilience |
+| 18k | 10% | 19.8 | 28.5 | -10% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Fortitude | Battle Vest, Extra Regen, Fleetfoot, Swift Striker | Spirit Resilience, Restorative Shot, Enchanter's Emblem |
+| 18k | 25% | 19.8 | 28.7 | -10% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Fortitude | Battle Vest, Extra Regen, Fleetfoot, Swift Striker | Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
+| 27k | 0% | 22.0 | 32.2 | +1% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Ballistic Enchantment, Fortitude | Berserker, Fleetfoot, Swift Striker | Guardian Ward, Fury Trance, Enchanter's Emblem |
+| 27k | 10% | 22.0 | 33.0 | -9% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Ballistic Enchantment, Fortitude | Battle Vest, Berserker, Enduring Speed (upgraded to Juggernaut), Fleetfoot, Swift Striker | Juggernaut, Suppressor, Enchanter's Emblem |
+| 27k | 25% | 22.0 | 33.0 | -9% | Cultist Sacrifice, Opening Rounds, Enduring Speed, Ballistic Enchantment, Fortitude | Battle Vest, Berserker, Enduring Speed (upgraded to Juggernaut), Fleetfoot, Swift Striker | Juggernaut, Suppressor, Enchanter's Emblem |
+| 37k | 0% | 38.6 | 44.2 | +1% | Cultist Sacrifice, Berserker, Opening Rounds, Spirit Resilience, Enduring Speed, Ballistic Enchantment, Fortitude | Titanic Magazine, Fleetfoot, Swift Striker | Bullet Lifesteal, Rusted Barrel, Headhunter |
+| 37k | 10% | 38.6 | 45.0 | -4% | Cultist Sacrifice, Berserker, Opening Rounds, Spirit Resilience, Enduring Speed, Ballistic Enchantment, Fortitude | Titanic Magazine, Fleetfoot, Swift Striker | Rusted Barrel, Superior Cooldown, Enchanter's Emblem |
+| 37k | 25% | 38.6 | 45.6 | -18% | Cultist Sacrifice, Berserker, Opening Rounds, Spirit Resilience, Enduring Speed, Ballistic Enchantment, Fortitude | Battle Vest, Titanic Magazine, Enduring Speed (upgraded to Juggernaut), Fleetfoot, Swift Striker | Juggernaut, Restorative Shot, Enchanter's Emblem |
+| 50k | 0% | 36.3 | 48.9 | +1% | Cultist Sacrifice, Juggernaut, Siphon Bullets, Berserker, Spirit Resilience, Ballistic Enchantment, Fortitude | Opening Rounds, Fleetfoot, Swift Striker | Silencer, Battle Vest, Enchanter's Emblem |
+| 50k | 10% | 36.3 | 49.5 | -9% | Cultist Sacrifice, Juggernaut, Siphon Bullets, Berserker, Spirit Resilience, Ballistic Enchantment, Fortitude | Opening Rounds, Titanic Magazine, Fleetfoot, Swift Striker | Bullet Lifesteal, Silencer, Suppressor, Enchanter's Emblem |
+| 50k | 25% | 36.3 | 51.0 | -19% | Cultist Sacrifice, Juggernaut, Siphon Bullets, Berserker, Spirit Resilience, Ballistic Enchantment, Fortitude | Opening Rounds, Titanic Magazine, Superior Cooldown, Fleetfoot, Swift Striker | Debuff Reducer, Silencer, Restorative Locket, Bullet Resilience, Enchanter's Emblem |
 
 ## Shiv
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 12.6 | 21.3 | +5% | Battle Vest, Close Quarters, Restorative Shot | Healbane, Bullet Resist Shredder | Spirit Lifesteal, Extra Health, Enchanter's Emblem |
-| 10k | 10% | 12.6 | 21.3 | +5% | Battle Vest, Close Quarters, Restorative Shot | Healbane, Bullet Resist Shredder | Spirit Lifesteal, Extra Health, Enchanter's Emblem |
-| 10k | 25% | 12.6 | 22.2 | -17% | Battle Vest, Close Quarters, Restorative Shot | Healbane, Bullet Resist Shredder, Extra Charge | Spirit Shielding, Spirit Resilience |
-| 18k | 0% | 19.1 | 19.1 | +0% | Battle Vest, Close Quarters, Healbane, Restorative Shot | - | - |
-| 18k | 10% | 19.1 | 31.8 | -9% | Battle Vest, Close Quarters, Healbane, Restorative Shot | Hunter's Aura, Bullet Resist Shredder, Decay | Suppressor, Spirit Resilience, Headhunter |
-| 18k | 25% | 19.1 | 32.2 | -24% | Battle Vest, Close Quarters, Healbane, Restorative Shot | Hunter's Aura, Bullet Resist Shredder, Decay | Spirit Sap, Spirit Resilience, Bullet Resilience |
-| 27k | 0% | 21.0 | 23.3 | +0% | Battle Vest, Close Quarters, Hunter's Aura, Healbane, Bullet Resist Shredder, Dispel Magic | Restorative Shot | Enchanter's Emblem |
-| 27k | 10% | 21.0 | 29.7 | -9% | Battle Vest, Close Quarters, Hunter's Aura, Healbane, Bullet Resist Shredder, Dispel Magic | Express Shot, Spirit Resilience, Decay, Extra Charge | Siphon Bullets, Enchanter's Emblem, Headhunter |
-| 27k | 25% | 21.0 | 33.6 | -22% | Battle Vest, Close Quarters, Hunter's Aura, Healbane, Bullet Resist Shredder, Dispel Magic | Express Shot, Decay, Extra Charge | Siphon Bullets, Enchanter's Emblem |
-| 37k | 0% | 20.6 | 35.5 | +2% | Express Shot, Battle Vest, Spirit Resilience, Hunter's Aura, Healbane, Bullet Resist Shredder, Dispel Magic | Torment Pulse, Berserker, Decay | Vampiric Burst, Escalating Resilience, Headhunter |
-| 37k | 10% | 20.6 | 36.5 | -4% | Express Shot, Battle Vest, Spirit Resilience, Hunter's Aura, Healbane, Bullet Resist Shredder, Dispel Magic | Torment Pulse, Close Quarters, Berserker, Decay | Leech, Siphon Bullets, Extra Charge |
-| 37k | 25% | 20.6 | 37.0 | -11% | Express Shot, Battle Vest, Spirit Resilience, Hunter's Aura, Healbane, Bullet Resist Shredder, Dispel Magic | Torment Pulse, Close Quarters, Berserker, Decay | Leech, Siphon Bullets, Rebuttal |
-| 50k | 0% | 19.3 | 41.7 | +4% | Spirit Resilience, Hunter's Aura, Healbane, Dispel Magic | Torment Pulse, Lucky Shot, Berserker, Bullet Resist Shredder, Decay, Plated Armor | Leech, Vampiric Burst, Siphon Bullets, Spellbreaker, Titanic Magazine |
-| 50k | 10% | 19.3 | 43.4 | -7% | Spirit Resilience, Hunter's Aura, Healbane, Dispel Magic | Torment Pulse, Lucky Shot, Berserker, Bullet Resist Shredder, Decay, Plated Armor | Leech, Vampiric Burst, Siphon Bullets, Spellbreaker, Enchanter's Emblem, Rebuttal |
-| 50k | 25% | 19.3 | 45.6 | -21% | Spirit Resilience, Hunter's Aura, Healbane, Dispel Magic | Torment Pulse, Express Shot, Battle Vest, Lucky Shot, Berserker, Bullet Resist Shredder, Decay | Leech, Silencer, Siphon Bullets, Healing Booster, Enchanter's Emblem, Headhunter |
+| 10k | 0% | 11.0 | 11.0 | +0% | Battle Vest, Close Quarters, Bullet Resist Shredder, Restorative Shot | - | - |
+| 10k | 10% | 11.0 | 12.6 | -7% | Battle Vest, Close Quarters, Bullet Resist Shredder, Restorative Shot | Decay | Silence Wave |
+| 10k | 25% | 11.0 | 19.1 | -20% | Battle Vest, Close Quarters, Bullet Resist Shredder, Restorative Shot | Decay | Spirit Resilience |
+| 18k | 0% | 17.0 | 18.8 | +6% | Battle Vest, Close Quarters, Healbane, Bullet Resist Shredder, Decay, Restorative Shot | Hunter's Aura | Headhunter |
+| 18k | 10% | 17.0 | 22.6 | -6% | Battle Vest, Close Quarters, Healbane, Bullet Resist Shredder, Decay, Restorative Shot | Hunter's Aura | Spirit Resilience |
+| 18k | 25% | 17.0 | 24.2 | -19% | Battle Vest, Close Quarters, Healbane, Bullet Resist Shredder, Decay, Restorative Shot | Hunter's Aura, Extra Charge | Spirit Resilience, Extra Health |
+| 27k | 0% | 22.2 | 22.2 | +0% | Express Shot, Battle Vest, Close Quarters, Hunter's Aura, Healbane, Bullet Resist Shredder, Decay, Dispel Magic, Restorative Shot | - | - |
+| 27k | 10% | 22.2 | 22.2 | +0% | Express Shot, Battle Vest, Close Quarters, Hunter's Aura, Healbane, Bullet Resist Shredder, Decay, Dispel Magic, Restorative Shot | - | - |
+| 27k | 25% | 22.2 | 22.2 | +0% | Express Shot, Battle Vest, Close Quarters, Hunter's Aura, Healbane, Bullet Resist Shredder, Decay, Dispel Magic, Restorative Shot | - | - |
+| 37k | 0% | 21.4 | 33.7 | +2% | Express Shot, Battle Vest, Spirit Resilience, Hunter's Aura, Healbane, Bullet Resist Shredder, Decay, Dispel Magic | Torment Pulse, Close Quarters, Berserker | Leech, Escalating Resilience, Restorative Shot |
+| 37k | 10% | 21.4 | 35.1 | -6% | Express Shot, Battle Vest, Spirit Resilience, Hunter's Aura, Healbane, Bullet Resist Shredder, Decay, Dispel Magic | Torment Pulse, Close Quarters, Berserker | Leech, Bullet Resilience, Rebuttal |
+| 37k | 25% | 21.4 | 35.1 | -6% | Express Shot, Battle Vest, Spirit Resilience, Hunter's Aura, Healbane, Bullet Resist Shredder, Decay, Dispel Magic | Torment Pulse, Close Quarters, Berserker | Leech, Bullet Resilience, Rebuttal |
+| 50k | 0% | 24.2 | 38.8 | +2% | Express Shot, Berserker, Spirit Resilience, Hunter's Aura, Healbane, Decay, Dispel Magic | Battle Vest, Lucky Shot, Spellbreaker, Bullet Resist Shredder, Plated Armor | Leech, Silencer, Siphon Bullets, Healing Booster, Enchanter's Emblem |
+| 50k | 10% | 24.2 | 38.8 | +2% | Express Shot, Berserker, Spirit Resilience, Hunter's Aura, Healbane, Decay, Dispel Magic | Battle Vest, Lucky Shot, Spellbreaker, Bullet Resist Shredder, Plated Armor | Leech, Silencer, Siphon Bullets, Healing Booster, Enchanter's Emblem |
+| 50k | 25% | 24.2 | 38.8 | +2% | Express Shot, Berserker, Spirit Resilience, Hunter's Aura, Healbane, Decay, Dispel Magic | Battle Vest, Lucky Shot, Spellbreaker, Bullet Resist Shredder, Plated Armor | Leech, Silencer, Siphon Bullets, Healing Booster, Enchanter's Emblem |
 
 ## Silver
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 17.9 | 21.7 | +8% | Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Grit, Hunter's Aura | Spirit Snatch, Extra Health |
-| 10k | 10% | 17.9 | 21.7 | +8% | Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Grit, Hunter's Aura | Spirit Snatch, Extra Health |
-| 10k | 25% | 17.9 | 29.9 | -23% | Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Grit, Hunter's Aura | Spirit Resilience, Extra Health |
-| 18k | 0% | 25.4 | 40.2 | +5% | Stalker, Hunter's Aura, Restorative Shot | Spirit Shielding, Slowing Hex, Healbane, Bullet Resist Shredder | Bullet Lifesteal, Spirit Resilience, Enchanter's Emblem |
-| 18k | 10% | 25.4 | 42.1 | -8% | Stalker, Hunter's Aura, Restorative Shot | Spirit Shielding, Battle Vest, Melee Lifesteal, Slowing Hex, Healbane, Bullet Resist Shredder | Bullet Lifesteal, Suppressor, Spirit Resilience, Rusted Barrel, Enchanter's Emblem |
-| 18k | 25% | 25.4 | 42.2 | -18% | Stalker, Hunter's Aura, Restorative Shot | Spirit Shielding, Battle Vest, Slowing Hex, Healbane, Bullet Resist Shredder | Bullet Lifesteal, Suppressor, Spirit Resilience, Healing Booster |
-| 27k | 0% | 32.5 | 45.3 | +1% | Stalker, Lifestrike, Hunter's Aura, Restorative Shot | Spirit Shielding, Slowing Hex, Point Blank, Weighted Shots | Bullet Lifesteal, Siphon Bullets, Close Quarters, Suppressor |
-| 27k | 10% | 32.5 | 46.5 | -5% | Stalker, Lifestrike, Hunter's Aura, Restorative Shot | Spirit Shielding, Slowing Hex, Point Blank, Weighted Shots | Siphon Bullets, Close Quarters, Suppressor, Healing Booster |
-| 27k | 25% | 32.5 | 47.8 | -11% | Stalker, Lifestrike, Hunter's Aura, Restorative Shot | Spirit Shielding, Battle Vest, Slowing Hex, Point Blank, Weighted Shots | Bullet Lifesteal, Siphon Bullets, Close Quarters, Suppressor, Healing Booster |
-| 37k | 0% | 29.1 | 47.5 | +7% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura | Spirit Shielding, Slowing Hex, Healbane, Warp Stone | Leech, Debuff Reducer, Healing Booster, Rebuttal |
-| 37k | 10% | 29.1 | 47.5 | +7% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura | Spirit Shielding, Slowing Hex, Healbane, Warp Stone | Leech, Debuff Reducer, Healing Booster, Rebuttal |
-| 37k | 25% | 29.1 | 47.5 | +7% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura | Spirit Shielding, Slowing Hex, Healbane, Warp Stone | Leech, Debuff Reducer, Healing Booster, Rebuttal |
-| 50k | 0% | 34.6 | 46.4 | +9% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura, Unstoppable | Slowing Hex, Healbane, Superior Duration | Active Reload, Leech, Healing Booster |
-| 50k | 10% | 34.6 | 46.4 | +9% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura, Unstoppable | Slowing Hex, Healbane, Superior Duration | Active Reload, Leech, Healing Booster |
-| 50k | 25% | 34.6 | 46.4 | +9% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura, Unstoppable | Slowing Hex, Healbane, Superior Duration | Active Reload, Leech, Healing Booster |
+| 10k | 0% | 15.7 | 21.2 | +5% | Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Slowing Bullets, Battle Vest | Spirit Snatch, Extra Health |
+| 10k | 10% | 15.7 | 22.8 | -7% | Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Slowing Bullets, Melee Lifesteal (upgraded to Lifestrike) | Lifestrike |
+| 10k | 25% | 15.7 | 26.2 | -12% | Stalker, Close Quarters, Melee Lifesteal, Restorative Shot | Slowing Bullets, Battle Vest, Melee Lifesteal (upgraded to Lifestrike) | Lifestrike, Enchanter's Emblem |
+| 18k | 0% | 26.9 | 39.3 | +6% | Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Restorative Shot | Spirit Shielding, Slowing Hex, Cold Front, Healbane | Bullet Lifesteal, Spirit Resilience, Enchanter's Emblem |
+| 18k | 10% | 26.9 | 41.3 | -2% | Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Restorative Shot | Spirit Shielding, Battle Vest, Slowing Hex, Cold Front, Healbane | Bullet Lifesteal, Suppressor, Spirit Resilience, Enchanter's Emblem |
+| 18k | 25% | 26.9 | 41.3 | -2% | Stalker, Close Quarters, Melee Lifesteal, Hunter's Aura, Restorative Shot | Spirit Shielding, Battle Vest, Slowing Hex, Cold Front, Healbane | Bullet Lifesteal, Suppressor, Spirit Resilience, Enchanter's Emblem |
+| 27k | 0% | 31.2 | 45.5 | +1% | Stalker, Hunter's Aura, Restorative Shot | Slowing Hex, Point Blank, Healbane, Weighted Shots | Bullet Lifesteal, Healing Booster, Spirit Snatch, Headhunter, Rebuttal |
+| 27k | 10% | 31.2 | 45.8 | -6% | Stalker, Hunter's Aura, Restorative Shot | Slowing Hex, Point Blank, Healbane, Weighted Shots | Siphon Bullets, Suppressor, Enchanter's Emblem, Rebuttal |
+| 27k | 25% | 31.2 | 48.5 | -21% | Stalker, Hunter's Aura, Restorative Shot | Battle Vest, Slowing Hex, Point Blank, Healbane, Weighted Shots | Siphon Bullets, Suppressor, Healing Booster, Enchanter's Emblem, Rebuttal |
+| 37k | 0% | 30.9 | 48.0 | +3% | Stalker, Berserker, Point Blank, Spirit Resilience, Hunter's Aura | Spirit Shielding, Slowing Hex, Healbane, Warp Stone, Weighted Shots | Leech, Fury Trance, Healing Booster, Rusted Barrel, Enchanter's Emblem |
+| 37k | 10% | 30.9 | 48.0 | +3% | Stalker, Berserker, Point Blank, Spirit Resilience, Hunter's Aura | Spirit Shielding, Slowing Hex, Healbane, Warp Stone, Weighted Shots | Leech, Fury Trance, Healing Booster, Rusted Barrel, Enchanter's Emblem |
+| 37k | 25% | 30.9 | 48.0 | +3% | Stalker, Berserker, Point Blank, Spirit Resilience, Hunter's Aura | Spirit Shielding, Slowing Hex, Healbane, Warp Stone, Weighted Shots | Leech, Fury Trance, Healing Booster, Rusted Barrel, Enchanter's Emblem |
+| 50k | 0% | 25.9 | 46.3 | +34% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura, Unstoppable, Weighted Shots | Slowing Hex, Healbane, Superior Duration, Warp Stone | Leech, Siphon Bullets, Healing Booster, Enchanter's Emblem |
+| 50k | 10% | 25.9 | 46.3 | +34% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura, Unstoppable, Weighted Shots | Slowing Hex, Healbane, Superior Duration, Warp Stone | Leech, Siphon Bullets, Healing Booster, Enchanter's Emblem |
+| 50k | 25% | 25.9 | 46.3 | +34% | Stalker, Lifestrike, Berserker, Point Blank, Spirit Resilience, Hunter's Aura, Unstoppable, Weighted Shots | Slowing Hex, Healbane, Superior Duration, Warp Stone | Leech, Siphon Bullets, Healing Booster, Enchanter's Emblem |
 
 ## Venator
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 13.2 | 14.4 | +1% | Cultist Sacrifice, Battle Vest, Close Quarters, Restorative Shot | Extended Magazine, Extra Health | Bullet Lifesteal |
-| 10k | 10% | 13.2 | 15.1 | -3% | Cultist Sacrifice, Battle Vest, Close Quarters, Restorative Shot | Extended Magazine | Grit |
-| 10k | 25% | 13.2 | 15.1 | -3% | Cultist Sacrifice, Battle Vest, Close Quarters, Restorative Shot | Extended Magazine | Grit |
-| 18k | 0% | 13.0 | 13.9 | +0% | Cultist Sacrifice, Battle Vest, Close Quarters, Enduring Speed, Fortitude, Restorative Shot, Swift Striker | - | Grit |
-| 18k | 10% | 13.0 | 16.6 | -10% | Cultist Sacrifice, Battle Vest, Close Quarters, Enduring Speed, Fortitude, Restorative Shot, Swift Striker | Titanic Magazine | Rusted Barrel, Enchanter's Emblem |
-| 18k | 25% | 13.0 | 16.7 | -11% | Cultist Sacrifice, Battle Vest, Close Quarters, Enduring Speed, Fortitude, Restorative Shot, Swift Striker | Titanic Magazine | Grit, Enchanter's Emblem |
-| 27k | 0% | 17.9 | 17.9 | +0% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Titanic Magazine, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | - | - |
-| 27k | 10% | 17.9 | 22.8 | -7% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Titanic Magazine, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Close Quarters, Weighted Shots, Restorative Shot | Escalating Resilience, Enchanter's Emblem |
-| 27k | 25% | 17.9 | 23.6 | -12% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Titanic Magazine, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Close Quarters, Weighted Shots, Restorative Shot | Metal Skin, Enchanter's Emblem |
-| 37k | 0% | 16.4 | 26.1 | +8% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Titanic Magazine, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Silencer, Close Quarters, Berserker, Weighted Shots | Siphon Bullets, Cheat Death, Restorative Shot, Enchanter's Emblem |
-| 37k | 10% | 16.4 | 26.9 | -9% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Titanic Magazine, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Close Quarters, Berserker, Weighted Shots | Cheat Death, Restorative Shot, Enchanter's Emblem |
-| 37k | 25% | 16.4 | 26.9 | -9% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Titanic Magazine, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Close Quarters, Berserker, Weighted Shots | Cheat Death, Restorative Shot, Enchanter's Emblem |
-| 50k | 0% | 24.5 | 26.9 | +2% | Cultist Sacrifice, Silencer, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Weighted Shots | Headhunter |
-| 50k | 10% | 24.5 | 28.9 | -7% | Cultist Sacrifice, Silencer, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Weighted Shots | Leech |
-| 50k | 25% | 24.5 | 32.0 | -20% | Cultist Sacrifice, Silencer, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Titanic Magazine, Weighted Shots | Spellbreaker, Enchanter's Emblem |
+| 10k | 0% | 12.7 | 12.7 | +0% | Cultist Sacrifice, Battle Vest, Close Quarters, Restorative Shot | - | - |
+| 10k | 10% | 12.7 | 14.6 | -4% | Cultist Sacrifice, Battle Vest, Close Quarters, Restorative Shot | Extended Magazine | Grit |
+| 10k | 25% | 12.7 | 14.6 | -4% | Cultist Sacrifice, Battle Vest, Close Quarters, Restorative Shot | Extended Magazine | Grit |
+| 18k | 0% | 14.9 | 14.9 | +0% | Cultist Sacrifice, Battle Vest, Close Quarters, Enduring Speed, Fortitude, Restorative Shot, Swift Striker | - | - |
+| 18k | 10% | 14.9 | 16.9 | -9% | Cultist Sacrifice, Battle Vest, Close Quarters, Enduring Speed, Fortitude, Restorative Shot, Swift Striker | Bullet Lifesteal, Extended Magazine | Rusted Barrel, Enchanter's Emblem |
+| 18k | 25% | 14.9 | 16.9 | -9% | Cultist Sacrifice, Battle Vest, Close Quarters, Enduring Speed, Fortitude, Restorative Shot, Swift Striker | Bullet Lifesteal, Extended Magazine | Rusted Barrel, Enchanter's Emblem |
+| 27k | 0% | 17.3 | 17.3 | +0% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | - | - |
+| 27k | 10% | 17.3 | 22.7 | -9% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Titanic Magazine, Weighted Shots, Restorative Shot | Escalating Resilience, Enchanter's Emblem, Rebuttal |
+| 27k | 25% | 17.3 | 22.9 | -24% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Bullet Lifesteal, Close Quarters, Titanic Magazine, Enduring Speed (upgraded to Juggernaut), Weighted Shots, Restorative Shot | Juggernaut, Rusted Barrel, Enchanter's Emblem, Rebuttal |
+| 37k | 0% | 12.3 | 27.2 | +0% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Close Quarters, Berserker, Titanic Magazine, Hollow Point, Weighted Shots | Vampiric Burst, Siphon Bullets, Escalating Resilience, Restorative Shot |
+| 37k | 10% | 12.3 | 28.2 | -7% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Close Quarters, Berserker, Titanic Magazine, Hollow Point, Weighted Shots | Siphon Bullets, Metal Skin, Extended Magazine, Cheat Death |
+| 37k | 25% | 12.3 | 29.3 | -16% | Cultist Sacrifice, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Swift Striker | Close Quarters, Berserker, Titanic Magazine, Hollow Point, Weighted Shots | Siphon Bullets, Metal Skin, Cheat Death, Restorative Shot |
+| 50k | 0% | 25.7 | 25.7 | +0% | Cultist Sacrifice, Silencer, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Weighted Shots, Swift Striker | - | - |
+| 50k | 10% | 25.7 | 29.9 | -10% | Cultist Sacrifice, Silencer, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Weighted Shots, Swift Striker | Vampiric Burst, Titanic Magazine, Enduring Speed (upgraded to Juggernaut) | Juggernaut, Fury Trance, Headhunter |
+| 50k | 25% | 25.7 | 32.0 | -22% | Cultist Sacrifice, Silencer, Battle Vest, Spirit Resilience, Enduring Speed, Fleetfoot, Fortitude, Weighted Shots, Swift Striker | Vampiric Burst, Siphon Bullets, Titanic Magazine, Enduring Speed (upgraded to Juggernaut) | Juggernaut, Fury Trance, Spellbreaker, Headhunter |
 
 ## Victor
 
 | Souls | Margin | Popular alive (s) | Best alive (s) | Damage vs popular | Core (kept) | Swapped out | Added |
 |---|---|---|---|---|---|---|---|
-| 10k | 0% | 31.0 | 34.0 | +5% | Improved Spirit, Torment Pulse, Spirit Lifesteal | Enduring Speed | Enchanter's Emblem |
-| 10k | 10% | 31.0 | 34.0 | +5% | Improved Spirit, Torment Pulse, Spirit Lifesteal | Enduring Speed | Enchanter's Emblem |
-| 10k | 25% | 31.0 | 34.0 | +5% | Improved Spirit, Torment Pulse, Spirit Lifesteal | Enduring Speed | Enchanter's Emblem |
-| 18k | 0% | 35.6 | 41.3 | +16% | Improved Spirit, Torment Pulse, Spirit Lifesteal, Enduring Speed, Healing Booster | Mystic Expansion, Opening Rounds, Mystic Vulnerability, Extra Regen, Extra Charge | Melee Lifesteal, Spirit Snatch, Enchanter's Emblem |
-| 18k | 10% | 35.6 | 44.7 | -8% | Improved Spirit, Torment Pulse, Spirit Lifesteal, Enduring Speed, Healing Booster | Mystic Expansion, Opening Rounds, Extra Regen | Restorative Locket, Enchanter's Emblem |
-| 18k | 25% | 35.6 | 47.7 | -16% | Improved Spirit, Torment Pulse, Spirit Lifesteal, Enduring Speed, Healing Booster | Mystic Expansion, Opening Rounds, Mystic Vulnerability, Extra Regen, Extra Charge | Suppressor, Spirit Resilience, Extra Health |
-| 27k | 0% | 43.2 | 54.0 | +1% | Improved Spirit, Torment Pulse, Mystic Expansion, Infuser, Enduring Speed, Healing Booster | Compress Cooldown, Opening Rounds, Mystic Vulnerability, Healbane, Extra Regen, Fleetfoot | Spirit Shredder, Suppressor, Cold Front, Spirit Resilience, Extra Charge |
-| 27k | 10% | 43.2 | 55.2 | -8% | Improved Spirit, Torment Pulse, Mystic Expansion, Infuser, Enduring Speed, Healing Booster | Compress Cooldown, Opening Rounds, Healbane, Extra Regen, Fleetfoot | Suppressor, Spirit Resilience, Extra Charge, Enchanter's Emblem |
-| 27k | 25% | 43.2 | 55.2 | -8% | Improved Spirit, Torment Pulse, Mystic Expansion, Infuser, Enduring Speed, Healing Booster | Compress Cooldown, Opening Rounds, Healbane, Extra Regen, Fleetfoot | Suppressor, Spirit Resilience, Extra Charge, Enchanter's Emblem |
-| 37k | 0% | 46.5 | 56.2 | +3% | Improved Spirit, Torment Pulse, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Healbane, Extra Regen, Superior Cooldown, Warp Stone | Metal Skin, Suppressor, Spirit Resilience, Extra Charge |
-| 37k | 10% | 46.5 | 56.8 | -8% | Improved Spirit, Torment Pulse, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Greater Expansion, Healbane, Extra Regen, Superior Cooldown, Warp Stone | Rapid Recharge, Spirit Resilience, Bullet Resilience, Extra Health, Enchanter's Emblem |
-| 37k | 25% | 46.5 | 56.8 | -8% | Improved Spirit, Torment Pulse, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Greater Expansion, Healbane, Extra Regen, Superior Cooldown, Warp Stone | Rapid Recharge, Spirit Resilience, Bullet Resilience, Extra Health, Enchanter's Emblem |
-| 50k | 0% | 46.7 | 56.7 | +1% | Improved Spirit, Torment Pulse, Greater Expansion, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Refresher, Enduring Speed (upgraded to Juggernaut), Ethereal Shift, Superior Cooldown, Warp Stone | Rapid Recharge, Debuff Reducer, Juggernaut, Metal Skin, Spirit Resilience, Enchanter's Emblem |
-| 50k | 10% | 46.7 | 56.7 | +1% | Improved Spirit, Torment Pulse, Greater Expansion, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Refresher, Enduring Speed (upgraded to Juggernaut), Ethereal Shift, Superior Cooldown, Warp Stone | Rapid Recharge, Debuff Reducer, Juggernaut, Metal Skin, Spirit Resilience, Enchanter's Emblem |
-| 50k | 25% | 46.7 | 56.7 | +1% | Improved Spirit, Torment Pulse, Greater Expansion, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Refresher, Enduring Speed (upgraded to Juggernaut), Ethereal Shift, Superior Cooldown, Warp Stone | Rapid Recharge, Debuff Reducer, Juggernaut, Metal Skin, Spirit Resilience, Enchanter's Emblem |
+| 10k | 0% | 30.9 | 33.8 | +5% | Improved Spirit, Torment Pulse, Spirit Lifesteal | Enduring Speed | Enchanter's Emblem |
+| 10k | 10% | 30.9 | 33.8 | +5% | Improved Spirit, Torment Pulse, Spirit Lifesteal | Enduring Speed | Enchanter's Emblem |
+| 10k | 25% | 30.9 | 33.8 | +5% | Improved Spirit, Torment Pulse, Spirit Lifesteal | Enduring Speed | Enchanter's Emblem |
+| 18k | 0% | 35.0 | 40.6 | +1% | Improved Spirit, Torment Pulse, Spirit Lifesteal, Enduring Speed, Healing Booster | Mystic Expansion, Mystic Vulnerability, Extra Regen | Spirit Sap, Enchanter's Emblem |
+| 18k | 10% | 35.0 | 44.6 | -4% | Improved Spirit, Torment Pulse, Spirit Lifesteal, Enduring Speed, Healing Booster | Mystic Expansion, Opening Rounds, Mystic Vulnerability, Extra Regen, Extra Charge | Spirit Sap, Suppressor, Rusted Barrel, Enchanter's Emblem |
+| 18k | 25% | 35.0 | 47.0 | -16% | Improved Spirit, Torment Pulse, Spirit Lifesteal, Enduring Speed, Healing Booster | Mystic Expansion, Opening Rounds, Mystic Vulnerability, Extra Regen | Suppressor, Spirit Resilience |
+| 27k | 0% | 42.2 | 53.7 | +1% | Improved Spirit, Torment Pulse, Mystic Expansion, Infuser, Enduring Speed, Healing Booster | Compress Cooldown, Mystic Vulnerability, Healbane, Fleetfoot, Rebuttal | Rapid Recharge, Mystic Regeneration, Cold Front, Spirit Resilience |
+| 27k | 10% | 42.2 | 54.5 | -8% | Improved Spirit, Torment Pulse, Mystic Expansion, Infuser, Enduring Speed, Healing Booster | Compress Cooldown, Mystic Vulnerability, Healbane, Fleetfoot, Rebuttal | Rapid Recharge, Mystic Regeneration, Spirit Resilience, Enchanter's Emblem |
+| 27k | 25% | 42.2 | 54.5 | -8% | Improved Spirit, Torment Pulse, Mystic Expansion, Infuser, Enduring Speed, Healing Booster | Compress Cooldown, Mystic Vulnerability, Healbane, Fleetfoot, Rebuttal | Rapid Recharge, Mystic Regeneration, Spirit Resilience, Enchanter's Emblem |
+| 37k | 0% | 45.2 | 57.2 | +5% | Improved Spirit, Torment Pulse, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Mystic Expansion, Healbane, Superior Cooldown, Warp Stone, Fleetfoot | Rapid Recharge, Spirit Resilience, Bullet Resilience, Enchanter's Emblem |
+| 37k | 10% | 45.2 | 57.2 | +5% | Improved Spirit, Torment Pulse, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Mystic Expansion, Healbane, Superior Cooldown, Warp Stone, Fleetfoot | Rapid Recharge, Spirit Resilience, Bullet Resilience, Enchanter's Emblem |
+| 37k | 25% | 45.2 | 57.2 | +5% | Improved Spirit, Torment Pulse, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Mystic Expansion, Healbane, Superior Cooldown, Warp Stone, Fleetfoot | Rapid Recharge, Spirit Resilience, Bullet Resilience, Enchanter's Emblem |
+| 50k | 0% | 52.4 | 56.4 | +8% | Improved Spirit, Torment Pulse, Greater Expansion, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Transcendent Cooldown, Ethereal Shift, Warp Stone, Rebuttal | Leech, Metal Skin, Spellbreaker, Extra Charge |
+| 50k | 10% | 52.4 | 56.4 | +8% | Improved Spirit, Torment Pulse, Greater Expansion, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Transcendent Cooldown, Ethereal Shift, Warp Stone, Rebuttal | Leech, Metal Skin, Spellbreaker, Extra Charge |
+| 50k | 25% | 52.4 | 56.4 | +8% | Improved Spirit, Torment Pulse, Greater Expansion, Infuser, Enduring Speed, Healing Booster, Escalating Exposure | Transcendent Cooldown, Ethereal Shift, Warp Stone, Rebuttal | Leech, Metal Skin, Spellbreaker, Extra Charge |

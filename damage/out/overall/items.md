@@ -6,178 +6,178 @@ Count of heroes whose build holds the item, per budget. Slot spend = mean souls 
 
 | Item | Overall | Damage (dummy 15 s) | Popular |
 |---|---:|---:|---:|
-| Guardian Ward | 37 | 0 | 2 |
-| Enchanter's Emblem | 27 | 3 | 6 |
-| Mystic Shot | 11 | 35 | 3 |
-| Torment Pulse | 17 | 0 | 3 |
-| Mystic Burst | 6 | 13 | 19 |
-| Improved Spirit | 4 | 16 | 13 |
-| Mystic Expansion | 6 | 6 | 14 |
-| Extra Charge | 5 | 7 | 12 |
-| Mystic Vulnerability | 9 | 3 | 1 |
-| Cold Front | 3 | 18 | 2 |
-| Close Quarters | 5 | 4 | 8 |
-| Battle Vest | 6 | 1 | 7 |
-| Titanic Magazine | 3 | 12 | 4 |
+| Enchanter's Emblem | 31 | 3 | 6 |
+| Mystic Shot | 11 | 36 | 3 |
+| Guardian Ward | 23 | 0 | 2 |
+| Torment Pulse | 19 | 0 | 4 |
+| Improved Spirit | 5 | 15 | 13 |
+| Mystic Expansion | 5 | 5 | 14 |
+| Mystic Burst | 3 | 10 | 14 |
+| Battle Vest | 7 | 1 | 10 |
+| Extra Charge | 4 | 8 | 11 |
+| Mystic Vulnerability | 9 | 2 | 1 |
+| Spirit Snatch | 7 | 5 | 2 |
+| Titanic Magazine | 4 | 10 | 4 |
+| Cold Front | 2 | 16 | 4 |
+| Melee Charge | 8 | 0 | 2 |
+| Opening Rounds | 2 | 10 | 9 |
+| Kinetic Dash | 7 | 2 | 1 |
 | Extra Spirit | 3 | 6 | 7 |
-| Opening Rounds | 1 | 8 | 10 |
-| Kinetic Dash | 6 | 2 | 1 |
-| Melee Charge | 6 | 0 | 2 |
-| Spirit Snatch | 4 | 4 | 2 |
-| Spirit Strike | 1 | 9 | 4 |
-| Spirit Resilience | 5 | 0 | 0 |
-| Quicksilver Reload | 2 | 3 | 6 |
-| Headhunter | 4 | 1 | 1 |
-| Stalker | 2 | 0 | 7 |
-| Restorative Shot | 1 | 0 | 10 |
-| Suppressor | 3 | 0 | 3 |
+| Stalker | 5 | 0 | 7 |
+| Quicksilver Reload | 4 | 3 | 6 |
+| Close Quarters | 1 | 4 | 9 |
+| Spirit Shielding | 4 | 0 | 2 |
+| Suppressor | 4 | 0 | 1 |
+| Spirit Resilience | 4 | 0 | 0 |
+| Headhunter | 3 | 2 | 1 |
+| Alchemical Fire | 0 | 12 | 0 |
 
 | Slot spend | Overall | Damage | Popular |
 |---|---:|---:|---:|
-| weapon | 1982 | 4236 | 2782 |
-| spirit | 2927 | 3600 | 3145 |
-| vitality | 3091 | 164 | 1982 |
+| weapon | 1927 | 4545 | 2673 |
+| spirit | 3218 | 3291 | 3273 |
+| vitality | 2855 | 164 | 1891 |
 
 ## 18000 net worth
 
 | Item | Overall | Damage (dummy 15 s) | Popular |
 |---|---:|---:|---:|
-| Heroic Aura | 43 | 0 | 1 |
-| Enchanter's Emblem | 33 | 9 | 10 |
-| Mystic Shot | 16 | 39 | 7 |
-| Spirit Resilience | 23 | 0 | 0 |
-| Torment Pulse | 17 | 1 | 5 |
-| Sprint Boots | 19 | 0 | 0 |
-| Titanic Magazine | 10 | 15 | 7 |
-| Toxic Bullets | 6 | 25 | 3 |
-| Improved Spirit | 2 | 20 | 19 |
-| Spirit Snatch | 10 | 9 | 6 |
-| Kinetic Dash | 11 | 2 | 2 |
-| Decay | 2 | 30 | 1 |
-| Mystic Expansion | 5 | 3 | 18 |
-| Spirit Lifesteal | 10 | 0 | 6 |
-| Spirit Shielding | 10 | 0 | 4 |
-| Battle Vest | 6 | 5 | 11 |
-| Greater Expansion | 10 | 2 | 2 |
-| Close Quarters | 6 | 7 | 8 |
-| Alchemical Fire | 4 | 18 | 0 |
-| Healbane | 2 | 0 | 22 |
-| Mystic Burst | 2 | 6 | 15 |
-| Extra Charge | 4 | 7 | 8 |
-| Opening Rounds | 2 | 9 | 11 |
-| Rapid Recharge | 2 | 11 | 8 |
-| Mystic Vulnerability | 3 | 9 | 7 |
+| Heroic Aura | 44 | 0 | 1 |
+| Enchanter's Emblem | 35 | 7 | 9 |
+| Mystic Shot | 9 | 39 | 6 |
+| Torment Pulse | 17 | 1 | 6 |
+| Titanic Magazine | 11 | 17 | 5 |
+| Battle Vest | 11 | 6 | 15 |
+| Toxic Bullets | 8 | 23 | 4 |
+| Spirit Resilience | 16 | 0 | 0 |
+| Sprint Boots | 15 | 0 | 0 |
+| Mystic Expansion | 6 | 5 | 19 |
+| Spirit Snatch | 8 | 10 | 7 |
+| Improved Spirit | 1 | 17 | 19 |
+| Spirit Shielding | 11 | 0 | 5 |
+| Kinetic Dash | 11 | 3 | 1 |
+| Close Quarters | 7 | 5 | 8 |
+| Decay | 1 | 30 | 1 |
+| Spirit Lifesteal | 9 | 0 | 6 |
+| Healbane | 3 | 0 | 22 |
+| Quicksilver Reload | 6 | 4 | 8 |
+| Bullet Resist Shredder | 7 | 0 | 9 |
+| Opening Rounds | 3 | 9 | 12 |
+| Mystic Vulnerability | 5 | 8 | 7 |
+| Stalker | 7 | 0 | 7 |
+| Melee Charge | 7 | 3 | 4 |
+| Cold Front | 1 | 19 | 5 |
 
 | Slot spend | Overall | Damage | Popular |
 |---|---:|---:|---:|
-| weapon | 6036 | 7782 | 4182 |
-| spirit | 4309 | 6855 | 5673 |
-| vitality | 4800 | 564 | 5182 |
+| weapon | 6400 | 8018 | 4291 |
+| spirit | 3745 | 6655 | 5582 |
+| vitality | 4964 | 527 | 5236 |
 
 ## 27000 net worth
 
 | Item | Overall | Damage (dummy 15 s) | Popular |
 |---|---:|---:|---:|
 | Heroic Aura | 44 | 0 | 1 |
-| Enchanter's Emblem | 30 | 8 | 11 |
-| Mystic Shot | 18 | 39 | 6 |
-| Spirit Resilience | 23 | 0 | 9 |
+| Enchanter's Emblem | 32 | 13 | 13 |
+| Mystic Shot | 15 | 37 | 7 |
+| Kinetic Dash | 20 | 3 | 1 |
+| Cheat Death | 21 | 0 | 0 |
+| Toxic Bullets | 10 | 26 | 6 |
+| Spirit Resilience | 17 | 0 | 10 |
 | Greater Expansion | 17 | 4 | 6 |
-| Alchemical Fire | 14 | 19 | 0 |
-| Spirit Shielding | 18 | 0 | 5 |
-| Opening Rounds | 13 | 7 | 13 |
-| Titanic Magazine | 10 | 20 | 8 |
-| Torment Pulse | 16 | 3 | 6 |
-| Toxic Bullets | 8 | 27 | 5 |
-| Spirit Snatch | 13 | 9 | 8 |
-| Decay | 6 | 34 | 1 |
-| Kinetic Dash | 14 | 6 | 2 |
-| Cheat Death | 15 | 0 | 0 |
-| Improved Spirit | 1 | 21 | 20 |
-| Tankbuster | 8 | 6 | 14 |
-| Spirit Lifesteal | 11 | 1 | 7 |
-| Escalating Exposure | 2 | 30 | 3 |
-| Stalker | 10 | 2 | 7 |
-| Healbane | 4 | 1 | 25 |
-| Rapid Recharge | 4 | 11 | 12 |
-| Bullet Resist Shredder | 9 | 0 | 8 |
-| Superior Duration | 7 | 3 | 8 |
-| Mystic Expansion | 3 | 4 | 15 |
+| Alchemical Fire | 13 | 20 | 0 |
+| Torment Pulse | 16 | 4 | 6 |
+| Decay | 5 | 34 | 1 |
+| Titanic Magazine | 7 | 19 | 8 |
+| Opening Rounds | 10 | 8 | 10 |
+| Superior Duration | 12 | 5 | 6 |
+| Spirit Snatch | 10 | 8 | 8 |
+| Bullet Resist Shredder | 10 | 0 | 10 |
+| Improved Spirit | 2 | 15 | 18 |
+| Spirit Shielding | 10 | 0 | 7 |
+| Stalker | 9 | 2 | 7 |
+| Tankbuster | 6 | 4 | 14 |
+| Bullet Lifesteal | 10 | 0 | 3 |
+| Escalating Exposure | 1 | 26 | 3 |
+| Mystic Expansion | 4 | 3 | 15 |
+| Rapid Recharge | 2 | 12 | 12 |
+| Healbane | 2 | 0 | 23 |
 
 | Slot spend | Overall | Damage | Popular |
 |---|---:|---:|---:|
-| weapon | 8982 | 10455 | 5964 |
-| spirit | 6691 | 13055 | 9891 |
-| vitality | 8309 | 491 | 7800 |
+| weapon | 9182 | 10945 | 6164 |
+| spirit | 6527 | 12309 | 9745 |
+| vitality | 8273 | 745 | 7618 |
 
 ## 37000 net worth
 
 | Item | Overall | Damage (dummy 15 s) | Popular |
 |---|---:|---:|---:|
 | Heroic Aura | 44 | 0 | 1 |
-| Enchanter's Emblem | 32 | 12 | 12 |
-| Greater Expansion | 27 | 18 | 17 |
-| Escalating Exposure | 15 | 37 | 8 |
-| Decay | 16 | 36 | 1 |
-| Spirit Resilience | 24 | 0 | 12 |
-| Mystic Shot | 14 | 34 | 7 |
-| Alchemical Fire | 24 | 9 | 0 |
-| Cheat Death | 25 | 0 | 1 |
-| Superior Duration | 12 | 17 | 15 |
-| Toxic Bullets | 10 | 22 | 8 |
-| Kinetic Dash | 17 | 3 | 2 |
-| Torment Pulse | 14 | 6 | 8 |
-| Healbane | 8 | 1 | 25 |
+| Enchanter's Emblem | 33 | 13 | 13 |
+| Greater Expansion | 27 | 11 | 16 |
+| Cheat Death | 33 | 0 | 1 |
+| Mystic Shot | 16 | 37 | 7 |
+| Alchemical Fire | 25 | 15 | 0 |
+| Escalating Exposure | 10 | 37 | 8 |
+| Spirit Resilience | 19 | 0 | 12 |
+| Kinetic Dash | 21 | 2 | 1 |
+| Toxic Bullets | 9 | 25 | 9 |
+| Decay | 8 | 35 | 1 |
+| Superior Duration | 10 | 14 | 13 |
+| Torment Pulse | 13 | 8 | 9 |
+| Titanic Magazine | 10 | 15 | 9 |
+| Stalker | 13 | 5 | 7 |
+| Sprint Boots | 16 | 0 | 0 |
 | Spirit Snatch | 10 | 9 | 8 |
-| Stalker | 11 | 5 | 7 |
-| Titanic Magazine | 6 | 17 | 8 |
-| Diviner's Kevlar | 14 | 0 | 0 |
-| Tankbuster | 7 | 4 | 16 |
-| Superior Cooldown | 4 | 5 | 20 |
-| Sprint Boots | 12 | 0 | 0 |
-| Rapid Recharge | 3 | 13 | 13 |
-| Spirit Burn | 10 | 0 | 5 |
-| Bullet Resist Shredder | 7 | 0 | 9 |
-| Opening Rounds | 3 | 7 | 11 |
+| Diviner's Kevlar | 13 | 1 | 0 |
+| Opening Rounds | 6 | 8 | 11 |
+| Tankbuster | 5 | 3 | 17 |
+| Battle Vest | 3 | 8 | 15 |
+| Healbane | 1 | 1 | 27 |
+| Rapid Recharge | 2 | 11 | 13 |
+| Bullet Resist Shredder | 6 | 1 | 10 |
+| Blood Tribute | 8 | 4 | 0 |
 
 | Slot spend | Overall | Damage | Popular |
 |---|---:|---:|---:|
-| weapon | 9509 | 10400 | 7509 |
-| spirit | 11927 | 21436 | 14564 |
-| vitality | 11127 | 727 | 9891 |
+| weapon | 11073 | 12600 | 8055 |
+| spirit | 9727 | 19073 | 14073 |
+| vitality | 11836 | 1055 | 9255 |
 
 ## 50000 net worth
 
 | Item | Overall | Damage (dummy 15 s) | Popular |
 |---|---:|---:|---:|
-| Greater Expansion | 34 | 20 | 20 |
-| Escalating Exposure | 28 | 38 | 11 |
+| Greater Expansion | 33 | 22 | 22 |
+| Escalating Exposure | 29 | 37 | 13 |
 | Heroic Aura | 44 | 0 | 1 |
-| Alchemical Fire | 31 | 25 | 0 |
-| Cheat Death | 37 | 0 | 1 |
-| Spirit Resilience | 23 | 0 | 20 |
-| Enchanter's Emblem | 21 | 13 | 11 |
-| Blood Tribute | 23 | 5 | 0 |
-| Spirit Burn | 19 | 0 | 17 |
-| Mystic Shot | 11 | 32 | 7 |
-| Superior Duration | 12 | 20 | 16 |
-| Diviner's Kevlar | 18 | 11 | 1 |
-| Torment Pulse | 15 | 6 | 9 |
-| Toxic Bullets | 7 | 26 | 8 |
-| Decay | 7 | 32 | 1 |
-| Kinetic Dash | 15 | 5 | 2 |
-| Rapid Recharge | 8 | 12 | 16 |
-| Boundless Spirit | 3 | 18 | 21 |
-| Titanic Magazine | 7 | 15 | 8 |
-| Spirit Snatch | 8 | 10 | 8 |
-| Healbane | 6 | 2 | 22 |
-| Stalker | 9 | 7 | 7 |
-| Sprint Boots | 13 | 0 | 0 |
-| Focus Lens | 2 | 29 | 0 |
-| Tankbuster | 4 | 2 | 21 |
+| Alchemical Fire | 32 | 22 | 0 |
+| Cheat Death | 34 | 0 | 1 |
+| Spirit Resilience | 23 | 0 | 16 |
+| Superior Duration | 15 | 18 | 15 |
+| Spirit Burn | 21 | 0 | 14 |
+| Mystic Shot | 12 | 32 | 6 |
+| Diviner's Kevlar | 20 | 10 | 2 |
+| Enchanter's Emblem | 15 | 14 | 11 |
+| Blood Tribute | 20 | 7 | 0 |
+| Boundless Spirit | 6 | 18 | 22 |
+| Torment Pulse | 14 | 7 | 8 |
+| Toxic Bullets | 8 | 24 | 9 |
+| Stalker | 14 | 3 | 7 |
+| Decay | 5 | 35 | 1 |
+| Titanic Magazine | 9 | 14 | 9 |
+| Kinetic Dash | 15 | 2 | 1 |
+| Spirit Snatch | 8 | 9 | 8 |
+| Guardian Ward | 12 | 2 | 1 |
+| Rapid Recharge | 3 | 13 | 15 |
+| Sprint Boots | 12 | 0 | 0 |
+| Tankbuster | 4 | 2 | 20 |
+| Focus Lens | 1 | 29 | 0 |
 
 | Slot spend | Overall | Damage | Popular |
 |---|---:|---:|---:|
-| weapon | 13073 | 14836 | 9145 |
-| spirit | 16455 | 26218 | 20345 |
-| vitality | 13982 | 2509 | 12091 |
+| weapon | 13000 | 15164 | 9636 |
+| spirit | 16800 | 25836 | 20200 |
+| vitality | 13655 | 2545 | 11600 |

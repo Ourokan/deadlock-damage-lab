@@ -101,12 +101,12 @@
     "value": 50.0
    },
    "GrowthPerMeter": {
-    "value": 0.5,
-    "raw": "0.5m"
+    "value": 0.475,
+    "raw": "0.475m"
    },
    "InitialWidth": {
-    "value": 1.0,
-    "raw": "1m"
+    "value": 1.5,
+    "raw": "1.5m"
    },
    "SlowDuration": {
     "value": 4.0,
@@ -1371,7 +1371,7 @@
   "description": {
    "desc": "Sacrifice some of your health to launch a bomb that deals damage after a brief arm time.Self damage type is Spirit and can be mitigated.",
    "quip": "Sacrifice some health to launch a damaging bomb",
-   "t2_desc": "+2m Radius and +50.0 Damage.",
+   "t2_desc": "+2m Radius and +45.0 Damage.",
    "t3_desc": "Bombs leave a toxic mess on the ground, dealing 30.0% of the original damage per second, for 6s."
   },
   "properties": {
@@ -1389,18 +1389,18 @@
     "value": 1.0
    },
    "SelfDamagePct": {
-    "value": 30.0,
+    "value": 50.0,
     "label": "Health Cost",
     "postfix": "%"
    },
    "Damage": {
-    "value": 90.0,
+    "value": 85.0,
     "label": "Damage",
     "scale": {
      "class_name": "scale_function_tech_damage",
      "subclass_name": "Damage_scale_function",
      "specific_stat_scale_type": "ETechPower",
-     "stat_scale": 1.35
+     "stat_scale": 1.3
     }
    },
    "Radius": {
@@ -1416,7 +1416,7 @@
     }
    },
    "ArmingDuration": {
-    "value": 0.65,
+    "value": 0.8,
     "label": "Arming Duration",
     "postfix": "s"
    },
@@ -1435,7 +1435,7 @@
     "AbilityCooldown": -5.0
    },
    {
-    "Damage": 50.0,
+    "Damage": 45.0,
     "Radius": 2.0
    },
    {
@@ -2226,7 +2226,7 @@
     "value": 25.0
    },
    "CardResourceGenPctScale": {
-    "value": 85.0,
+    "value": 68.0,
     "label": "Card Summon Rate",
     "postfix": "%",
     "scale": {
@@ -2463,7 +2463,7 @@
     "AbilityDuration": 3.0
    },
    {
-    "MagicDamagePerBullet": 0.045,
+    "MagicDamagePerBullet": 0.03,
     "UnlimitedAmmo": 1.0
    }
   ],
@@ -3428,7 +3428,7 @@
    "desc": "Charge up a powerful shot of time energy, dealing spirit damage and applying a Time-Stop to enemies hit. The damage dealt increases with weapon damage. Move speed is increased while charging. While in the air and charging, to timeslow your movement.",
    "quip": "Charge up your weapon to deal high damage and timestop",
    "t2_desc": "-12.0s CooldownIncreases Speed Scaling",
-   "t3_desc": "+2s Charge Hold Duration and +55% Damage Scaling"
+   "t3_desc": "+2s Charge Hold Duration and +40% Damage Scaling"
   },
   "properties": {
    "AbilityCooldown": {
@@ -3482,7 +3482,7 @@
      "class_name": "scale_function_kinetic_carbine_damage",
      "subclass_name": "MaxBonusBulletDamage_scale_function",
      "specific_stat_scale_type": "EWeaponPower",
-     "stat_scale": 125.0
+     "stat_scale": 110.0
     }
    },
    "HeadshotBonus": {
@@ -3557,7 +3557,7 @@
    },
    {
     "SpeedBoostDuration": 2.0,
-    "MaxBonusBulletDamage": 55.0
+    "MaxBonusBulletDamage": 40.0
    }
   ],
   "weapon_info": null
@@ -4190,7 +4190,7 @@
    "desc": "Kelvin creates a floating trail of ice and snow that gives movement bonuses to him and his allies. Kelvin gains 60% slow resistance for the duration. Enemies can also walk on the floating trail. Press Dash / Crouch / slide to travel up or down while in Ice Path.",
    "quip": "Speed around on a floating path of ice",
    "t1_desc": "+2m Move Speed and +35% Bullet Resist for Kelvin while on Ice Path",
-   "t3_desc": "+35% Spirit and +20 Spirit for Kelvin while on Ice Path"
+   "t3_desc": "+30% Spirit and +20 Spirit for Kelvin while on Ice Path"
   },
   "properties": {
    "AbilityCooldown": {
@@ -4329,7 +4329,7 @@
     "AbilityCooldown": -25.0
    },
    {
-    "BonusSpiritPct": 35.0,
+    "BonusSpiritPct": 30.0,
     "BonusSpirit": 20.0
    }
   ],
@@ -4353,7 +4353,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 28.0,
+    "value": 29.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -4389,7 +4389,7 @@
      "class_name": "scale_function_tech_damage",
      "subclass_name": "DPS_scale_function",
      "specific_stat_scale_type": "ETechPower",
-     "stat_scale": 0.38
+     "stat_scale": 0.32
     }
    },
    "TickRate": {
@@ -4444,7 +4444,7 @@
     ]
    },
    "MaxSlowTime": {
-    "value": 2.0,
+    "value": 2.5,
     "label": "Time To Max Debuff",
     "postfix": "s"
    },
@@ -4487,7 +4487,7 @@
     "MaxFireRateSlowPercent": 25.0
    },
    {
-    "DPS": 0.6
+    "DPS": 0.5
    },
    {
     "BeamSplit": 0.93,
@@ -5360,7 +5360,7 @@
     "scale": {
      "class_name": "scale_function_tech_damage",
      "subclass_name": "Damage_scale_function",
-     "stat_scale": 1.116
+     "stat_scale": 0.9
     }
    },
    "DebuffDuration": {
@@ -6137,7 +6137,7 @@
    "desc": "Dash forward before slashing all enemies in a circle, dealing melee damage. If the ability hits at least one hero, heal a small amount of health.",
    "quip": "Dash forward and slash enemies",
    "t2_desc": "Heroes killed within 3s grant +200 souls",
-   "t3_desc": "+90 Damage & On Hero Hit: 50% Cooldown Refund"
+   "t3_desc": "+100 Damage & On Hero Hit: 60% Cooldown Refund"
   },
   "properties": {
    "AbilityCooldown": {
@@ -6242,8 +6242,8 @@
     "BountyDuration": 3.0
    },
    {
-    "CooldownRefundPercent": 50.0,
-    "ImpactDamage": 90.0
+    "CooldownRefundPercent": 60.0,
+    "ImpactDamage": 100.0
    }
   ],
   "weapon_info": null
@@ -7412,8 +7412,8 @@
   "description": {
    "desc": "Perform a dash forward, damaging enemies along the path. Hit Enemies have their spirit resist reduced. This debuff can stack.",
    "quip": "Dash ahead, damaging all enemies along the path",
-   "t2_desc": "-4% Spirit Resist+2m Dash Range",
-   "t3_desc": "+50 Impact Damage-2s Cooldown per Hero hit."
+   "t2_desc": "+50 Impact Damage+2m Dash Range",
+   "t3_desc": "-4% Spirit Resist-2s Cooldown per Hero hit."
   },
   "properties": {
    "AbilityCooldown": {
@@ -7508,11 +7508,11 @@
     "AbilityCooldown": -6.0
    },
    {
-    "TechArmorDamageReduction": -4.0,
+    "ImpactDamage": 50.0,
     "DashRange": 2.0
    },
    {
-    "ImpactDamage": 50.0,
+    "TechArmorDamageReduction": -4.0,
     "CooldownReductionOnHit": 2.0,
     "CooldownReductionOnHitNonHero": 1.0,
     "MaxCooldownReductionsFromHits": 8.0
@@ -7603,7 +7603,7 @@
    "quip": "Travel to a low health hero and instantly kill it",
    "t1_desc": "+6 m Range+2 m/s in Full Rage.",
    "t2_desc": "+16% Full Rage Bonus Damage-25s Cooldown",
-   "t3_desc": "+10% Enemy Health Threshold",
+   "t3_desc": "+8% Enemy Health Threshold",
    "active": "Active: Leap forward, dealing spirit damage to the first enemy hero. If they are below the kill threshold, execute them instead.Finishing an enemy with Killing Blow lets you recast for 12s",
    "passive": "Passive: Damaging enemies fills you with rage. While at full rage, Shiv gains increased damage and unlocks special properties on his other abilities."
   },
@@ -7724,7 +7724,7 @@
     "AbilityCooldown": -25.0
    },
    {
-    "EnemyHealthPercent": 10.0
+    "EnemyHealthPercent": 8.0
    }
   ],
   "weapon_info": null
@@ -7995,7 +7995,7 @@
   "description": {
    "desc": "Turn yourself into impervious stone and smash into the ground, stunning and damaging enemies nearby. Heals you for a percentage of your max health.",
    "quip": "Turn into impervious stone and stun enemies nearby",
-   "t3_desc": "+0.75s Stun Duration and increased Damage spirit scaling"
+   "t3_desc": "-25s Cooldown and increased Damage spirit scaling"
   },
   "properties": {
    "AbilityCooldown": {
@@ -8088,11 +8088,11 @@
     "MaxHealthRegen": 6.0
    },
    {
-    "AbilityCooldown": -25.0
+    "StunDuration": 0.75
    },
    {
-    "StunDuration": 0.75,
-    "Damage": 1.5
+    "AbilityCooldown": -25.0,
+    "Damage": 1.2
    }
   ],
   "weapon_info": null
@@ -8109,8 +8109,8 @@
   "description": {
    "desc": "Grab an ally and take flight with them. Drop your ally to cause an explosion, dealing spirit damage. You and your ally gain increased Outgoing Damage when flying ends. Cooldown reduced by 30% when used on allies.Taking damage briefly disables using the ability.While lifted, your ally cannot attack and deals -20% damage.",
    "quip": "Death from Above! Fly and drop an ally on enemies",
-   "t1_desc": "On Fly End : 300 Barrier to Ivy and ally that scales with Spirit",
-   "t2_desc": "+32% Slow for 3s on enemies hit",
+   "t1_desc": "+32% Slow for 3s on enemies hit",
+   "t2_desc": "On Fly End : 300 Barrier to Ivy and ally that scales with Spirit",
    "t3_desc": "Silence for 3s on enemies hit.Increases damage and barrier scaling."
   },
   "properties": {
@@ -8227,11 +8227,11 @@
   },
   "upgrades": [
    {
-    "AirDropBulletShield": 0.7
-   },
-   {
     "SlowPercent": 32.0,
     "DebuffDuration": 3.0
+   },
+   {
+    "AirDropBulletShield": 0.7
    },
    {
     "SilenceDuration": 3.0,
@@ -8370,6 +8370,7 @@
   "description": {
    "desc": "Gain a Barrier and bonus move speed.",
    "quip": "Gain a Barrier and move speed",
+   "t1_desc": "+20% Move Speed and +50 Barrier",
    "t2_desc": "-24s Cooldown and +2s Duration",
    "t3_desc": "+30% Debuff Resistance and improved Barrier scaling"
   },
@@ -8418,7 +8419,8 @@
   },
   "upgrades": [
    {
-    "MoveSpeedBonusPct": 20.0
+    "MoveSpeedBonusPct": 20.0,
+    "CombatBarrier": 50.0
    },
    {
     "AbilityCooldown": -24.0,
@@ -8604,10 +8606,10 @@
     }
    },
    "HealthStealPctHero": {
-    "value": 75.0,
+    "value": 90.0,
     "label": "Hero Lifesteal",
     "postfix": "%",
-    "street_brawl_value": "48.75",
+    "street_brawl_value": "58.5",
     "scale": {
      "class_name": "scale_function_single_stat",
      "subclass_name": "HealthStealPctHero_scale_function",
@@ -8615,10 +8617,10 @@
     }
    },
    "HealthStealPct": {
-    "value": 10.0,
+    "value": 15.0,
     "label": "Non-Hero Lifesteal",
     "postfix": "%",
-    "street_brawl_value": "7.5",
+    "street_brawl_value": "11.25",
     "scale": {
      "class_name": "scale_function_single_stat",
      "subclass_name": "HealthStealPct_scale_function",
@@ -10926,7 +10928,7 @@
   "ability_type": "ultimate",
   "boss_damage_scale": 1.0,
   "description": {
-   "desc": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted.After teleporting, gain a Barrier.",
+   "desc": "Target a location on the minimap. After a brief wait, teleport to that location. Taking damage or being Stunned, Immobilized, put to Sleep or Movement Silenced during the wait period causes the teleport to be interrupted.After teleporting, gain a Barrier. to target your base's healing area.",
    "quip": "Teleport to an ally or enemy hero",
    "t1_desc": "+3m Move Speed and +20% Fire Rate",
    "t3_desc": "Cannot be interrupted by damageBarrier gains Spirit Scaling"
@@ -11386,7 +11388,7 @@
   "class_name": "ability_magician_magicbolt",
   "name": "Vexing Bolt",
   "ability_type": "signature",
-  "boss_damage_scale": 0.5,
+  "boss_damage_scale": 1.0,
   "description": {
    "desc": "Fire a bolt of magic that deals Damage, increasing as it travels. If you have an Assistant, they also cast Vexing Bolt at reduced damage. Press Ability 1 to redirect the bolt towards your crosshairs.",
    "quip": "Launch a guided bolt of magic",
@@ -11884,7 +11886,7 @@
     "value": 25.0,
     "label": "Heal Per Kill",
     "scale": {
-     "class_name": "scale_function_tech_damage",
+     "class_name": "scale_function_healing_spirit_scale",
      "subclass_name": "herohealsf",
      "stat_scale": 0.3
     }
@@ -11932,7 +11934,7 @@
   "description": {
    "desc": "Briefly disperse, becoming untargetable and flying to a target location. Can be recast within a brief window.",
    "t1_desc": "On Cast: Gain +25% Fire Rate for 8s and add 8 bullets",
-   "t3_desc": "+1 Recast+4m Range"
+   "t3_desc": "+1 Recast+3m Range"
   },
   "properties": {
    "AbilityCooldown": {
@@ -12013,7 +12015,7 @@
    },
    {
     "MaxRecasts": 1.0,
-    "AbilityCastRange": 4.0
+    "AbilityCastRange": 3.0
    }
   ],
   "weapon_info": null
@@ -12030,7 +12032,7 @@
   "description": {
    "desc": "Your bullets apply additional spirit damage. Dealing damage with your abilities builds up to a vicious bite, dealing a burst of bonus spirit damage. Love Bites has a unique cooldown per target.",
    "t1_desc": "On Proc: +24% Slow for 3s",
-   "t2_desc": "+3.0 Spirit Damage per Bullet & +45.0 Bonus Damage",
+   "t2_desc": "+3.0 Spirit Damage per Bullet & +45.0 Bonus Damage with increased Spirit scaling",
    "t3_desc": "-5 Cooldown On Proc: +25% Fire Rate for 5s"
   },
   "properties": {
@@ -12072,7 +12074,7 @@
     "scale": {
      "class_name": "scale_function_tech_damage",
      "subclass_name": "lovebites_bonusdamage_sf",
-     "stat_scale": 1.85
+     "stat_scale": 1.5
     }
    },
    "BuildUpPerBat": {
@@ -12098,7 +12100,7 @@
    },
    {
     "MagicDamagePerBullet": 3.0,
-    "BonusDamage": 45.0
+    "BonusDamage": 0.35
    },
    {
     "PerTargetCooldown": -5.0,
@@ -12824,8 +12826,7 @@
      "stat_scale": 1.6,
      "scaling_stats": [
       "ELevelUpBoons",
-      "EWeaponDamageScale",
-      "EDamageScale"
+      "EWeaponDamageScale"
      ]
     }
    },
@@ -12901,7 +12902,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 23.0,
+    "value": 20.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -13230,8 +13231,7 @@
      "stat_scale": 3.6,
      "scaling_stats": [
       "ELevelUpBoons",
-      "EWeaponDamageScale",
-      "EDamageScale"
+      "EWeaponDamageScale"
      ]
     }
    },
@@ -15735,7 +15735,7 @@
   "class_name": "ability_necro_gravestone",
   "name": "Borrowed Decree",
   "ability_type": "ultimate",
-  "boss_damage_scale": 1.0,
+  "boss_damage_scale": 0.75,
   "description": {
    "t1_desc": "+25% Ghoul Speed-15s Cooldown",
    "t2_desc": "+10s Duration",
@@ -16005,7 +16005,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 12.0,
+    "value": 11.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -16108,19 +16108,30 @@
   "ability_type": "signature",
   "boss_damage_scale": 1.0,
   "description": {
-   "desc": "Prepare to deflect the next incoming attack. On a successful deflection, briefly become invulnerable and target an enemy hero to dash towards them, immobilizing and disarming them, preventing them from parrying, and reducing their Melee Resist.Press Ability 2 to select a target.Does not trigger against trooper or neutral damage.",
-   "t2_desc": "-25% Melee Resist and +0.7s Immobilize Duration",
+   "desc": "Prepare to deflect all incoming ability and melee damage. On a successful deflection, briefly become invulnerable and gain the ability to dash to an enemy hero whose attack you deflected. Hitting them deals spirit damage, knocks them back, applies slow and prevents stamina usage.While deflecting, bullets are reflected back at the attacker.Press Ability 2 to counter attack.Reflected bullets do not trigger the counter attack.",
+   "t2_desc": "+100 Damage +1.25s Debuff Duration",
    "t3_desc": "Gain 75% Bullet, Spirit &amp; Melee Lifesteal against the Riposte target for 13s"
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 22.0,
+    "value": 20.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
      "class_name": "scale_function_single_stat",
      "subclass_name": "AbilityCooldown_scale_function",
      "specific_stat_scale_type": "ETechCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 35.0,
+    "raw": "35m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
     }
    },
    "AbilityUnitTargetLimit": {
@@ -16143,17 +16154,6 @@
     "value": 3000.0,
     "label": "Dash Speed",
     "postfix": "m"
-   },
-   "DashRange": {
-    "value": 35.0,
-    "raw": "35m",
-    "label": "Dash Range",
-    "postfix": "m",
-    "scale": {
-     "class_name": "scale_function_single_stat",
-     "subclass_name": "DashRange_scale_function",
-     "specific_stat_scale_type": "ETechRange"
-    }
    },
    "SideMoveSpeed": {
     "value": -100.0
@@ -16201,7 +16201,7 @@
     "raw": "1m"
    },
    "SlowDuration": {
-    "value": 4.0,
+    "value": 2.0,
     "label": "Slow Duration",
     "postfix": "s",
     "scale": {
@@ -16210,7 +16210,7 @@
     }
    },
    "SlowPercent": {
-    "value": 40.0,
+    "value": 50.0,
     "label": "Move Speed",
     "postfix": "%",
     "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
@@ -16232,16 +16232,6 @@
      "specific_stat_scale_type": "EHealingOutput"
     }
    },
-   "StunDuration": {
-    "value": 1.5,
-    "label": "Immobilize Duration",
-    "postfix": "s",
-    "scale": {
-     "class_name": "scale_function_single_stat",
-     "subclass_name": "StunDuration_scale_function",
-     "specific_stat_scale_type": "ETechDuration"
-    }
-   },
    "DampingFactor": {
     "value": 0.5
    },
@@ -16254,36 +16244,26 @@
     "label": "Move Speed",
     "postfix": " m/s"
    },
-   "MeleeResistReduction": {
-    "value": -25.0,
-    "label": "Melee Resist",
-    "postfix": "%",
-    "provided_property_type": "MODIFIER_VALUE_MELEE_RESIST_REDUCTION",
-    "usage_flags": [
-     "ConditionallyApplied"
-    ]
-   },
-   "MeleeResistReductionDuration": {
-    "value": 3.0,
-    "label": "Melee Resist Reduction Duration",
-    "postfix": "s",
+   "Damage": {
+    "value": 100.0,
+    "label": "Damage",
     "scale": {
-     "class_name": "scale_function_single_stat",
-     "subclass_name": "MeleeResistReductionDuration_scale_function",
-     "specific_stat_scale_type": "ETechDuration"
+     "class_name": "scale_function_tech_damage",
+     "subclass_name": "Damage_scale_function",
+     "stat_scale": 1.5
     }
    },
    "DashGraceWindow": {
-    "value": 1.3
+    "value": 1.8
    }
   },
   "upgrades": [
    {
-    "AbilityCooldown": -8.0
+    "AbilityCooldown": -9.0
    },
    {
-    "MeleeResistReduction": -25.0,
-    "StunDuration": 0.7
+    "Damage": 100.0,
+    "SlowDuration": 1.25
    },
    {
     "TargetLifesteal": 75.0,
@@ -16309,7 +16289,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 26.0,
+    "value": 30.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -16679,7 +16659,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 25.0,
+    "value": 26.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -16709,7 +16689,7 @@
      "class_name": "scale_function_tech_damage",
      "subclass_name": "Damage_scale_function",
      "specific_stat_scale_type": "ETechPower",
-     "stat_scale": 0.681
+     "stat_scale": 0.62
     }
    },
    "ExplosionRadius": {
@@ -16918,8 +16898,8 @@
     }
    },
    "Radius": {
-    "value": 8.0,
-    "raw": "8.0m",
+    "value": 6.5,
+    "raw": "6.5m",
     "label": "Radius",
     "postfix": "m",
     "scale": {
@@ -19033,7 +19013,7 @@
   "boss_damage_scale": 1.0,
   "description": {
    "desc": "Adorn scrappy armor, gaining barrier based on your max health. As long as the armor holds, bullets have a chance to be deflected back towards the attacker.The barrier does not benefit from resists.",
-   "t2_desc": "-8s Cooldown+15% Bullet Return Chance",
+   "t2_desc": "-8s Cooldown+20% Bullet Return Chance",
    "t3_desc": "Reduce all damage to a max of 250+10% Max Health as Barrier"
   },
   "properties": {
@@ -19091,7 +19071,7 @@
     "AbilityDuration": 4.0
    },
    {
-    "ReturnFireChance": 15.0,
+    "ReturnFireChance": 20.0,
     "AbilityCooldown": -8.0
    },
    {
@@ -19182,8 +19162,8 @@
     "postfix": "s"
    },
    "BonusMoveSpeed": {
-    "value": 4.0,
-    "raw": "4m",
+    "value": 5.0,
+    "raw": "5m",
     "label": "Move Speed",
     "postfix": " m",
     "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX"
@@ -19907,7 +19887,7 @@
   "description": {
    "t1_desc": "-4s Cooldown+15m Max Drawing Distance",
    "t2_desc": "On Empower: Gain +10% Fire Rate for 10s, stacking 5 times",
-   "t3_desc": "+1s Cooldown Reduction Per HitImprove scaling",
+   "t3_desc": "+45% Bullet Damage+1s Cooldown Reduction Per HitIncreased Spirit Damage Scaling",
    "passive": "Passive: Casting any other ability refreshes the cooldown of Flow State."
   },
   "properties": {
@@ -20042,7 +20022,7 @@
     "BonusFireRatePerStack": 10.0
    },
    {
-    "BulletDamageMultiplier": 30.0,
+    "BulletDamageMultiplier": 45.0,
     "CooldownReductionPerHit": 1.0,
     "Damage": 0.4
    }
@@ -21153,12 +21133,12 @@
   "description": {
    "desc": "Weave a scraggly thread that follows your crosshair before bursting along its path, dealing spirit damage and stealing enemy Spirit, increased in effectiveness for Baba.While holding stolen Spirit, Baba deals bonus spirit damage with every bullet.",
    "quip": "Threadsap",
-   "t2_desc": "-12s Cooldown+8s Debuff Duration",
+   "t2_desc": "-12s Cooldown+6s Debuff Duration",
    "t3_desc": "+1 ChargeOn Hit: Pull enemies 7m"
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 28.0,
+    "value": 26.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -21238,10 +21218,10 @@
     "postfix": "s"
    },
    "DebuffDuration": {
-    "value": 16.0,
+    "value": 10.0,
     "label": "Debuff Duration",
     "postfix": "s",
-    "street_brawl_value": "14",
+    "street_brawl_value": "7",
     "scale": {
      "class_name": "scale_function_tech_duration",
      "subclass_name": "duration_scale_function"
@@ -21283,12 +21263,12 @@
     "value": 0.6
    },
    "MagicDamagePerBullet": {
-    "value": 8.0,
+    "value": 18.0,
     "label": "Spirit Damage Per Bullet",
     "scale": {
      "class_name": "scale_function_tech_damage",
      "subclass_name": "DPS_scale_function",
-     "stat_scale": 0.26
+     "stat_scale": 0.3
     }
    }
   },
@@ -21298,7 +21278,7 @@
    },
    {
     "AbilityCooldown": -12.0,
-    "DebuffDuration": 8.0
+    "DebuffDuration": 6.0
    },
    {
     "AbilityCharges": 1.0,
@@ -21325,7 +21305,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 32.0,
+    "value": 30.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -21387,7 +21367,7 @@
      "class_name": "scale_function_tech_damage",
      "subclass_name": "HeavyMeleeSpiritDamage_scale_function",
      "specific_stat_scale_type": "ETechPower",
-     "stat_scale": 0.6
+     "stat_scale": 0.9
     }
    },
    "HeavyMeleeSlowPercent": {
@@ -21708,7 +21688,7 @@
   "boss_damage_scale": 1.0,
   "description": {
    "desc": "Cover targets in front of you with bread, adding a stacking slow .When the channel ends a flock of pigeons bombard the targets, dealing spirit damage and hexing each target into a pigeon, increasing in both damage and duration based on bread count.",
-   "t1_desc": "+4m Cast Range+32% Max Slow",
+   "t1_desc": "+5m Cast Range+32% Max Slow",
    "t3_desc": "+125 Max Damage +125 Spirit Scaling+0.5s Max Duration"
   },
   "properties": {
@@ -21731,7 +21711,7 @@
     "label": "Max Pigeons Per Target"
    },
    "TimeToMaxStacks": {
-    "value": 3.5,
+    "value": 4.0,
     "label": "Time To Max Stacks",
     "postfix": "s"
    },
@@ -21746,8 +21726,8 @@
     }
    },
    "AbilityCastRange": {
-    "value": 18.0,
-    "raw": "18m",
+    "value": 20.0,
+    "raw": "20m",
     "label": "Cast Range",
     "postfix": "m",
     "scale": {
@@ -21795,7 +21775,7 @@
     ]
    },
    "BarrageMaxDamage": {
-    "value": 450.0,
+    "value": 650.0,
     "label": "Max Damage",
     "scale": {
      "class_name": "scale_function_single_stat",
@@ -21836,7 +21816,7 @@
   "upgrades": [
    {
     "MaxSlow": 32.0,
-    "AbilityCastRange": 4.0
+    "AbilityCastRange": 5.0
    },
    {
     "AbilityCooldown": -55.0
