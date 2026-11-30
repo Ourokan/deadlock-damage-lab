@@ -370,43 +370,43 @@
     "reach_sim": 2.0,
     "budgets": {
      "10000": {
-      "value": 0.1796,
-      "se": 0.0114,
-      "swing_on": 257.1,
-      "swing_off": 86.7,
-      "holder_damage": 949.2,
+      "value": 0.1574,
+      "se": 0.0216,
+      "swing_on": 239.5,
+      "swing_off": 88.7,
+      "holder_damage": 957.8,
       "fights": 480
      },
      "18000": {
-      "value": 0.1896,
-      "se": 0.0187,
-      "swing_on": 349.4,
-      "swing_off": 83.3,
-      "holder_damage": 1403.4,
+      "value": 0.1439,
+      "se": 0.0143,
+      "swing_on": 272.0,
+      "swing_off": 68.8,
+      "holder_damage": 1412.1,
       "fights": 480
      },
      "27000": {
-      "value": 0.1684,
-      "se": 0.0183,
-      "swing_on": 342.7,
-      "swing_off": 73.0,
-      "holder_damage": 1601.3,
+      "value": 0.1667,
+      "se": 0.02,
+      "swing_on": 342.1,
+      "swing_off": 72.5,
+      "holder_damage": 1618.1,
       "fights": 480
      },
      "37000": {
-      "value": 0.1365,
-      "se": 0.0167,
-      "swing_on": 314.6,
-      "swing_off": 59.8,
-      "holder_damage": 1866.0,
+      "value": 0.1087,
+      "se": 0.0168,
+      "swing_on": 310.1,
+      "swing_off": 104.6,
+      "holder_damage": 1891.5,
       "fights": 480
      },
      "50000": {
-      "value": 0.1202,
-      "se": 0.0175,
-      "swing_on": 299.4,
-      "swing_off": 47.3,
-      "holder_damage": 2098.4,
+      "value": 0.1633,
+      "se": 0.0213,
+      "swing_on": 361.6,
+      "swing_off": 15.3,
+      "holder_damage": 2121.0,
       "fights": 480
      }
     }
@@ -417,43 +417,43 @@
     "reach_sim": 2.0,
     "budgets": {
      "10000": {
-      "value": 0.5962,
-      "se": 0.0264,
-      "swing_on": 811.4,
-      "swing_off": 245.4,
-      "holder_damage": 949.2,
+      "value": 0.5957,
+      "se": 0.0277,
+      "swing_on": 761.6,
+      "swing_off": 191.0,
+      "holder_damage": 957.8,
       "fights": 480
      },
      "18000": {
-      "value": 0.3107,
-      "se": 0.0225,
-      "swing_on": 656.6,
-      "swing_off": 220.2,
-      "holder_damage": 1404.4,
+      "value": 0.2874,
+      "se": 0.0191,
+      "swing_on": 598.9,
+      "swing_off": 192.8,
+      "holder_damage": 1413.0,
       "fights": 480
      },
      "27000": {
-      "value": 0.2258,
-      "se": 0.0203,
-      "swing_on": 616.5,
-      "swing_off": 255.0,
-      "holder_damage": 1601.2,
+      "value": 0.2133,
+      "se": 0.0222,
+      "swing_on": 582.9,
+      "swing_off": 237.1,
+      "holder_damage": 1621.4,
       "fights": 480
      },
      "37000": {
-      "value": 0.2129,
-      "se": 0.0236,
-      "swing_on": 608.8,
-      "swing_off": 211.3,
-      "holder_damage": 1866.7,
+      "value": 0.1805,
+      "se": 0.0215,
+      "swing_on": 657.2,
+      "swing_off": 315.7,
+      "holder_damage": 1892.3,
       "fights": 480
      },
      "50000": {
-      "value": 0.1762,
+      "value": 0.1845,
       "se": 0.0162,
-      "swing_on": 556.5,
-      "swing_off": 186.2,
-      "holder_damage": 2101.8,
+      "swing_on": 501.0,
+      "swing_off": 109.6,
+      "holder_damage": 2121.5,
       "fights": 480
      }
     }
@@ -464,43 +464,43 @@
     "reach_sim": 1.0,
     "budgets": {
      "10000": {
-      "value": 0.1203,
-      "se": 0.0203,
-      "swing_on": 280.2,
-      "swing_off": 165.9,
-      "holder_damage": 949.2,
+      "value": 0.1244,
+      "se": 0.0206,
+      "swing_on": 236.8,
+      "swing_off": 117.7,
+      "holder_damage": 957.8,
       "fights": 480
      },
      "18000": {
-      "value": 0.1002,
-      "se": 0.0182,
-      "swing_on": 293.8,
-      "swing_off": 153.0,
-      "holder_damage": 1404.4,
+      "value": 0.069,
+      "se": 0.0163,
+      "swing_on": 228.8,
+      "swing_off": 131.3,
+      "holder_damage": 1413.0,
       "fights": 480
      },
      "27000": {
-      "value": 0.0059,
-      "se": 0.0188,
-      "swing_on": 207.7,
-      "swing_off": 198.3,
-      "holder_damage": 1602.0,
+      "value": 0.0202,
+      "se": 0.0147,
+      "swing_on": 219.7,
+      "swing_off": 187.0,
+      "holder_damage": 1622.1,
       "fights": 480
      },
      "37000": {
-      "value": 0.0287,
-      "se": 0.0219,
-      "swing_on": 224.2,
-      "swing_off": 170.7,
-      "holder_damage": 1866.7,
+      "value": 0.0202,
+      "se": 0.0232,
+      "swing_on": 261.3,
+      "swing_off": 223.1,
+      "holder_damage": 1892.3,
       "fights": 480
      },
      "50000": {
-      "value": 0.0441,
-      "se": 0.0174,
-      "swing_on": 241.7,
-      "swing_off": 149.1,
-      "holder_damage": 2101.8,
+      "value": 0.0395,
+      "se": 0.0178,
+      "swing_on": 197.0,
+      "swing_off": 113.2,
+      "holder_damage": 2121.5,
       "fights": 480
      }
     }
@@ -511,43 +511,43 @@
     "reach_sim": 1.0,
     "budgets": {
      "10000": {
-      "value": 0.2904,
-      "se": 0.0261,
-      "swing_on": 458.9,
-      "swing_off": 183.2,
-      "holder_damage": 949.2,
+      "value": 0.2916,
+      "se": 0.0272,
+      "swing_on": 419.5,
+      "swing_off": 140.1,
+      "holder_damage": 957.8,
       "fights": 480
      },
      "18000": {
-      "value": 0.1798,
-      "se": 0.0202,
-      "swing_on": 489.2,
-      "swing_off": 236.6,
-      "holder_damage": 1404.4,
+      "value": 0.1678,
+      "se": 0.0178,
+      "swing_on": 430.2,
+      "swing_off": 193.1,
+      "holder_damage": 1413.0,
       "fights": 480
      },
      "27000": {
-      "value": 0.0874,
-      "se": 0.0211,
-      "swing_on": 473.7,
-      "swing_off": 333.6,
-      "holder_damage": 1602.0,
+      "value": 0.107,
+      "se": 0.0178,
+      "swing_on": 484.7,
+      "swing_off": 311.2,
+      "holder_damage": 1621.1,
       "fights": 480
      },
      "37000": {
-      "value": 0.1244,
-      "se": 0.0246,
-      "swing_on": 480.6,
-      "swing_off": 248.3,
-      "holder_damage": 1866.8,
+      "value": 0.1032,
+      "se": 0.0215,
+      "swing_on": 455.3,
+      "swing_off": 260.1,
+      "holder_damage": 1892.1,
       "fights": 480
      },
      "50000": {
-      "value": 0.089,
-      "se": 0.0186,
-      "swing_on": 340.4,
-      "swing_off": 153.4,
-      "holder_damage": 2102.5,
+      "value": 0.1069,
+      "se": 0.0214,
+      "swing_on": 338.2,
+      "swing_off": 111.1,
+      "holder_damage": 2123.5,
       "fights": 480
      }
     }
@@ -558,43 +558,43 @@
     "reach_sim": 1.0,
     "budgets": {
      "10000": {
-      "value": 0.1039,
-      "se": 0.0112,
-      "swing_on": 212.8,
-      "swing_off": 113.3,
-      "holder_damage": 956.9,
+      "value": 0.0726,
+      "se": 0.018,
+      "swing_on": 141.4,
+      "swing_off": 71.2,
+      "holder_damage": 966.2,
       "fights": 480
      },
      "18000": {
-      "value": 0.085,
-      "se": 0.0163,
-      "swing_on": 261.3,
-      "swing_off": 142.0,
-      "holder_damage": 1403.3,
+      "value": 0.0535,
+      "se": 0.0127,
+      "swing_on": 175.9,
+      "swing_off": 100.3,
+      "holder_damage": 1413.4,
       "fights": 480
      },
      "27000": {
-      "value": 0.02,
-      "se": 0.0134,
-      "swing_on": 189.6,
-      "swing_off": 157.5,
-      "holder_damage": 1600.2,
+      "value": 0.0232,
+      "se": 0.0158,
+      "swing_on": 189.9,
+      "swing_off": 152.2,
+      "holder_damage": 1620.5,
       "fights": 480
      },
      "37000": {
-      "value": 0.0407,
-      "se": 0.0203,
-      "swing_on": 192.7,
-      "swing_off": 116.8,
-      "holder_damage": 1864.3,
+      "value": 0.0164,
+      "se": 0.0179,
+      "swing_on": 202.5,
+      "swing_off": 171.4,
+      "holder_damage": 1891.2,
       "fights": 480
      },
      "50000": {
-      "value": 0.0821,
-      "se": 0.0158,
-      "swing_on": 290.1,
-      "swing_off": 118.5,
-      "holder_damage": 2091.3,
+      "value": 0.0609,
+      "se": 0.0165,
+      "swing_on": 231.8,
+      "swing_off": 102.9,
+      "holder_damage": 2116.4,
       "fights": 480
      }
     }
@@ -605,43 +605,43 @@
     "reach_sim": 1.0,
     "budgets": {
      "10000": {
-      "value": 0.1596,
-      "se": 0.0163,
-      "swing_on": 330.2,
-      "swing_off": 178.8,
-      "holder_damage": 949.2,
+      "value": 0.1344,
+      "se": 0.0202,
+      "swing_on": 280.2,
+      "swing_off": 151.6,
+      "holder_damage": 957.8,
       "fights": 480
      },
      "18000": {
-      "value": 0.0815,
-      "se": 0.014,
-      "swing_on": 323.5,
-      "swing_off": 209.0,
-      "holder_damage": 1404.4,
+      "value": 0.0762,
+      "se": 0.0134,
+      "swing_on": 293.1,
+      "swing_off": 185.5,
+      "holder_damage": 1413.0,
       "fights": 480
      },
      "27000": {
-      "value": 0.0244,
-      "se": 0.0154,
-      "swing_on": 279.3,
-      "swing_off": 240.3,
-      "holder_damage": 1602.0,
+      "value": 0.0406,
+      "se": 0.0128,
+      "swing_on": 293.5,
+      "swing_off": 227.6,
+      "holder_damage": 1622.1,
       "fights": 480
      },
      "37000": {
-      "value": 0.0603,
-      "se": 0.0187,
-      "swing_on": 347.3,
-      "swing_off": 234.8,
-      "holder_damage": 1866.7,
+      "value": 0.0491,
+      "se": 0.016,
+      "swing_on": 318.5,
+      "swing_off": 225.5,
+      "holder_damage": 1892.3,
       "fights": 480
      },
      "50000": {
-      "value": 0.066,
-      "se": 0.0146,
-      "swing_on": 332.1,
-      "swing_off": 193.3,
-      "holder_damage": 2101.8,
+      "value": 0.0524,
+      "se": 0.0123,
+      "swing_on": 278.7,
+      "swing_off": 167.5,
+      "holder_damage": 2121.5,
       "fights": 480
      }
     }
@@ -652,43 +652,43 @@
     "reach_sim": 1.0,
     "budgets": {
      "10000": {
-      "value": 0.0295,
-      "se": 0.0113,
-      "swing_on": 150.3,
-      "swing_off": 122.4,
-      "holder_damage": 949.2,
+      "value": 0.0408,
+      "se": 0.0132,
+      "swing_on": 114.0,
+      "swing_off": 74.8,
+      "holder_damage": 957.8,
       "fights": 480
      },
      "18000": {
-      "value": 0.0472,
-      "se": 0.0127,
-      "swing_on": 134.0,
-      "swing_off": 67.8,
-      "holder_damage": 1400.2,
+      "value": 0.0479,
+      "se": 0.0137,
+      "swing_on": 133.6,
+      "swing_off": 66.7,
+      "holder_damage": 1395.7,
       "fights": 480
      },
      "27000": {
-      "value": 0.0323,
-      "se": 0.0148,
-      "swing_on": 195.2,
-      "swing_off": 144.0,
-      "holder_damage": 1585.7,
+      "value": 0.0453,
+      "se": 0.0159,
+      "swing_on": 190.4,
+      "swing_off": 117.2,
+      "holder_damage": 1614.4,
       "fights": 480
      },
      "37000": {
-      "value": -0.0089,
-      "se": 0.018,
-      "swing_on": 157.7,
-      "swing_off": 174.2,
-      "holder_damage": 1855.2,
+      "value": -0.005,
+      "se": 0.0165,
+      "swing_on": 177.5,
+      "swing_off": 186.8,
+      "holder_damage": 1885.0,
       "fights": 480
      },
      "50000": {
-      "value": 0.0388,
-      "se": 0.0134,
-      "swing_on": 153.3,
-      "swing_off": 72.2,
-      "holder_damage": 2090.6,
+      "value": 0.0047,
+      "se": 0.0119,
+      "swing_on": 26.3,
+      "swing_off": 16.3,
+      "holder_damage": 2107.5,
       "fights": 480
      }
     }

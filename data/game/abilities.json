@@ -2140,7 +2140,7 @@
    "desc": "Deal weapon damage to summon cards of a random suit. Each card can be thrown, dealing damage and applying a different effect depending on its suit. Cards thrown fly towards the enemy or point under your crosshair. Alt-cast to throw first card",
    "quip": "Throw homing cards",
    "t2_desc": "+40 Damage and increased Spirit Scaling",
-   "t3_desc": "All suits are improved and higher chance for Jokers"
+   "t3_desc": "All suits are improved and higher chance for Jokers+8% Card Summon Rate"
   },
   "properties": {
    "AbilityCooldown": {
@@ -2310,6 +2310,7 @@
     "SpadeDamageBonus": 40.0,
     "DiamondResistShred": -4.0,
     "HeartHeal": 0.5,
+    "CardResourceGenPctScale": 8.0,
     "ClubSlowPercent": 12.0
    }
   ],
@@ -4345,7 +4346,7 @@
   "ability_type": "signature",
   "boss_damage_scale": 1.0,
   "description": {
-   "desc": "Shoot freezing cold energy out in front of you, damaging targets and progressively reducing their movement and fire rate the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
+   "desc": "Shoot freezing cold energy out in front of you, damaging targets and progressively increasing your damage and reducing their movement and fire rate the longer you sustain the beam on them. You have reduced move speed while using Arctic Beam. The beam may also claim Souls.",
    "quip": "Apply an escalating slow",
    "t1_desc": "-20.0% to Fire Rate and Move Speed",
    "t2_desc": "+20.0 DPS and increased Spirit Scaling",
@@ -4392,6 +4393,9 @@
      "stat_scale": 0.32
     }
    },
+   "MinEffectivenessPercent": {
+    "value": 25.0
+   },
    "TickRate": {
     "value": 0.1
    },
@@ -4412,9 +4416,6 @@
    },
    "CameraDistance": {
     "value": 250.0
-   },
-   "MinSlowPercent": {
-    "value": 24.0
    },
    "MaxSlowPercent": {
     "value": 16.0,
@@ -8547,7 +8548,7 @@
   "description": {
    "desc": "After charging for 2s, release pulses that damage enemies and heal you based on the damage done. While channeling Last Stand you have greatly increased bullet and spirit resist.Immune to fear while Last Stand is active.",
    "quip": "Emit pulses that steal health from enemies",
-   "t2_desc": "+50.0 DPS-40.0s Cooldown",
+   "t2_desc": "+40.0 DPS-40.0s Cooldown+20% Hero Lifesteal",
    "t3_desc": "+4s DurationUnstoppable and +30% Resists while channeling"
   },
   "properties": {
@@ -8585,7 +8586,7 @@
     "postfix": "s"
    },
    "PulseDPS": {
-    "value": 70.0,
+    "value": 65.0,
     "label": "DPS",
     "scale": {
      "class_name": "scale_function_tech_damage",
@@ -8595,8 +8596,8 @@
     }
    },
    "Radius": {
-    "value": 12.0,
-    "raw": "12m",
+    "value": 11.0,
+    "raw": "11m",
     "label": "Radius",
     "postfix": "m",
     "scale": {
@@ -8606,7 +8607,7 @@
     }
    },
    "HealthStealPctHero": {
-    "value": 90.0,
+    "value": 70.0,
     "label": "Hero Lifesteal",
     "postfix": "%",
     "street_brawl_value": "58.5",
@@ -8666,8 +8667,9 @@
     "Radius": 4.0
    },
    {
-    "PulseDPS": 50.0,
-    "AbilityCooldown": -40.0
+    "PulseDPS": 40.0,
+    "AbilityCooldown": -40.0,
+    "HealthStealPctHero": 20.0
    },
    {
     "AbilityDuration": 4.0,
@@ -21297,7 +21299,7 @@
   "ability_type": "signature",
   "boss_damage_scale": 1.0,
   "description": {
-   "desc": "Your bench's legs extend, granting bonus move speed, higher jumps, Debuff Resistance and Melee Resistance.Light Melee: Perform a kick that knocks enemies back.Heavy Melee: Perform a ground pound that applies knockup, slow, and deals spirit damage.Hold Crouch / slide to charge a high jump, release to jump.",
+   "desc": "Your bench's legs extend, granting bonus move speed, higher jumps, Debuff Resistance and Melee Resistance.Light Melee: Perform a kick that knocks enemies back and deals spirit damage.Heavy Melee: Perform a ground pound that applies knockup, slow, and deals spirit damage.Hold Crouch / slide to charge a high jump, release to jump.",
    "quip": "Granny Long Legs: jump high and kick anyone nearby with spirit-charged legs.",
    "t1_desc": "+2.5m Move Speed",
    "t2_desc": "-7.0s Cooldown",
@@ -21359,6 +21361,16 @@
     "usage_flags": [
      "ConditionallyApplied"
     ]
+   },
+   "MeleeSpiritDamage": {
+    "value": 26.0,
+    "label": "Light Melee Spirit Damage",
+    "scale": {
+     "class_name": "scale_function_tech_damage",
+     "subclass_name": "MeleeSpiritDamage_scale_function",
+     "specific_stat_scale_type": "ETechPower",
+     "stat_scale": 0.32
+    }
    },
    "HeavyMeleeSpiritDamage": {
     "value": 75.0,
