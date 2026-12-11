@@ -12439,7 +12439,7 @@
   "ability_type": "signature",
   "boss_damage_scale": 1.0,
   "description": {
-   "desc": "Send out a mark that bleeds the first target it hits, dealing spirit damage over time.While the enemy is bleeding you can re-activate Stalker's Mark to instantly appear behind their back.",
+   "desc": "Send out a mark that bleeds the first target it hits, dealing spirit damage over time based on their current health.While the enemy is bleeding you can re-activate Stalker's Mark to instantly appear behind their back.",
    "t1_desc": "-8% Bullet Resist",
    "t2_desc": "-10s Cooldown and +3s Duration",
    "t3_desc": "+1.5% Bleed and -40.0% Incoming Healing"
@@ -12475,8 +12475,8 @@
    },
    "DotHealthPercent": {
     "value": 2.0,
-    "label": "Bleed Damage",
-    "postfix": "% DPS",
+    "label": "Current Health per second",
+    "postfix": "%",
     "scale": {
      "class_name": "scale_function_tech_damage",
      "subclass_name": "viper_outgoing_sf",
