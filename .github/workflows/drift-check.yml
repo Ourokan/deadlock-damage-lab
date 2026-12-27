@@ -1,0 +1,62 @@
+name: Weekly sim drift check
+
+# Once a week: audit the sim against a fresh sample of last week's Phantom+ matches (sim/scripts/drift_check.py) and
+# compare with the audit stored after the last retune (sim/validation/drift/baseline.json). Hotfixes and the API's
+# damage labels change under the sim between tunings; in December 2026 a label change went unnoticed for a month.
+# The report is committed to sim/validation/drift/ (latest.md, history.csv); when it finds drift or a damage label
+# alert, an issue is opened (or the open one gets a comment) so the next retune starts from it.
+on:
+  schedule:
+    - cron: "23 7 * * 1"   # Mondays 07:23 UTC
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Days of matches to sample"
+        default: "7"
+      matches:
+        description: "Matches in the sample"
+        default: "2000"
+
+concurrency:
+  group: drift-check
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: check
+        working-directory: sim
+        run: python3 scripts/drift_check.py --fetch "${{ inputs.days || '7' }}" --matches "${{ inputs.matches || '2000' }}" --workers 4
+      - name: Report
+        run: cat sim/validation/drift/latest.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit the report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sim/validation/drift
+          git diff --cached --quiet && { echo "No changes to commit"; exit 0; }
+          git commit -m "Drift check $(date -u +%F): drift ${{ steps.check.outputs.drift }}"
+          for i in 1 2 3; do git pull --no-rebase --no-edit origin main && git push origin HEAD:main && break; sleep 15; done
+      - name: Open or update the drift issue
+        if: steps.check.outputs.drift == 'yes'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(gh issue list --label sim-drift --state open --json number --jq '.[0].number' || true)
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file sim/validation/drift/latest.md
+          else
+            gh label create sim-drift --color d93f0b --description "Weekly drift check found drift" 2>/dev/null || true
+            gh issue create --title "Sim drift check $(date -u +%F): the sim has drifted from real games" \
+              --label sim-drift --body-file sim/validation/drift/latest.md
+          fi

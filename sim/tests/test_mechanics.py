@@ -55,9 +55,9 @@ class Stats(unittest.TestCase):
         self.assertEqual(st.boons, 1)
 
     def test_health_formula(self):
-        # (830 base + 1 boon * 39) * (1 + 9% vitality invest at 800) + 210 Extra Health
+        # (785 base + 1 boon * 41) * (1 + 9% vitality invest at 800) + 210 Extra Health (830 / 39 before the late-November 2026 hotfix)
         st = compute_stats("Infernus", ["Extra Health"], souls=800)
-        self.assertAlmostEqual(st.max_health, (830 + 39) * 1.09 + 210, places=6)
+        self.assertAlmostEqual(st.max_health, (785 + 41) * 1.09 + 210, places=6)
 
     def test_spirit_formula(self):
         # 1 boon * 1.1 + 7 spirit invest (800 in spirit) + 10 Extra Spirit
@@ -81,23 +81,23 @@ class Stats(unittest.TestCase):
 
 class Gun(unittest.TestCase):
     def test_raw_gun_damage_two_seconds(self):
-        # Infernus, 0 souls: 5.5 per bullet, a shot every 0.105 s from t=0 -> 20 shots in [0, 2.0]
+        # Infernus, 0 souls: 5.72 per bullet (5.5 before the 2026-11-30 +4% gun hotfix), a shot every 0.105 s from t=0 -> 20 shots in [0, 2.0]
         dmg, _ = gun_damage_after(Loadout("Infernus", [], souls=0, skill=PERFECT),
                                   Loadout("Abrams", [], souls=0), 2.0)
-        self.assertAlmostEqual(dmg, 20 * 5.5, places=6)
+        self.assertAlmostEqual(dmg, 20 * 5.72, places=6)
 
     def test_reload_gap(self):
         # 27-round clip: 27 shots by t=2.73, reload 2.25 s, next shot at 2.73+0.105+2.25 = 5.085
         dmg, _ = gun_damage_after(Loadout("Infernus", [], souls=0, skill=PERFECT),
                                   Loadout("Abrams", [], souls=0), 5.0)
-        self.assertAlmostEqual(dmg, 27 * 5.5, places=6)
+        self.assertAlmostEqual(dmg, 27 * 5.72, places=6)
 
     def test_headshots_and_bullet_resist(self):
         sk = Skill(accuracy=1.0, headshot=0.5, use_abilities=False, use_actives=False)
         # 20 shots, 10 headshots at 1.65x; target has Bullet Resilience 35% (30% before the late-October hotfix) -> * 0.65
         dmg, _ = gun_damage_after(Loadout("Infernus", [], souls=0, skill=sk),
                                   Loadout("Abrams", ["Bullet Resilience"], souls=0), 2.0)
-        self.assertAlmostEqual(dmg, (10 * 5.5 + 10 * 5.5 * 1.65) * 0.65, places=6)
+        self.assertAlmostEqual(dmg, (10 * 5.72 + 10 * 5.72 * 1.65) * 0.65, places=6)
 
     def test_accuracy_accumulator(self):
         a = Accum()

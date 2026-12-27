@@ -4869,3 +4869,49 @@ refit the knife tilt stayed and held-out mix got worse.
 - sim_vs_win_raw with the 12 rows: 27k A -0.0004, 37k A -0.0010, 27k B -0.0006, 37k B -0.0015 (pooled days 27k
   -0.0007, 37k -0.0013). Putting any one item's rows back changes it by 0.0001 or less: the drop is spread over other
   items' gains through the popular builds. Kept OFF; the audit can run with it (AUDIT_ITEM_PHASE=1).
+
+
+## December label change, Riposte rework and a December retune (2026-12-27)
+
+- Drift: on a 4,000-match Phantom+ sample from the last days before 2026-12-27 (match ids 160.74M-161.71M, validation/fresh_2026-12-27_sample.jsonl.gz in the shared
+  folder) main's audit read 0.035 (per fifth 0.042) against 0.021 / 0.030 on the November 11-24 sample. Every
+  calibration predates the Nov 28 / Nov 30 / Dec 2 / Dec 11 hotfixes, and the API changed its damage labels.
+- Label change: December samples have none of the amp labels the sim books apart (upgrade_escalating_exposure ~1% of all
+  damage in November, ability_magician_animalhexarea, citadel_ability_chrono_pulse_grenade_AMP, ability_drifter_hunger,
+  ability_punkgoat_blasted, ability_blood_shards_amplification): the matrix now books an amp under the hit it amplified.
+  engine.AMP_BOOKING ("merged", the default; "split" before) books them so; the amp keeps its own landing factor, so
+  totals are unchanged and only the labels move (tests/test_damage_booking.py). damage_audit.py detects the sample's
+  booking (landing_rates.amp_booking_of: amp labels over 1e-4 of all damage = split), so older samples audit as before.
+- Riposte: since the late-November hotfix the counter-attack is its own spirit hit (Damage 100, T2 +100, slow, no stun,
+  no melee-resist cut; StunDuration and MeleeResistReduction are gone from the data, so the old stun had no duration).
+  December samples book ~9% of Apollo's damage under ability_fencer_riposte and his basic melee fell 0.24 -> 0.02 of it.
+  fencer.Riposte deals Damage under Riposte instead of the follow-up melee when the data has Damage.
+- Label check: damage_audit.label_alerts lists API labels the game data has no item or ability for, sources real players
+  deal that the sim books nothing under, and sources the sim deals that the real matches have none of (heroes with 40+
+  players). On the December sample, once the amps are merged, only Graves's Split Shot remains: her holders book no
+  Split Shot damage in the API (0 over 207 holders in November, 404 in December) while the sim books ~2% of her damage
+  under it. Known, not alerted (LABEL_KNOWN); open whether the game books the copies as gun.
+- Retune on December games: the sample split by match order, even matches to fit, odd held out. The 10 furthest heroes on
+  the fitting half after the label fix (Kelvin, Apollo, Mirage, Lash, Baba, Venator, Nurse Harrow, Rem, Billy, Yamato,
+  150+ players each): melee rate (melee_audit_fit.py, 2 rounds), then 2 rounds of ability corrections
+  (ability_corr_heroes.py) and per-hero item rows (item_landing_heroes.py --hero). Real December players melee far less
+  than the rates had (melee real/sim 0.32 Apollo, 0.53 Baba, 0.59 Lash, 0.62 Rem, 0.68 Mirage, 0.70 Yamato, 0.81 Billy).
+- Held-out half (2,000 matches, 21,654 player-matches), players-weighted whole-match / per-fifth distance: main
+  0.0352 / 0.0415, label fix 0.0277 / 0.0349, label fix + retune 0.0211 / 0.0300. Every retuned hero is closer than on
+  main (per fifth): Kelvin 0.064 -> 0.033, Apollo 0.120 -> 0.031, Mirage 0.060 -> 0.040, Lash 0.056 -> 0.022, Baba
+  0.068 -> 0.016, Venator 0.042 -> 0.028, Nurse Harrow 0.038 -> 0.037, Rem 0.051 -> 0.024, Billy 0.055 -> 0.027,
+  Yamato 0.035 -> 0.026.
+- Win check (sim_vs_win_raw on the 10 heroes, 27k/37k x day halves A/B of the 10-31..11-05 edges, tuned vs main):
+  Kelvin -0.036 (+0.008 / +0.015 / -0.088 / -0.080), Yamato -0.039 (all four -0.04), Lash -0.012 (all four down), Baba
+  -0.008, Venator -0.005, Billy -0.004, Mirage -0.002, Rem / Nurse Harrow -0.001, Apollo +0.001. Kelvin, Yamato and Lash
+  are held back for Tyler's call (their rows: analysis/work/dec_retune/held_rows_kelvin_yamato_lash.json in the shared
+  folder); the other 7 shipped. Held-out with the 7: 0.0240 / 0.0324 (Kelvin 0.079, Lash 0.056, Yamato 0.035 per
+  fifth, as with the label fix alone). The edges predate every hotfix the retune follows.
+- Weekly drift check (scripts/drift_check.py, .github/workflows/drift-check.yml, Mondays): the audit on 2,000 fresh
+  Phantom+ matches against validation/drift/baseline.json (the held-out audit of what shipped); drift = mean distance up by more
+  than 0.005 and 25%, a hero (60+ players) per fifth up by 0.03 and 50%, or any label alert. Reports go to
+  validation/drift/ and an issue labelled sim-drift. Small samples read higher (120 matches: 0.032 / 0.047), so the
+  check samples as many matches as the baseline had.
+- Not done: guns were not refit after the Nov 30 +4% bullet damage (build.py warns for Graves and Danny, whose
+  gun_calibration rows carry the old numbers); the next furthest heroes on the held-out half are Drifter 0.043, Vindicta
+  0.041, Bebop 0.039, Shiv 0.037.

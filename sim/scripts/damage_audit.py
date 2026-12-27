@@ -62,7 +62,7 @@ from concurrent.futures import ProcessPoolExecutor
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from deadsim import Loadout, duel, game  # noqa: E402
+from deadsim import Loadout, duel, engine, game  # noqa: E402
 from deadsim.abilities import load_heroes  # noqa: E402
 from deadsim.fight import LANE_ORDER_SOULS, ORDER_HEROES, ORDER_WINDOWS  # noqa: E402
 from deadsim.mechanics import DEFAULT as MECH, RICOCHET_RADIUS, area_extra, real_length, real_nearby  # noqa: E402
@@ -363,6 +363,51 @@ def sim_player(job, both=False):
     return me["hero_id"], dict(out), dict(held)
 
 
+LABEL_NEW_MIN = 0.002    # share of all real damage for an unknown API label to be flagged
+LABEL_REAL_MIN = 0.01    # share of a hero's real damage the sim books nothing under
+LABEL_SIM_MIN = 0.02     # share of a hero's sim damage the real matches book nothing under
+LABEL_HERO_MIN = 40      # players of the hero for its per-hero label checks
+# real labels the sim leaves out on purpose: the zip line's ability (map traversal damage, ~0.2% of all damage)
+LABEL_UNMODELED = frozenset({"citadel_ability_zip_line"})
+# (hero, label) disagreements already known, not alerted again: Graves's Split Shot holders book no Split Shot damage
+# in the API (0 over 207 holders in November, 404 in December) while the sim deals ~2% of her damage under it; whether
+# the game books the copies as gun or Split Shot doesn't work with her gun is open (found 2026-12-27)
+LABEL_KNOWN = frozenset({("Graves", "upgrade_split_shot")})
+
+
+def label_alerts(raw_labels, heroes, G):
+    """Damage labels the sim and the API's damage matrix disagree on, as when the API renamed or folded sources
+    (December 2026: Escalating Exposure, Bloodscent, Rabbit Hex... folded into the hits they amplified, Riposte got
+    its own damage): labels the game data has no item or ability for, sources real players deal that the sim books
+    nothing under, and sources the sim deals that the real matches have none of. Each is [{"kind", "hero", "label",
+    "real", "sim", "text"}]; scripts/drift_check.py fails the weekly check on any."""
+    known = (set(G.items_by_class) | {ab.class_name for h in G.heroes.values() for ab in h.abilities}
+             | set(L.ALIASES.values()))
+    tot = sum(v for k, v in raw_labels.items() if k not in L.CATEGORY) or 1.0
+    out = []
+    for k, v in raw_labels.most_common():
+        if k in L.CATEGORY or v / tot < LABEL_NEW_MIN:
+            continue
+        if k.startswith("citadel_weapon") or "_primary_weapon" in k or "ability_melee_" in k:
+            continue
+        if not any(k == c or k.startswith(c + "_") for c in known) and k not in L.ENEMY_BOOKED | LABEL_UNMODELED:
+            out.append({"kind": "unknown", "hero": None, "label": k, "real": round(v / tot, 4), "sim": None,
+                        "text": f"{k}: {v / tot:.2%} of all real damage, no item or ability of that name in the game data"})
+    for hn, h in heroes.items():
+        if h["players"] < LABEL_HERO_MIN:
+            continue
+        for k, v in h["sources"].items():
+            if k in L.ENEMY_BOOKED or (hn, k) in LABEL_KNOWN:   # enemy Shiv's / Nurse's damage: depends on the foes
+                continue
+            if v["real_share"] >= LABEL_REAL_MIN and v["sim_share"] == 0:
+                out.append({"kind": "sim_missing", "hero": hn, "label": k, "real": v["real_share"], "sim": 0.0,
+                            "text": f"{hn} {v['name']}: real {v['real_share']:.1%} of damage, sim books none"})
+            elif v["sim_share"] >= LABEL_SIM_MIN and v["real_share"] == 0:
+                out.append({"kind": "real_missing", "hero": hn, "label": k, "real": 0.0, "sim": v["sim_share"],
+                            "text": f"{hn} {v['name']}: sim {v['sim_share']:.1%} of damage, the real matches book none"})
+    return out
+
+
 def mix(c, G, classes):
     tot = sum(c.values()) or 1.0
     k = collections.Counter()
@@ -397,10 +442,12 @@ def main():
     real_src_bin = collections.defaultdict(collections.Counter)   # (hero, fifth) -> real damage by source
     only = {G.hero(x.strip()).id for x in os.environ.get("AUDIT_HEROES", "").split(",") if x.strip()}
     n_matches = 0
+    raw_labels = collections.Counter()   # summed real damage by raw API label, every player (label checks)
     for line in gzip.open(sample):
         m = json.loads(line)
         n_matches += 1
         for p in m["players"]:
+            raw_labels.update(p["damage_sources"])
             if p["hero_id"] not in G.heroes or not L.gun_known(p) or (only and p["hero_id"] not in only):
                 continue
             classes = [ab.class_name for ab in G.hero(p["hero_id"]).abilities]
@@ -413,6 +460,12 @@ def main():
             if hg is not None:
                 held_of[m["match_id"], p["slot"]] = hg
             jobs.append((m, p["slot"]))
+    # how the sample books damage amps (engine.AMP_BOOKING): the duels book them the same way; an env var, so the
+    # workers get it too. AUDIT_AMP_BOOKING=split|merged overrides the detection.
+    amp_mode = os.environ.get("AUDIT_AMP_BOOKING") or L.amp_booking_of(raw_labels)
+    os.environ["DEADSIM_AMP_BOOKING"] = amp_mode
+    engine.set_amp_booking(amp_mode)
+    print("amp booking:", amp_mode, flush=True)
     random.Random(1).shuffle(jobs)
     jobs = jobs[:max_players]
     for m, slot in jobs if cover else ():   # the players the duels run for (after max_players)
@@ -531,7 +584,11 @@ def main():
                            "real_over_sim": round(rp / sp, 3) if sp > 0 else None})
     hero_items.sort(key=lambda x: -abs(math.log(x["real_over_sim"])) if x["real_over_sim"] else -9.0)
 
+    alerts = label_alerts(raw_labels, heroes, G)
+    for a in alerts:
+        print("LABEL ALERT:", a["text"], flush=True)
     meta = {"sample": os.path.basename(sample), "matches": n_matches, "player_matches": len(jobs),
+            "amp_booking": amp_mode, "label_alerts": alerts,
             "duels": f"{len(L.FRACS)} per player-match, {L.FIGHT_TIME:.0f} s max, real builds both sides, "
                      "real nearby enemies (extra_targets)", "item_norm": ITEM_NORM,
             "model": f"hero_default_skill(badge={BADGE}, counterplay=True) with each player's real aim",
@@ -573,6 +630,13 @@ def write_md(out):
         L_.append(f"| {hn} | {h['players']} | {r['gun']:.2f} / {s['gun']:.2f} | {r['ability']:.2f} / {s['ability']:.2f}"
                   f" | {r['item']:.2f} / {s['item']:.2f} | {r['melee']:.2f} / {s['melee']:.2f} | {h['mix_distance']:.2f} |"
                   f" {fifths} ({'-' if pd is None else f'{pd:.3f}'}) |")
+    al = out["meta"].get("label_alerts") or []
+    L_ += ["", "## Damage label check", "",
+           f"Damage amps booked {out['meta'].get('amp_booking', 'merged')} (engine.AMP_BOOKING, detected from the sample). "
+           + ("No label disagreements." if not al else f"{len(al)} label disagreement(s): the API or the game may have "
+              "renamed or folded a source, or the sim misses one.")]
+    if al:
+        L_ += [""] + [f"- {a['text']}" for a in al]
     L_ += ["", "## Sources furthest off (share of hero damage at least 3% in real or sim)", "",
            "real/sim = (real source dmg / real gun dmg) / (sim source dmg / sim gun dmg). Below 1 = the sim overrates "
            "the source against the gun.", "",

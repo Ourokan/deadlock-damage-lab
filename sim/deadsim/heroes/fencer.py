@@ -96,6 +96,14 @@ class Riposte(AbilityImpl):
         f = c.me
         f.mods.add("invulnerable", 1, RIPOSTE_INVULN, "riposte")
         f.gun_locked_until = c.now
+        if c.raw("Damage"):
+            # since the late-November 2026 hotfix the counter-attack is Riposte's own dash hit: Damage spirit
+            # (T2 +100), a slow and no stamina, no stun or melee-resist cut. December Phantom+ samples book ~9% of
+            # Apollo's damage under ability_fencer_riposte and his basic melee fell 0.24 -> 0.02 of it, so the hit
+            # replaces the follow-up melee. The slow is not modeled (duels have no movement value for it).
+            c.spirit_hit(c.val("Damage"), delay=FOLLOW_UP_DELAY)
+            self.lifesteal(c)
+            return
         c.debuff(RIPOSTE_CC, 1, c.val("StunDuration"))
         c.debuff("melee_resist", c.raw("MeleeResistReduction") / 100, c.val("MeleeResistReductionDuration"))
         # the follow-up is the player's own melee: the game books it as basic melee (no Riposte damage source), so
@@ -106,6 +114,9 @@ class Riposte(AbilityImpl):
                 f.e.melee_hit(f, f.acc("melee_heavy").take(f.skill.heavy_share, 1) > 0, 1.0)
         if FOLLOW_UP_RATE >= 1 or f.acc("riposte_follow").take(FOLLOW_UP_RATE, 1) > 0:
             f.e.after(FOLLOW_UP_DELAY, follow_up)
+        self.lifesteal(c)
+
+    def lifesteal(self, c):
         if c.tier >= 3:
             ls = c.raw("TargetLifesteal") / 100
             d = c.raw("TargetLifestealDuration")

@@ -5,6 +5,7 @@ target to be in reach. Run from sim/:
 """
 import os
 import sys
+import dataclasses
 import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -304,8 +305,10 @@ class TestHeroRangeChecks(unittest.TestCase):
             seen.clear()
             with mock.patch.object(AB.CastCtx, "debuff", debuff), \
                     mock.patch.object(Engine, "p_within", lambda self, r: p):
+                # no disengage: since the late-November 2026 hotfix data Haze runs before Victor dies and revives
                 duel(Loadout(a, [], souls=27000, skill=Skill(accuracy=0.5)),
-                     Loadout(b, [], souls=27000, skill=Skill(accuracy=0.5)), mechanics=FIXED, max_time=60)
+                     Loadout(b, [], souls=27000, skill=Skill(accuracy=0.5)),
+                     mechanics=dataclasses.replace(FIXED, escape_dist=1e9), max_time=60)
             return set(seen)
         for a, b, src, kind in (("Victor", "Haze", "Shocking Reanimation", "stun"),
                                 ("Celeste", "Haze", "Dazzling Trick", "silence")):

@@ -16,6 +16,7 @@ Damage pipeline for one instance (see Engine.damage):
 from __future__ import annotations
 
 import heapq
+import os
 import itertools
 import math
 import zlib
@@ -30,6 +31,22 @@ INF = float("inf")
 # hexed target stay theirs)
 BOOKED_AMPS = (("damage_taken_amp", ("ability_magician_animalhexarea", "damage_taken_amp"), "Rabbit Hex"),
                ("damage_taken_amp", ("citadel_ability_chrono_pulse_grenade", "damage_taken_amp"), "Pulse Grenade"))
+# How the game's damage records book a damage amp (Escalating Exposure, BOOKED_AMPS, Bloodscent, Billy's Blasted):
+# "split" = under the amp's own source (the API's damage matrix until a late-November 2026 update: upgrade_escalating_
+# exposure, ability_magician_animalhexarea, citadel_ability_chrono_pulse_grenade_AMP, ability_drifter_hunger,
+# ability_punkgoat_blasted, ability_blood_shards_amplification), "merged" = under the hit it amplified (December 2026
+# Phantom+ samples have none of those labels; validation/README.md "December label change"). Only the label moves:
+# the amp keeps its own landing factor, so totals are the same either way. scripts/damage_audit.py picks the mode
+# the sample was recorded in (landing_rates.amp_booking_of).
+AMP_BOOKING = os.environ.get("DEADSIM_AMP_BOOKING", "merged")   # env: worker processes of the scripts
+
+
+def set_amp_booking(mode):
+    global AMP_BOOKING
+    assert mode in ("split", "merged"), mode
+    AMP_BOOKING = mode
+
+
 PROFILE_SOURCES = False  # also book damage by source and 2 s slice (Fighter.dmg_src_2s; scripts/fight_length/opener_timing.py)
 # Melee rotation (assumptions; the API has no light/heavy split): share of landed melees that are heavy, and how
 # long each melee stops the gun.
@@ -846,6 +863,8 @@ class Engine:
             own = (source, book) if book_only else (source,)
             booked = tuple((n, v if n in own else v * self.booked_factor(src, n)) for n, v in booked)
             amt = sum(v for _, v in booked)
+        if len(booked) > 1 and AMP_BOOKING == "merged":
+            booked = ((booked[0][0], amt),)   # the amps' parts go under the hit they amplified (AMP_BOOKING)
         # barrier then health
         left = amt
         share = 1.0 + (self.mech.barrier_assist if self.mech is not None else 0.0)
