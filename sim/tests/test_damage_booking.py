@@ -187,6 +187,25 @@ class MergedBooking(unittest.TestCase):
         self.assertGreater(a.dmg_out["gun"], 0)
 
 
+class MergedPassives(unittest.TestCase):
+    """Drifter's Bloodscent and Billy's Blasted add their extra under the amplified hit in "merged" mode."""
+    def tearDown(self):
+        engine.set_amp_booking("merged")
+
+    def run_duel(self, hero, mode):
+        engine.set_amp_booking(mode)
+        r = duel(Loadout(hero, ["Extra Health"], souls=20000), Loadout("Abrams", ["Extra Health"], souls=20000),
+                 max_time=20)
+        return r.a_dmg
+
+    def test_same_total_other_label(self):
+        for hero, label in (("Drifter", "Bloodscent"), ("Billy", "Blasted")):
+            split, merged = self.run_duel(hero, "split"), self.run_duel(hero, "merged")
+            self.assertGreater(split.get(label, 0.0), 0.0, hero)
+            self.assertNotIn(label, merged, hero)
+            self.assertAlmostEqual(sum(split.values()), sum(merged.values()), places=6)
+
+
 class KineticCarbine(unittest.TestCase):
     def carbine_hit(self, souls):
         aim = Skill(accuracy=0.0, headshot=0.0, spirit_accuracy=1.0, use_abilities=True, use_actives=False)

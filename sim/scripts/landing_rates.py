@@ -35,7 +35,7 @@ from concurrent.futures import ProcessPoolExecutor
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
-from deadsim import Loadout, Skill, duel, game  # noqa: E402
+from deadsim import Loadout, Skill, duel, engine, game  # noqa: E402
 from deadsim.abilities import load_heroes  # noqa: E402
 from deadsim.accuracy import HEADS, HITS, SHOTS, ability_landing, default_distance, gun_calibrated, gun_calibration  # noqa: E402
 import deadsim.mechanics as MECH  # noqa: E402
@@ -275,9 +275,11 @@ def main():
     load_heroes()
     real = collections.defaultdict(collections.Counter)
     jobs = []
+    raw_labels = collections.Counter()
     for line in gzip.open(SAMPLE):
         m = json.loads(line)
         for p in m["players"]:
+            raw_labels.update(p["damage_sources"])
             if p["hero_id"] not in G.heroes or not gun_known(p) or (only and p["hero_id"] not in only):
                 continue
             classes = [ab.class_name for ab in G.hero(p["hero_id"]).abilities]
@@ -285,6 +287,10 @@ def main():
                 if k not in CATEGORY:
                     real[p["hero_id"]][real_key(k, classes)] += v
             jobs.append((m, p["slot"]))
+    # book damage amps the way the sample does (engine.AMP_BOOKING); env, so the workers get it too
+    mode = amp_booking_of(raw_labels)
+    os.environ["DEADSIM_AMP_BOOKING"] = mode
+    engine.set_amp_booking(mode)
     random.Random(1).shuffle(jobs)
     jobs = jobs[:max_players]
     sim = collections.defaultdict(collections.Counter)

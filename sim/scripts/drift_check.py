@@ -10,6 +10,7 @@ Flags (any one makes the check report drift):
 - the players-weighted mix distance or per-fifth distance above the baseline by more than MEAN_SLACK (absolute)
   and MEAN_RATIO (relative);
 - a hero with at least HERO_MIN players whose per-fifth distance rose by more than HERO_SLACK and HERO_RATIO;
+- the sample books damage amps differently from the baseline's (engine.AMP_BOOKING);
 - any damage label alert of the audit (unknown API labels, sources only one side books: damage_audit.label_alerts).
 
 Writes validation/drift/latest.md and .json, appends a line to validation/drift/history.csv, and with GITHUB_OUTPUT
@@ -50,6 +51,9 @@ def summary(audit):
 
 def compare(now, base):
     flags = []
+    if now.get("amp_booking") != base.get("amp_booking"):   # the API changed how it books damage amps again
+        flags.append(f"damage amps booked {now.get('amp_booking')} (baseline {base.get('amp_booking')}): the API "
+                     "changed its damage labels; re-audit and set a new baseline")
     for k, name in (("mix", "whole-match mix distance"), ("phase", "per-fifth distance")):
         a, b = now.get(k), base.get(k)
         if a is not None and b and a > b + MEAN_SLACK and a > b * MEAN_RATIO:
