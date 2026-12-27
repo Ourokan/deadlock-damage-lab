@@ -49,7 +49,8 @@ jobs:
           git add sim/validation/drift
           git diff --cached --quiet && { echo "No changes to commit"; exit 0; }
           git commit -m "Drift check $(date -u +%F): drift ${{ steps.check.outputs.drift }} [skip ci]"   # a report: no site redeploy
-          for i in 1 2 3; do git pull --no-rebase --no-edit origin main && git push origin HEAD:main && break; sleep 15; done
+          ok=no; for i in 1 2 3; do git pull --no-rebase --no-edit origin main && git push origin HEAD:main && { ok=yes; break; }; sleep 15; done
+          [ "$ok" = yes ] || { echo "push failed after 3 tries"; exit 1; }
       - name: Open or update the drift issue
         if: steps.check.outputs.drift == 'yes'
         env:
@@ -70,6 +71,11 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          gh label create sim-drift --color d93f0b --description "Weekly drift check found drift" 2>/dev/null || true
-          gh issue create --title "Sim drift check $(date -u +%F) failed to run" --label sim-drift \
-            --body "The weekly drift check did not finish (fetching the sample or the audit failed): $RUN_URL"
+          body="The weekly drift check $(date -u +%F) did not finish (fetching the sample, the audit or the push failed): $RUN_URL"
+          n=$(gh issue list --label sim-drift --state open --json number --jq '.[0].number' || true)
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body "$body"
+          else
+            gh label create sim-drift --color d93f0b --description "Weekly drift check found drift" 2>/dev/null || true
+            gh issue create --title "Sim drift check $(date -u +%F) failed to run" --label sim-drift --body "$body"
+          fi
