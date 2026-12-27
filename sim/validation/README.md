@@ -4879,9 +4879,11 @@ refit the knife tilt stayed and held-out mix got worse.
 - Label change: December samples have none of the amp labels the sim books apart (upgrade_escalating_exposure ~1% of all
   damage in November, ability_magician_animalhexarea, citadel_ability_chrono_pulse_grenade_AMP, ability_drifter_hunger,
   ability_punkgoat_blasted, ability_blood_shards_amplification): the matrix now books an amp under the hit it amplified.
-  engine.AMP_BOOKING ("merged", the default; "split" before) books them so; the amp keeps its own landing factor, so
-  totals are unchanged and only the labels move (tests/test_damage_booking.py). damage_audit.py detects the sample's
-  booking (landing_rates.amp_booking_of: amp labels over 1e-4 of all damage = split), so older samples audit as before.
+  engine.AMP_BOOKING "merged" books them so; the amp keeps its own landing factor, so totals are unchanged and only the
+  labels move (tests/test_damage_booking.py). The default stays "split": overall_search (kill_cut, area_damage) and
+  survival weight damage by source name, so the searches keep the labels they were built with. damage_audit.py and
+  landing_rates.py (refit_landing_heroes.py) switch to the sample's booking (landing_rates.amp_booking_of: amp labels over
+  1e-4 of all damage = split); other scripts that compare with a December sample need DEADSIM_AMP_BOOKING=merged.
 - Riposte: since the late-November hotfix the counter-attack is its own spirit hit (Damage 100, T2 +100, slow, no stun,
   no melee-resist cut; StunDuration and MeleeResistReduction are gone from the data, so the old stun had no duration).
   December samples book ~9% of Apollo's damage under ability_fencer_riposte and his basic melee fell 0.24 -> 0.02 of it.

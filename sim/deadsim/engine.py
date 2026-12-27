@@ -38,7 +38,9 @@ BOOKED_AMPS = (("damage_taken_amp", ("ability_magician_animalhexarea", "damage_t
 # Phantom+ samples have none of those labels; validation/README.md "December label change"). Only the label moves:
 # the amp keeps its own landing factor, so totals are the same either way. scripts/damage_audit.py picks the mode
 # the sample was recorded in (landing_rates.amp_booking_of).
-AMP_BOOKING = os.environ.get("DEADSIM_AMP_BOOKING", "merged")   # env: worker processes of the scripts
+# Default "split": the searches and survival weight damage by source name (overall_search kill_cut / area_damage), so
+# they keep the amp labels they were built with; the audit and the fits switch to the sample's booking.
+AMP_BOOKING = os.environ.get("DEADSIM_AMP_BOOKING", "split")   # env: worker processes of the scripts
 
 
 def set_amp_booking(mode):

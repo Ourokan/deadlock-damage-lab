@@ -189,8 +189,11 @@ class MergedBooking(unittest.TestCase):
 
 class MergedPassives(unittest.TestCase):
     """Drifter's Bloodscent and Billy's Blasted add their extra under the amplified hit in "merged" mode."""
+    def setUp(self):
+        self._mode = engine.AMP_BOOKING
+
     def tearDown(self):
-        engine.set_amp_booking("merged")
+        engine.set_amp_booking(self._mode)
 
     def run_duel(self, hero, mode):
         engine.set_amp_booking(mode)
