@@ -122,7 +122,7 @@ class BabaCase(unittest.TestCase):
 
     def test_feed_the_birds_hexes(self):
         self.ab["ability_baba_ultimate_2"].cast()
-        self.run_queue(5.5)
+        self.run_queue(6.0)   # lands 0.15 + TimeToMaxStacks 4.0 (3.5 before the late-November 2026 hotfix) + 1.5 s
         self.assertGreater(self.f.dmg_out.get("Feed The Birds", 0), 0)
         self.assertTrue(self.g.mods.active("stun"))
 

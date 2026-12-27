@@ -19,6 +19,7 @@ Assumptions:
 - Chain Gang: target chained for AbilityDuration taking DPS, then yanked for Damage. T1 resists last for the
   chain duration (assumed).
 """
+from deadsim import engine
 from deadsim.abilities import AbilityImpl, register
 
 UNITS_PER_METER = 39.37
@@ -128,7 +129,11 @@ class Blasted(AbilityImpl):
         mult = (f.st.outgoing_mult * (1.0 - f.stat("outgoing_penalty")) * (1.0 + f.stat("damage_amp"))
                 * (1.0 + target.stat("damage_taken_amp")))
         extra = hit.amount * c.raw("BulletDamageAmp") / 100 / max(1e-6, mult)
-        c.engine.damage(f, target, extra, "pure", self.s.ab.name, is_ability=True, ability=self.s, procs=False)
+        # booked under the amplified hit since the late-November 2026 API change (engine.AMP_BOOKING), still at
+        # this ability's own landing factor (book_only)
+        book = hit.source if engine.AMP_BOOKING == "merged" else None
+        c.engine.damage(f, target, extra, "pure", self.s.ab.name, is_ability=True, ability=self.s, procs=False,
+                        book=book, book_only=book is not None)
 
     def melee(self, c, heavy, w=1.0):
         f = c.me

@@ -5,7 +5,7 @@
   "sample": "phantom_sample.jsonl.gz",
   "use": "deadsim realistic mode scales an item's own damage by min(1, landing)",
   "length": "fights with Mechanics.fight_length use landing (fit with every hit of a 20 s duel in full) x length_corr (the sim's source/gun in full / the same expected over real fight lengths, scripts/fight_length/length_factors.py, phantom_sample.jsonl.gz, 3 rounds)",
-  "heroes": "per-hero factors from the damage audit's hero x item rows (fresh.jsonl.gz, >= 20 holders): current factor x (real/sim)^(n/(n+20)), capped 0.25-1 (1 / length_corr for an item with a pooled length_corr below 1, accuracy.HERO_LENGTH_LIFT); replace the pooled factor for that hero (scripts/item_landing_heroes.py)",
+  "heroes": "per-hero factors from the damage audit's hero x item rows (last refit: even matches of fresh_2026-12-27_sample.jsonl.gz, >= 20 holders): current factor x (real/sim)^(n/(n+20)), capped 0.25-1 (1 / length_corr for an item with a pooled length_corr below 1, accuracy.HERO_LENGTH_LIFT); replace the pooled factor for that hero (scripts/item_landing_heroes.py)",
   "entry_hp_kept": "length_corr scaled so held first casts and Mechanics.entry_hp (as configured in the run) keep the expected levels of a target run at full health with the previous holds (length_factors.py --entry --target-holds)",
   "cast_timing_kept": "length_corr scaled so held first casts (Mechanics.cast_timing) keep the expected levels of cast-on-sight duels; rerun from the factors before"
  },
@@ -312,57 +312,72 @@
    }
   },
   "Apollo": {
+   "Arctic Blast": {
+    "holders": 142,
+    "real_over_sim": 1.173,
+    "landing": 1.704
+   },
+   "Cold Front": {
+    "holders": 245,
+    "real_over_sim": 1.188,
+    "landing": 1.037
+   },
+   "Mystic Burst": {
+    "holders": 334,
+    "real_over_sim": 1.586,
+    "landing": 1.018
+   },
    "Spirit Burn": {
-    "holders": 208,
-    "real_over_sim": 1.036,
-    "landing": 1.225
-   },
-   "Spirit Snatch": {
-    "holders": 66,
-    "real_over_sim": 0.95,
-    "landing": 0.727
-   },
-   "Spirit Strike": {
-    "holders": 35,
-    "real_over_sim": 0.922,
-    "landing": 0.5
+    "holders": 138,
+    "real_over_sim": 1.136,
+    "landing": 1.217
    },
    "Torment Pulse": {
-    "holders": 23,
-    "real_over_sim": 1.205,
+    "holders": 157,
+    "real_over_sim": 1.308,
     "landing": 1.0
    }
   },
   "Baba": {
    "Alchemical Fire": {
-    "holders": 20,
-    "real_over_sim": 1.0,
-    "landing": 0.614
+    "holders": 21,
+    "real_over_sim": 0.962,
+    "landing": 0.596
+   },
+   "Quicksilver Reload": {
+    "holders": 38,
+    "real_over_sim": 0.984,
+    "landing": 1.128
+   },
+   "Spirit Snatch": {
+    "holders": 56,
+    "real_over_sim": 0.977,
+    "landing": 0.811
+   },
+   "Spirit Strike": {
+    "holders": 46,
+    "real_over_sim": 0.983,
+    "landing": 0.654
+   },
+   "Split Shot": {
+    "holders": 23,
+    "real_over_sim": 1.459,
+    "landing": 1.689
+   },
+   "Torment Pulse": {
+    "holders": 120,
+    "real_over_sim": 0.921,
+    "landing": 0.743
+   },
+   "Toxic Bullets": {
+    "holders": 35,
+    "real_over_sim": 1.768,
+    "landing": 1.0
    },
    "Escalating Exposure": {
     "holders": 22,
     "real_over_sim": 0.999,
     "landing": 0.48
-   },
-   "Spirit Burn": {
-    "holders": 28,
-    "real_over_sim": 1.016,
-    "landing": 1.03
-   },
-   "Spirit Snatch": {
-    "holders": 84,
-    "real_over_sim": 0.986,
-    "landing": 0.785
-   },
-   "Spirit Strike": {
-    "holders": 114,
-    "real_over_sim": 0.996,
-    "landing": 0.643
-   },
-   "Torment Pulse": {
-    "holders": 138,
-    "real_over_sim": 1.168,
-    "landing": 1.0
    }
   },
   "Bebop": {
@@ -424,44 +439,44 @@
   },
   "Billy": {
    "Crushing Fists": {
-    "holders": 266,
-    "real_over_sim": 0.991,
-    "landing": 0.974
+    "holders": 271,
+    "real_over_sim": 0.972,
+    "landing": 0.954
    },
    "Melee Charge": {
-    "holders": 353,
-    "real_over_sim": 0.996,
-    "landing": 0.965
+    "holders": 310,
+    "real_over_sim": 0.986,
+    "landing": 0.908
    },
    "Phantom Strike": {
-    "holders": 36,
-    "real_over_sim": 0.971,
-    "landing": 0.941
+    "holders": 30,
+    "real_over_sim": 0.973,
+    "landing": 0.94
+   },
+   "Rebuttal": {
+    "holders": 33,
+    "real_over_sim": 0.974,
+    "landing": 0.758
    },
    "Scourge": {
-    "holders": 110,
-    "real_over_sim": 0.909,
-    "landing": 0.466
+    "holders": 29,
+    "real_over_sim": 1.06,
+    "landing": 0.54
    },
    "Spirit Snatch": {
-    "holders": 625,
-    "real_over_sim": 0.995,
-    "landing": 0.874
+    "holders": 473,
+    "real_over_sim": 0.976,
+    "landing": 0.921
    },
    "Spirit Strike": {
-    "holders": 178,
-    "real_over_sim": 0.986,
-    "landing": 0.683
+    "holders": 138,
+    "real_over_sim": 0.987,
+    "landing": 0.764
    },
    "Stalker": {
-    "holders": 556,
-    "real_over_sim": 1.005,
-    "landing": 0.824
-   },
-   "Torment Pulse": {
-    "holders": 32,
-    "real_over_sim": 0.951,
-    "landing": 0.818
+    "holders": 250,
+    "real_over_sim": 1.023,
+    "landing": 1.0
    }
   },
   "Calico": {
@@ -1065,45 +1080,30 @@
    }
   },
   "Mirage": {
+   "Mystic Shot": {
+    "holders": 20,
+    "real_over_sim": 0.947,
+    "landing": 0.595
+   },
+   "Ricochet": {
+    "holders": 161,
+    "real_over_sim": 1.061,
+    "landing": 0.699
+   },
+   "Siphon Bullets": {
+    "holders": 22,
+    "real_over_sim": 1.061,
+    "landing": 0.42
+   },
+   "Toxic Bullets": {
+    "holders": 179,
+    "real_over_sim": 1.03,
+    "landing": 0.643
+   },
    "Escalating Exposure": {
     "holders": 244,
     "real_over_sim": 0.969,
     "landing": 0.406
-   },
-   "Headhunter": {
-    "holders": 45,
-    "real_over_sim": 0.95,
-    "landing": 0.792
-   },
-   "Headshot Booster": {
-    "holders": 89,
-    "real_over_sim": 0.935,
-    "landing": 0.998
-   },
-   "Mystic Shot": {
-    "holders": 72,
-    "real_over_sim": 0.933,
-    "landing": 0.664
-   },
-   "Quicksilver Reload": {
-    "holders": 37,
-    "real_over_sim": 0.915,
-    "landing": 1.01
-   },
-   "Ricochet": {
-    "holders": 285,
-    "real_over_sim": 0.961,
-    "landing": 0.709
-   },
-   "Siphon Bullets": {
-    "holders": 22,
-    "real_over_sim": 1.044,
-    "landing": 0.407
-   },
-   "Toxic Bullets": {
-    "holders": 334,
-    "real_over_sim": 0.968,
-    "landing": 0.713
    }
   },
   "Mo & Krill": {
@@ -1164,25 +1164,15 @@
    }
   },
   "Nurse Harrow": {
-   "Decay": {
-    "holders": 41,
-    "real_over_sim": 1.241,
-    "landing": 1.0
-   },
    "Quicksilver Reload": {
-    "holders": 230,
-    "real_over_sim": 0.951,
-    "landing": 0.955
-   },
-   "Ricochet": {
-    "holders": 146,
-    "real_over_sim": 1.175,
-    "landing": 0.817
+    "holders": 62,
+    "real_over_sim": 1.037,
+    "landing": 0.953
    },
    "Toxic Bullets": {
-    "holders": 156,
-    "real_over_sim": 1.508,
-    "landing": 0.887
+    "holders": 82,
+    "real_over_sim": 0.977,
+    "landing": 0.939
    }
   },
   "Paige": {
@@ -1264,25 +1254,55 @@
    }
   },
   "Rem": {
+   "Arctic Blast": {
+    "holders": 22,
+    "real_over_sim": 0.831,
+    "landing": 1.249
+   },
+   "Decay": {
+    "holders": 34,
+    "real_over_sim": 0.839,
+    "landing": 0.797
+   },
+   "Lucky Shot": {
+    "holders": 26,
+    "real_over_sim": 1.389,
+    "landing": 1.031
+   },
+   "Mercurial Magnum": {
+    "holders": 26,
+    "real_over_sim": 1.131,
+    "landing": 1.0
+   },
    "Mystic Burst": {
-    "holders": 20,
-    "real_over_sim": 0.983,
-    "landing": 0.975
+    "holders": 119,
+    "real_over_sim": 0.981,
+    "landing": 1.001
    },
    "Mystic Reverb": {
-    "holders": 57,
-    "real_over_sim": 1.076,
-    "landing": 0.809
+    "holders": 41,
+    "real_over_sim": 0.853,
+    "landing": 0.661
+   },
+   "Quicksilver Reload": {
+    "holders": 59,
+    "real_over_sim": 0.716,
+    "landing": 0.626
    },
    "Spirit Burn": {
-    "holders": 60,
-    "real_over_sim": 1.201,
-    "landing": 1.776
+    "holders": 32,
+    "real_over_sim": 1.534,
+    "landing": 2.0
    },
    "Tankbuster": {
-    "holders": 21,
-    "real_over_sim": 1.023,
-    "landing": 0.989
+    "holders": 109,
+    "real_over_sim": 0.86,
+    "landing": 0.799
+   },
+   "Torment Pulse": {
+    "holders": 23,
+    "real_over_sim": 1.249,
+    "landing": 1.0
    }
   },
   "Seven": {
@@ -1418,20 +1438,25 @@
    }
   },
   "Venator": {
+   "Lucky Shot": {
+    "holders": 80,
+    "real_over_sim": 0.93,
+    "landing": 0.83
+   },
+   "Melee Charge": {
+    "holders": 384,
+    "real_over_sim": 0.96,
+    "landing": 0.757
+   },
    "Ricochet": {
-    "holders": 280,
-    "real_over_sim": 1.092,
-    "landing": 0.687
+    "holders": 65,
+    "real_over_sim": 0.992,
+    "landing": 0.653
    },
    "Siphon Bullets": {
-    "holders": 77,
-    "real_over_sim": 1.037,
-    "landing": 0.73
-   },
-   "Split Shot": {
-    "holders": 21,
-    "real_over_sim": 1.107,
-    "landing": 1.0
+    "holders": 215,
+    "real_over_sim": 0.961,
+    "landing": 0.472
    }
   },
   "Victor": {

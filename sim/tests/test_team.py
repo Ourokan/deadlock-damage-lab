@@ -35,10 +35,12 @@ DUELS = [   # re-pinned 2026-10-21 for range spread (mechanics range_drift, all 
             # Abrams vs Seven re-pinned 2026-11-06 for the late-October game data hotfix (no sim change)
             # Abrams vs Seven re-pinned 2026-11-07: Storm Cloud strike lands 0.43 of casts, Seven corrs refit
             # all re-pinned 2026-11-12: permanent map pickups on (Mechanics.map_pickups)
+            # all re-pinned 2026-12-27 for the late-November / 2026-11-30 game data hotfixes (guns +4%, hero health;
+            # failing on main since then, no sim change behind it)
     ("Haze", ["Rapid Rounds", "Toxic Bullets", "Restorative Locket"], "Infernus",
-     ["Extra Spirit", "Mystic Burst", "Healing Nova"], "Infernus (B)", 24.9, 2401.7, 2285.7),
-    ("Abrams", ["Extra Health", "Ricochet"], "Seven", ["Mystic Burst", "Split Shot", "Rescue Beam"], "Seven (B)", 25.6, 2076.7, 3279.5),   # re-pinned 2026-11-08: Abrams melee phase lane point
-    ("Ivy", ["Extra Spirit", "Divine Barrier"], "Dynamo", ["Hunter's Aura", "Extra Health"], None, 30.0, 1502.5, 1316.0),
+     ["Extra Spirit", "Mystic Burst", "Healing Nova"], "Haze (A)", 25.832, 2752.3, 2213.7),
+    ("Abrams", ["Extra Health", "Ricochet"], "Seven", ["Mystic Burst", "Split Shot", "Rescue Beam"], "Seven (B)", 25.6, 2087.8, 3302.3),   # re-pinned 2026-11-08: Abrams melee phase lane point
+    ("Ivy", ["Extra Spirit", "Divine Barrier"], "Dynamo", ["Hunter's Aura", "Extra Health"], None, 30.0, 1486.0, 1348.5),
 ]
 
 

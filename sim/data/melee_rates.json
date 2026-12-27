@@ -133,8 +133,9 @@
   },
   "52": {
    "name": "Mirage",
-   "rate": 0.0138,
-   "real_melee_share": 0.0213
+   "rate": 0.0092,
+   "real_melee_share": 0.0213,
+   "audit_fit": true
   },
   "58": {
    "name": "Vyper",
@@ -159,7 +160,7 @@
   },
   "65": {
    "name": "Venator",
-   "rate": 0.0509,
+   "rate": 0.0505,
    "real_melee_share": 0.0723,
    "audit_fit": true
   },
@@ -182,12 +183,13 @@
   },
   "72": {
    "name": "Billy",
-   "rate": 0.1444,
-   "real_melee_share": 0.233
+   "rate": 0.1118,
+   "real_melee_share": 0.233,
+   "audit_fit": true
   },
   "77": {
    "name": "Apollo",
-   "rate": 0.0904,
+   "rate": 0.0296,
    "real_melee_share": 0.2088,
    "audit_fit": true
   },
@@ -198,7 +200,7 @@
   },
   "79": {
    "name": "Rem",
-   "rate": 0.0337,
+   "rate": 0.021,
    "real_melee_share": 0.0415,
    "audit_fit": true
   },
@@ -225,7 +227,7 @@
   },
   "87": {
    "name": "Nurse Harrow",
-   "rate": 0.0274,
+   "rate": 0.0249,
    "real_melee_share": 0.0347,
    "audit_fit": true
   },
@@ -237,7 +239,7 @@
   },
   "88": {
    "name": "Baba",
-   "rate": 0.1261,
+   "rate": 0.0618,
    "real_melee_share": 0.1236,
    "audit_fit": true
   },

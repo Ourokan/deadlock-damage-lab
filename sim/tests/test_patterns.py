@@ -144,10 +144,12 @@ PINNED = [   # re-pinned 2026-10-21 for range spread (mechanics range_drift, all
             # re-pinned 2026-11-06 for the late-October game data hotfix (no sim change; same on main before)
             # all re-pinned 2026-11-12: permanent map pickups on (Mechanics.map_pickups); Venator/Warden fights now end in a
             # disengage before a kill
-    ("Mo & Krill", "Haze", None, 30.0, 1351.1, 1511.8),
-    ("Paradox", "Abrams", None, 30.0, 2646.8, 1473.1),   # re-pinned 2026-11-08: Paradox real ability order + refit
-    ("Venator", "Lash", None, 13.1, 1878.2, 911.9),
-    ("Warden", "Seven", None, 18.7, 1364.0, 2778.8),   # re-pinned 2026-11-08: others soak barriers, trigger barrier items not always ready
+            # all re-pinned 2026-12-27: late-November / 2026-11-30 game data hotfixes (failing on main since), Venator and
+            # Lash refit on December games
+    ("Mo & Krill", "Haze", None, 30.0, 1388.6, 1511.8),
+    ("Paradox", "Abrams", None, 30.0, 2548.9, 1575.2),   # re-pinned 2026-11-08: Paradox real ability order + refit
+    ("Venator", "Lash", "Venator (A)", 18.1, 2186.0, 921.7),
+    ("Warden", "Seven", "Seven (B)", 26.3, 1354.8, 3120.4),   # re-pinned 2026-11-08: others soak barriers, trigger barrier items not always ready
 ]
 
 

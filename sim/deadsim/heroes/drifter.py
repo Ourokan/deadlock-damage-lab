@@ -17,6 +17,7 @@ Assumptions:
   always true in a 1v1). Within SmallVisionDistance it has no combat effect, so it is only cast when the fight is
   farther than that; then the blinded target misses DARK_MISS of its shots at Drifter (evasion) for the duration.
 """
+from deadsim import engine
 from deadsim.abilities import AbilityImpl, register
 
 MARK_RANGE = 30.0     # m, Stalker's Mark projectile reach (no range in data)
@@ -79,7 +80,11 @@ class Bloodscent(AbilityImpl):
         mult = (f.st.outgoing_mult * (1.0 - f.stat("outgoing_penalty")) * (1.0 + f.stat("damage_amp"))
                 * (1.0 + target.stat("damage_taken_amp")))
         extra = hit.amount * c.raw("AmpDamagePercent") / 100 / max(1e-6, mult)
-        c.engine.damage(f, target, extra, "pure", self.s.ab.name, is_ability=True, ability=self.s, procs=False)
+        # booked under the amplified hit since the late-November 2026 API change (engine.AMP_BOOKING), still at
+        # this ability's own landing factor (book_only)
+        book = hit.source if engine.AMP_BOOKING == "merged" else None
+        c.engine.damage(f, target, extra, "pure", self.s.ab.name, is_ability=True, ability=self.s, procs=False,
+                        book=book, book_only=book is not None)
 
 
 @register("drifter_darkness")

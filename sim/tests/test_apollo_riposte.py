@@ -1,6 +1,7 @@
-"""Apollo's Riposte immobilizes since the late-October 2026 hotfix (deadsim/heroes/fencer.py RIPOSTE_CC). Run from sim/:
+"""Apollo's Riposte (deadsim/heroes/fencer.py): its own damage hit since the late-November 2026 hotfix. Run from sim/:
     python3 -m unittest discover -s tests
 """
+import heapq
 import json
 import os
 import sys
@@ -14,7 +15,7 @@ from deadsim.fight import make_fighter  # noqa: E402
 
 
 class TestRiposte(unittest.TestCase):
-    def test_counter_immobilizes_not_stuns(self):
+    def counter(self, tier=1):
         e = Engine(distance=5, max_time=60, mech=None)
         f = make_fighter(e, Loadout("Apollo", [], souls=20000))
         g = make_fighter(e, Loadout("Abrams", [], souls=20000))
@@ -22,11 +23,24 @@ class TestRiposte(unittest.TestCase):
         for s in f.abilities + g.abilities:
             s.start()
         rip = {s.ab.class_name: s for s in f.abilities}["ability_fencer_riposte"]
+        rip.tier = tier
         rip.cast()
         rip.impl.counter(rip.ctx)
-        self.assertTrue(g.mods.active("immobilize"))
+        e.t = 1.0
+        while e.q and e.q[0][0] <= e.t:
+            _, _, fn, args = heapq.heappop(e.q)
+            fn(*args)
+        return f, g, rip
+
+    def test_counter_hits_under_riposte_since_the_november_hotfix(self):
+        """Since the late-November 2026 hotfix the counter-attack deals Riposte's own spirit damage (December API
+        samples: ability_fencer_riposte ~9% of Apollo's damage) instead of a stun and a basic melee follow-up."""
+        f, g, rip = self.counter()
+        if not rip.ctx.raw("Damage"):
+            self.skipTest("game data before the late-November 2026 Riposte rework")
+        self.assertGreater(f.dmg_out.get("Riposte", 0.0), 0.0)
+        self.assertEqual(f.dmg_out.get("melee", 0.0), 0.0)
         self.assertFalse(g.mods.active("stun"))
-        self.assertFalse(g.mods.active("disarm"))
         self.assertTrue(g.can_shoot())
 
     def test_apollo_follows_the_median_order(self):

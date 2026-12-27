@@ -35,7 +35,7 @@ from concurrent.futures import ProcessPoolExecutor
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
-from deadsim import Loadout, Skill, duel, game  # noqa: E402
+from deadsim import Loadout, Skill, duel, engine, game  # noqa: E402
 from deadsim.abilities import load_heroes  # noqa: E402
 from deadsim.accuracy import HEADS, HITS, SHOTS, ability_landing, default_distance, gun_calibrated, gun_calibration  # noqa: E402
 import deadsim.mechanics as MECH  # noqa: E402
@@ -70,6 +70,21 @@ MIN_SHOTS = 300      # shots for the player's own accuracy (else the hero defaul
 # (447 / 135, 42%) and Sinclair (685 / 141, 36%) sit just under the cutoff: (60, 200) keeps 57, 135, 55 players.
 SLOW_GUNS = {77: (40, 150), 86: (40, 150), 69: (40, 150), 12: (55, 150), 85: (40, 150),
              79: (60, 200), 67: (60, 200), 60: (60, 200)}
+# Damage-amp labels the API booked as their own sources until a late-November 2026 update; December samples book them
+# under the amplified hit (deadsim.engine.AMP_BOOKING). A sample with none of them was recorded "merged".
+AMP_LABELS = frozenset({"upgrade_escalating_exposure", "ability_magician_animalhexarea", "ability_drifter_hunger",
+                        "citadel_ability_chrono_pulse_grenade_AMP", "ability_punkgoat_blasted",
+                        "ability_blood_shards_amplification"})
+
+
+def amp_booking_of(label_totals):
+    """'split' or 'merged': how the sample whose summed damage by raw label is label_totals books damage amps.
+    Escalating Exposure alone was ~1% of all Phantom+ damage in November, so a share under 1e-4 means merged."""
+    tot = sum(v for k, v in label_totals.items() if k not in CATEGORY) or 1.0
+    amps = sum(label_totals.get(k, 0.0) for k in AMP_LABELS)
+    return "split" if amps / tot > 1e-4 else "merged"
+
+
 FIGHT_TIME = 20.0
 FRACS = (0.3, 0.6, 0.9)
 
@@ -260,9 +275,11 @@ def main():
     load_heroes()
     real = collections.defaultdict(collections.Counter)
     jobs = []
+    raw_labels = collections.Counter()
     for line in gzip.open(SAMPLE):
         m = json.loads(line)
         for p in m["players"]:
+            raw_labels.update(p["damage_sources"])
             if p["hero_id"] not in G.heroes or not gun_known(p) or (only and p["hero_id"] not in only):
                 continue
             classes = [ab.class_name for ab in G.hero(p["hero_id"]).abilities]
@@ -270,6 +287,10 @@ def main():
                 if k not in CATEGORY:
                     real[p["hero_id"]][real_key(k, classes)] += v
             jobs.append((m, p["slot"]))
+    # book damage amps the way the sample does (engine.AMP_BOOKING); env, so the workers get it too
+    mode = amp_booking_of(raw_labels)
+    os.environ["DEADSIM_AMP_BOOKING"] = mode
+    engine.set_amp_booking(mode)
     random.Random(1).shuffle(jobs)
     jobs = jobs[:max_players]
     sim = collections.defaultdict(collections.Counter)

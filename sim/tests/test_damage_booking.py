@@ -8,7 +8,7 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from deadsim import Loadout, Skill, duel  # noqa: E402
+from deadsim import Loadout, Skill, duel, engine  # noqa: E402
 from deadsim.engine import Engine  # noqa: E402
 from deadsim.fight import make_fighter  # noqa: E402
 import dataclasses  # noqa: E402
@@ -76,6 +76,14 @@ class MysticBurstCharge(unittest.TestCase):
 
 
 class Booking(unittest.TestCase):
+    """The API's damage matrix as recorded until late November 2026 (engine.AMP_BOOKING "split")."""
+    def setUp(self):
+        self._mode = engine.AMP_BOOKING
+        engine.set_amp_booking("split")
+
+    def tearDown(self):
+        engine.set_amp_booking(self._mode)
+
     def test_express_shot_proc_booked_under_item(self):
         aim = Skill(accuracy=1.0, headshot=0.0, use_abilities=False, use_actives=False)
         r = duel(Loadout("Haze", ["Express Shot"], souls=9000, skill=aim),
@@ -135,6 +143,70 @@ class Booking(unittest.TestCase):
         a.skill.ability_landing = {"Rabbit Hex": 0.5}
         e.damage(a, b, 100, "bullet", "gun")
         self.assertNotIn("Rabbit Hex", a.dmg_out)
+
+
+class MergedBooking(unittest.TestCase):
+    """Since a late-November 2026 API update the damage matrix books amps under the hit they amplified (December
+    samples have no Escalating Exposure / Rabbit Hex / Bloodscent / Blasted labels); totals stay as in "split"."""
+    def setUp(self):
+        self._mode = engine.AMP_BOOKING
+        engine.set_amp_booking("merged")
+
+    def tearDown(self):
+        engine.set_amp_booking(self._mode)
+
+    def amp_hits(self, factor):
+        e = Engine()
+        a, b = pair(e, "Infernus", ["Escalating Exposure"], souls=9000)
+        if factor is not None:
+            a.skill.item_landing = {"Escalating Exposure": factor}
+        b.st.spirit_resist = []
+        e.damage(a, b, 100, "spirit", "first", is_ability=True)
+        e.damage(a, b, 100, "spirit", "second", is_ability=True)
+        return a
+
+    def test_escalating_exposure_amp_booked_under_the_hit(self):
+        a = self.amp_hits(None)
+        self.assertNotIn("Escalating Exposure", a.dmg_out)
+        engine.set_amp_booking("split")
+        s = self.amp_hits(None)
+        self.assertAlmostEqual(a.dmg_out["second"], s.dmg_out["second"] + s.dmg_out["Escalating Exposure"], places=6)
+
+    def test_amp_keeps_its_item_factor(self):
+        a = self.amp_hits(0.5)
+        engine.set_amp_booking("split")
+        s = self.amp_hits(0.5)
+        self.assertAlmostEqual(a.dmg_out["second"], s.dmg_out["second"] + s.dmg_out["Escalating Exposure"], places=6)
+
+    def test_rabbit_hex_amp_booked_under_the_gun(self):
+        e = Engine()
+        a, b = pair(e, "Sinclair", [], souls=9000)
+        b.mods.add("damage_taken_amp", 0.15, 5.0, ("ability_magician_animalhexarea", "damage_taken_amp", a.name))
+        e.damage(a, b, 100, "bullet", "gun")
+        self.assertNotIn("Rabbit Hex", a.dmg_out)
+        self.assertGreater(a.dmg_out["gun"], 0)
+
+
+class MergedPassives(unittest.TestCase):
+    """Drifter's Bloodscent and Billy's Blasted add their extra under the amplified hit in "merged" mode."""
+    def setUp(self):
+        self._mode = engine.AMP_BOOKING
+
+    def tearDown(self):
+        engine.set_amp_booking(self._mode)
+
+    def run_duel(self, hero, mode):
+        engine.set_amp_booking(mode)
+        r = duel(Loadout(hero, ["Extra Health"], souls=20000), Loadout("Abrams", ["Extra Health"], souls=20000),
+                 max_time=20)
+        return r.a_dmg
+
+    def test_same_total_other_label(self):
+        for hero, label in (("Drifter", "Bloodscent"), ("Billy", "Blasted")):
+            split, merged = self.run_duel(hero, "split"), self.run_duel(hero, "merged")
+            self.assertGreater(split.get(label, 0.0), 0.0, hero)
+            self.assertNotIn(label, merged, hero)
+            self.assertAlmostEqual(sum(split.values()), sum(merged.values()), places=6)
 
 
 class KineticCarbine(unittest.TestCase):
