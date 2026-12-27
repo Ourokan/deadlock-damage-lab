@@ -48,6 +48,7 @@ sys.path.insert(0, ROOT)
 from deadsim import accuracy  # noqa: E402
 
 PRIOR = 20
+MERGED_AMP_ITEMS = {"Escalating Exposure"}   # items whose damage is an amp (engine.AMP_BOOKING)
 
 
 def fit(audit, prior=PRIOR, only=None, items=None):
@@ -59,8 +60,16 @@ def fit(audit, prior=PRIOR, only=None, items=None):
                   for h, v in data.get("heroes", {}).items()}   # --hero with --item: other heroes keep these rows
     else:
         heroes = {h: v for h, v in data.get("heroes", {}).items() if only and h not in only}
+    # an audit of a sample that books damage amps under the amplified hit (engine.AMP_BOOKING "merged", December 2026
+    # on) sees no Escalating Exposure damage, so its rows can't be refit there: keep them as they were
+    if audit["meta"].get("amp_booking") == "merged":
+        for h, v in data.get("heroes", {}).items():
+            for k in MERGED_AMP_ITEMS & set(v):
+                heroes.setdefault(h, {})[k] = v[k]
     for r in audit["hero_items"]:
         if only and r["hero"] not in only or items and r["item"] not in items:
+            continue
+        if audit["meta"].get("amp_booking") == "merged" and r["item"] in MERGED_AMP_ITEMS:
             continue
         x = r.get("real_over_sim")
         if not x or x <= 0:

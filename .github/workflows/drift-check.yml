@@ -36,7 +36,10 @@ jobs:
           python-version: "3.12"
       - id: check
         working-directory: sim
-        run: python3 scripts/drift_check.py --fetch "${{ inputs.days || '7' }}" --matches "${{ inputs.matches || '2000' }}" --workers 4
+        env:
+          DAYS: ${{ inputs.days || '7' }}
+          MATCHES: ${{ inputs.matches || '2000' }}
+        run: python3 scripts/drift_check.py --fetch "$DAYS" --matches "$MATCHES" --workers 4
       - name: Report
         run: cat sim/validation/drift/latest.md >> "$GITHUB_STEP_SUMMARY"
       - name: Commit the report
@@ -60,3 +63,13 @@ jobs:
             gh issue create --title "Sim drift check $(date -u +%F): the sim has drifted from real games" \
               --label sim-drift --body-file sim/validation/drift/latest.md
           fi
+      - name: Report a failed check
+        # an API outage or a crash would otherwise leave no report and no issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create sim-drift --color d93f0b --description "Weekly drift check found drift" 2>/dev/null || true
+          gh issue create --title "Sim drift check $(date -u +%F) failed to run" --label sim-drift \
+            --body "The weekly drift check did not finish (fetching the sample or the audit failed): $RUN_URL"
