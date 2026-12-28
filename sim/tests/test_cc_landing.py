@@ -15,7 +15,8 @@ from deadsim.engine import Mods  # noqa: E402
 
 
 def cc_given(flag, hero="Warden", mech=None):
-    """Seconds of CC hero's abilities put on the foe in one 20 s duel (before status resist, which the foe lacks)."""
+    """Seconds of CC hero's abilities put on the foe in one 40 s duel (before status resist, which the foe lacks).
+    Late souls and a long fight, so the CC ability is learned and cast whichever ability order is popular."""
     seen = []
     add = Mods.add
 
@@ -25,7 +26,7 @@ def cc_given(flag, hero="Warden", mech=None):
         return add(self, key, value, duration, tag)
     mech = mech or dataclasses.replace(mechanics.DEFAULT, cc_landing=flag)
     with mock.patch.object(Mods, "add", spy):
-        duel(Loadout(hero, [], souls=20000), Loadout("Abrams", [], souls=20000), max_time=20.0,
+        duel(Loadout(hero, [], souls=45000), Loadout("Abrams", [], souls=45000), max_time=40.0,
              rng=random.Random(1), mechanics=mech)
     return seen
 
