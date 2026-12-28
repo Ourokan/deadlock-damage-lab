@@ -419,6 +419,437 @@
   ]
  },
  {
+  "id": 3071536463,
+  "class_name": "upgrade_jack_in_the_box",
+  "name": "upgrade_jack_in_the_box",
+  "slot": "spirit",
+  "tier": 1,
+  "cost": 800,
+  "activation": "press",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 15.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 80.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 15.0,
+    "raw": "15m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.2,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "TechPower": {
+    "value": 10.0,
+    "label": "Spirit Power",
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER"
+   },
+   "ArmTime": {
+    "value": 3.0,
+    "label": "Arm Time",
+    "postfix": "s"
+   },
+   "WindUpDelay": {
+    "value": 0.75
+   },
+   "TriggerRadius": {
+    "value": 7.5,
+    "raw": "7.5m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "TriggerRadius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "Damage": {
+    "value": 120.0,
+    "label": "Damage",
+    "scale": {
+     "class_name": "scale_function_tech_damage",
+     "subclass_name": "Damage_scale_function",
+     "specific_stat_scale_type": "ETechPower",
+     "stat_scale": 0.9
+    }
+   },
+   "KnockUpDuration": {
+    "value": 1.0
+   },
+   "RevealDuration": {
+    "value": 10.0,
+    "label": "Reveal Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "TechArmorDamageReduction": {
+    "value": -15.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3165371247,
+  "class_name": "upgrade_peppermint",
+  "name": "upgrade_peppermint",
+  "slot": "spirit",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 8.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "Stamina": {
+    "value": 1.0,
+    "label": "Stamina",
+    "provided_property_type": "MODIFIER_VALUE_STAMINA"
+   },
+   "StaminaStolen": {
+    "value": 1.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2506409938,
+  "class_name": "upgrade_snow_day",
+  "name": "upgrade_snow_day",
+  "slot": "spirit",
+  "tier": 1,
+  "cost": 800,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 120.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "street_brawl_value": "180",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 7.0,
+    "label": "Freeze Duration",
+    "postfix": "s",
+    "street_brawl_value": "3",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusAbilityDurationPercent": {
+    "value": 9.0,
+    "label": "Ability Duration",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_ABILITY_DURATION_PERCENTAGE"
+   },
+   "BulletArmorReduction": {
+    "value": -15.0,
+    "provided_property_type": "MODIFIER_VALUE_BULLET_AND_MELEE_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "TechArmorDamageReduction": {
+    "value": -15.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BulletResist": {
+    "value": 70.0,
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "street_brawl_value": "50"
+   },
+   "TechResist": {
+    "value": 70.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "street_brawl_value": "50"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1883017096,
+  "class_name": "upgrade_sugar_cookie",
+  "name": "upgrade_sugar_cookie",
+  "slot": "spirit",
+  "tier": 1,
+  "cost": 800,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 22.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 8.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealthRegen": {
+    "value": 30.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "BonusHealthRegen_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "BonusSpirit": {
+    "value": 30.0,
+    "label": "Spirit Power",
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER",
+    "conditional": "after proc",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "StaminaCooldownReduction": {
+    "value": 250.0,
+    "label": "Stamina Recovery",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STAMINA_REGEN_PER_SECOND_PERCENTAGE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "TechPowerReduction": {
+    "value": -30.0,
+    "label": "Spirit Power",
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "negative_attribute": true
+   },
+   "CrashDuration": {
+    "value": 7.0,
+    "label": "Crash Duration",
+    "postfix": "s"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4022609210,
+  "class_name": "upgrade_white_elephant_gift",
+  "name": "upgrade_white_elephant_gift",
+  "slot": "spirit",
+  "tier": 1,
+  "cost": 800,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 20.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 12.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusSpirit": {
+    "value": 2.0,
+    "label": "Spirit Power",
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER",
+    "conditional": "after proc",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2581589262,
+  "class_name": "upgrade_wind_up_toy",
+  "name": "upgrade_wind_up_toy",
+  "slot": "spirit",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 10.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusSprintSpeed": {
+    "value": 2.0,
+    "raw": "2m",
+    "label": "Sprint Speed",
+    "postfix": "m",
+    "provided_property_type": "MODIFIER_VALUE_SPRINT_SPEED_BONUS"
+   },
+   "BonusHealth": {
+    "value": 75.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "WindUpDelay": {
+    "value": 10.0
+   },
+   "SpiritPower": {
+    "value": 20.0,
+    "label": "Spirit Power",
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "TechRangeMultiplierBuff": {
+    "value": 25.0,
+    "label": "Ability Range",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RANGE_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "TechRadiusMultiplierBuff": {
+    "value": 25.0,
+    "label": "Radius",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RADIUS_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BonusAbilityDurationPercent": {
+    "value": 10.0,
+    "label": "Ability Duration",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_ABILITY_DURATION_PERCENTAGE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 1150006784,
   "class_name": "upgrade_arcane_surge",
   "name": "Arcane Surge",
@@ -1188,6 +1619,381 @@
   ]
  },
  {
+  "id": 3339604099,
+  "class_name": "upgrade_advent_calendar",
+  "name": "upgrade_advent_calendar",
+  "slot": "spirit",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 4.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusAbilityDurationPercent": {
+    "value": 6.0,
+    "label": "Ability Duration",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_ABILITY_DURATION_PERCENTAGE"
+   },
+   "TechResist": {
+    "value": 6.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST"
+   },
+   "SpiritPowerPerLevel": {
+    "value": 3.0
+   },
+   "MaxStacks": {
+    "value": 24.0,
+    "label": "Max Stacks"
+   },
+   "MaxDoorsPerCast": {
+    "value": 2.0
+   },
+   "CompletedCooldownReduction": {
+    "value": 35.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 528063619,
+  "class_name": "upgrade_icicle_drop",
+  "name": "upgrade_icicle_drop",
+  "slot": "spirit",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "press",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 13.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 40.0,
+    "raw": "40m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "TechPower": {
+    "value": 10.0,
+    "label": "Spirit Power",
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER"
+   },
+   "BonusHealth": {
+    "value": 100.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "ImpactDelay": {
+    "value": 1.0
+   },
+   "Radius": {
+    "value": 6.0,
+    "raw": "6m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "CenterRadius": {
+    "value": 3.0,
+    "raw": "3m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "CenterRadius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "Damage": {
+    "value": 175.0,
+    "label": "Damage"
+   },
+   "SlowPercent": {
+    "value": 40.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 3.0,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "ImmobilizeDuration": {
+    "value": 1.5,
+    "label": "Immobilize Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "ImmobilizeDuration_scale_function"
+    }
+   },
+   "IcePatchDuration": {
+    "value": 10.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "IcePatchDuration_scale_function"
+    }
+   },
+   "IceSlipperyPercent": {
+    "value": 87.5,
+    "provided_property_type": "MODIFIER_VALUE_SLIPPERY_GROUND_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4236831017,
+  "class_name": "upgrade_santas_workshop",
+  "name": "upgrade_santas_workshop",
+  "slot": "spirit",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityDuration": {
+    "value": 10.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "ItemCooldownReduction": {
+    "value": 25.0,
+    "label": "Item Cooldown Reduction",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_ITEM_COOLDOWN_REDUCTION_PERCENTAGE"
+   },
+   "MinBonusSpirit": {
+    "value": 20.0
+   },
+   "MaxBonusSpirit": {
+    "value": 50.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1708849286,
+  "class_name": "upgrade_six_geese_a_laying",
+  "name": "upgrade_six_geese_a_laying",
+  "slot": "spirit",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityChannelTime": {
+    "value": 2.0,
+    "label": "Channel Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_multi_stats",
+     "subclass_name": "scale_duration",
+     "scaling_stats": [
+      "EChannelDuration",
+      "ETechDuration"
+     ]
+    }
+   },
+   "BonusSprintSpeed": {
+    "value": 1.0,
+    "raw": "1m",
+    "label": "Sprint Speed",
+    "postfix": "m",
+    "provided_property_type": "MODIFIER_VALUE_SPRINT_SPEED_BONUS"
+   },
+   "OutOfCombatHealthRegen": {
+    "value": 1.0,
+    "label": "Out of Combat Regen",
+    "provided_property_type": "MODIFIER_VALUE_OUT_OF_COMBAT_HEALTH_REGEN"
+   },
+   "OutgoingDamagePenaltyPercent": {
+    "value": -12.0,
+    "label": "Damage Penalty",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_ALL_DAMAGE_MULTIPLIER",
+    "negative_attribute": true
+   },
+   "EggSoulsPerMinute": {
+    "value": 100.0
+   },
+   "SoulsPerBuff": {
+    "value": 80.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3644184391,
+  "class_name": "upgrade_six_geese_a_laying_hatched",
+  "name": "upgrade_six_geese_a_laying_hatched",
+  "slot": "spirit",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusSprintSpeed": {
+    "value": 1.0,
+    "raw": "1m",
+    "label": "Sprint Speed",
+    "postfix": "m",
+    "provided_property_type": "MODIFIER_VALUE_SPRINT_SPEED_BONUS"
+   },
+   "OutOfCombatHealthRegen": {
+    "value": 1.0,
+    "label": "Out of Combat Regen",
+    "provided_property_type": "MODIFIER_VALUE_OUT_OF_COMBAT_HEALTH_REGEN"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 401807582,
+  "class_name": "upgrade_wish_you_were_here",
+  "name": "upgrade_wish_you_were_here",
+  "slot": "spirit",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 4.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "OutOfCombatHealthRegen": {
+    "value": 5.0,
+    "label": "Out of Combat Regen",
+    "provided_property_type": "MODIFIER_VALUE_OUT_OF_COMBAT_HEALTH_REGEN"
+   },
+   "BonusMoveSpeed": {
+    "value": 1.0,
+    "raw": "1m",
+    "label": "Move Speed",
+    "postfix": " m",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX"
+   },
+   "DistantDamagePercent": {
+    "value": 15.0,
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "MinDistance": {
+    "value": 18.0,
+    "raw": "18m",
+    "label": "Min Range",
+    "postfix": "m"
+   },
+   "SlowPercent": {
+    "value": 35.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "FireRateSlow": {
+    "value": 35.0,
+    "label": "Fire Rate",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_FIRE_RATE_SLOW",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 3.0,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 3144988365,
   "class_name": "upgrade_rupture",
   "name": "Decay",
@@ -1379,8 +2185,8 @@
   "upgrades": [
    {
     "BonusHealth": 175.0,
-    "BulletArmorReduction": -7.0,
-    "AbilityCooldown": -8.0
+    "BulletArmorReduction": -15.0,
+    "AbilityDuration": 2.0
    }
   ]
  },
@@ -2170,6 +2976,447 @@
   ]
  },
  {
+  "id": 1897522810,
+  "class_name": "upgrade_christmas_snare",
+  "name": "upgrade_christmas_snare",
+  "slot": "spirit",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 30.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 3.5,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.2,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "Damage": {
+    "value": 150.0,
+    "label": "Damage"
+   },
+   "TechRangeMultiplier": {
+    "value": 10.0,
+    "label": "Ability Range",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RANGE_PERCENT"
+   },
+   "TechRadiusMultiplier": {
+    "value": 10.0,
+    "label": "Radius",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RADIUS_PERCENT"
+   },
+   "TetherRadius": {
+    "value": 7.0,
+    "raw": "7m",
+    "postfix": "m"
+   },
+   "TangleSearchRadius": {
+    "value": 14.0,
+    "raw": "14m"
+   },
+   "GravityScale": {
+    "value": 50.0,
+    "label": "Gravity Scale",
+    "postfix": "%"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 984486224,
+  "class_name": "upgrade_north_wind",
+  "name": "upgrade_north_wind",
+  "slot": "spirit",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 25.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "street_brawl_value": "45",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 12.0,
+    "label": "Duration",
+    "postfix": "s",
+    "street_brawl_value": "9",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusAbilityDurationPercent": {
+    "value": 10.0,
+    "label": "Ability Duration",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_ABILITY_DURATION_PERCENTAGE"
+   },
+   "BonusHealth": {
+    "value": 175.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "ConeRange": {
+    "value": 30.0,
+    "raw": "30m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "ConeRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "ConeAngle": {
+    "value": 75.0,
+    "label": "Cone Angle",
+    "postfix": " deg"
+   },
+   "HeadwindSlowPercent": {
+    "value": 60.0
+   },
+   "TailwindSpeedPercent": {
+    "value": 40.0
+   },
+   "StandingPushSpeed": {
+    "value": 4.0,
+    "raw": "4m"
+   },
+   "FirstGustDuration": {
+    "value": 1.0
+   },
+   "FirstGustHeadwindSlowPercent": {
+    "value": 90.0
+   },
+   "FirstGustTailwindSpeedPercent": {
+    "value": 60.0
+   },
+   "BulletBlowAwayChance": {
+    "value": 50.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 71008798,
+  "class_name": "upgrade_not_a_snowman",
+  "name": "upgrade_not_a_snowman",
+  "slot": "spirit",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 50.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 15.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "StatusResistancePercent": {
+    "value": 15.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   },
+   "CooldownReduction": {
+    "value": 6.0,
+    "label": "Ability Cooldown Reduction",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_COOLDOWN_REDUCTION_PERCENTAGE"
+   },
+   "SnowmanSpacing": {
+    "value": 4.0,
+    "raw": "4m"
+   },
+   "SnowmanHeavyMeleeHits": {
+    "value": 2.0
+   },
+   "SpiritPowerPerSecond": {
+    "value": 8.0
+   },
+   "SpiritResistPerSecond": {
+    "value": 3.0
+   },
+   "BuffDuration": {
+    "value": 10.0,
+    "label": "Buff Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2731697713,
+  "class_name": "upgrade_rolling_snowball",
+  "name": "upgrade_rolling_snowball",
+  "slot": "spirit",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 13.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 100.0,
+    "raw": "100m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.2,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "TechResist": {
+    "value": 10.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST"
+   },
+   "MaxDamage": {
+    "value": 300.0,
+    "label": "Max Damage",
+    "scale": {
+     "class_name": "scale_function_tech_damage",
+     "subclass_name": "MaxDamage_scale_function",
+     "specific_stat_scale_type": "ETechPower",
+     "stat_scale": 0.6
+    }
+   },
+   "MinDamage": {
+    "value": 100.0,
+    "label": "Minimum Damage"
+   },
+   "StartWidth": {
+    "value": 1.0,
+    "raw": "1m"
+   },
+   "MaxWidth": {
+    "value": 17.5,
+    "raw": "17.5m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "MaxWidth_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "FullStrengthDistance": {
+    "value": 20.0,
+    "raw": "20m"
+   },
+   "DamagePerEnemy": {
+    "value": 15.0
+   },
+   "WidthPerEnemy": {
+    "value": 0.5,
+    "raw": "0.5m"
+   },
+   "KnockUpDuration": {
+    "value": 1.75
+   },
+   "MinKnockUpDuration": {
+    "value": 0.5
+   },
+   "SlowPercent": {
+    "value": 40.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "GroundDashReductionPercent": {
+    "value": -30.0,
+    "label": "Dash Distance",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_GROUND_DASH_REDUCTION_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 4.0,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "SlowDuration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 143512191,
+  "class_name": "upgrade_stroke_of_midnight",
+  "name": "upgrade_stroke_of_midnight",
+  "slot": "spirit",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "TechRangeMultiplier": {
+    "value": 6.0,
+    "label": "Ability Range",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RANGE_PERCENT"
+   },
+   "TechRadiusMultiplier": {
+    "value": 6.0,
+    "label": "Radius",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RADIUS_PERCENT"
+   },
+   "ResetIntervalMinutes": {
+    "value": 5.0,
+    "street_brawl_value": "2"
+   },
+   "ChimeHealPercent": {
+    "value": 25.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "ChimeHealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 155791679,
+  "class_name": "upgrade_white_elephant",
+  "name": "upgrade_white_elephant",
+  "slot": "spirit",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "press",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 80.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 20.0,
+    "raw": "20m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "SwapDuration": {
+    "value": 35.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 3812615317,
   "class_name": "upgrade_arctic_blast",
   "name": "Arctic Blast",
@@ -2404,8 +3651,8 @@
   },
   "upgrades": [
    {
-    "AbilityCooldown": -40.0,
-    "AbilityDuration": 0.25
+    "AbilityDuration": 0.75,
+    "AbilityCooldown": -20.0
    }
   ]
  },
@@ -2461,7 +3708,8 @@
    {
     "BulletResist": 5.0,
     "TechResist": 5.0,
-    "AbilityCooldown": -10.0
+    "AbilityCooldown": -10.0,
+    "ImbuedCooldownMultiplier": -50.0
    }
   ]
  },
@@ -3588,6 +4836,481 @@
   ]
  },
  {
+  "id": 2547577593,
+  "class_name": "upgrade_ghost_of_christmas_present",
+  "name": "upgrade_ghost_of_christmas_present",
+  "slot": "spirit",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 22.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 200.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "GhostCastDelay": {
+    "value": 1.5
+   },
+   "GhostCastWindow": {
+    "value": 4.0
+   },
+   "GhostLingerTime": {
+    "value": 1.5
+   },
+   "GhostCleanupTime": {
+    "value": 20.0
+   },
+   "GhostMaxLifetime": {
+    "value": 45.0
+   },
+   "GhostToggleDuration": {
+    "value": 8.0
+   },
+   "GhostSpawnDistance": {
+    "value": 2.0,
+    "raw": "2m"
+   },
+   "GhostAimOffset": {
+    "value": 3.0,
+    "raw": "3m"
+   },
+   "GhostAimRetrySteps": {
+    "value": 3.0
+   },
+   "GhostAimUnitRadius": {
+    "value": 1.0,
+    "raw": "1m"
+   },
+   "GhostAimMaxDistance": {
+    "value": 30.0,
+    "raw": "30m"
+   },
+   "GhostAimNavSearchDistance": {
+    "value": 10.0,
+    "raw": "10m"
+   },
+   "GhostMoveArriveDistance": {
+    "value": 4.0,
+    "raw": "4m"
+   },
+   "GhostRecastGraceCooldown": {
+    "value": 0.5
+   },
+   "GhostMeleeWindow": {
+    "value": 1.0
+   },
+   "GhostRangePercent": {
+    "value": 40.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4054195768,
+  "class_name": "upgrade_krampusnacht",
+  "name": "upgrade_krampusnacht",
+  "slot": "spirit",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 45.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "StatusResistancePercent": {
+    "value": 8.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   },
+   "Radius": {
+    "value": 11.0,
+    "raw": "11m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "FearDuration": {
+    "value": 1.4,
+    "label": "Fear Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "ResistReductionDuration": {
+    "value": 7.0,
+    "label": "Resist Reduction Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "ResistReductionDuration_scale_function"
+    }
+   },
+   "BulletArmorReduction": {
+    "value": -20.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_AND_MELEE_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "TechArmorDamageReduction": {
+    "value": -20.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "HealStealPercent": {
+    "value": 50.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2873104323,
+  "class_name": "upgrade_letter_to_santa",
+  "name": "upgrade_letter_to_santa",
+  "slot": "spirit",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "DeliveryDelay": {
+    "value": 360.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 829663967,
+  "class_name": "upgrade_second_helpings",
+  "name": "upgrade_second_helpings",
+  "slot": "spirit",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 45.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "HealAmpCastPercent": {
+    "value": 25.0,
+    "label": "Outgoing Healing",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_HEAL_AMP_CAST_PERCENT"
+   },
+   "HealAmpRegenPercent": {
+    "value": 25.0,
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_HEAL_AMP_REGEN_PERCENT"
+   },
+   "UltimateCooldownCut": {
+    "value": 60.0
+   },
+   "SpiritPowerPerHelping": {
+    "value": 15.0
+   },
+   "HelpingHealPercent": {
+    "value": 40.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "HelpingHealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "KillCreditWindow": {
+    "value": 3.0
+   },
+   "AtTheTableDuration": {
+    "value": 20.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2090559952,
+  "class_name": "upgrade_shake_the_globe",
+  "name": "upgrade_shake_the_globe",
+  "slot": "spirit",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 95.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 3.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "TechRangeMultiplier": {
+    "value": 20.0,
+    "label": "Ability Range",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RANGE_PERCENT"
+   },
+   "TechRadiusMultiplier": {
+    "value": 20.0,
+    "label": "Radius",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RADIUS_PERCENT"
+   },
+   "StatusResistancePercent": {
+    "value": 20.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   },
+   "AirTime": {
+    "value": 1.5
+   },
+   "Damage": {
+    "value": 200.0,
+    "label": "Damage"
+   },
+   "SlowPercent": {
+    "value": 40.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "GroundDashReductionPercent": {
+    "value": -40.0,
+    "label": "Dash Distance",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_GROUND_DASH_REDUCTION_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "AllyHealPercent": {
+    "value": 30.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AllyHealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "BonusMoveSpeedPercent": {
+    "value": 40.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "DashSpeedPercent": {
+    "value": 40.0,
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_GROUND_DASH_INCREASE_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BuffDuration": {
+    "value": 5.0,
+    "label": "Buff Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "BuffDuration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3923763717,
+  "class_name": "upgrade_star_of_wonder",
+  "name": "upgrade_star_of_wonder",
+  "slot": "spirit",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "press",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 22.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 10.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 30.0,
+    "raw": "30m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.2,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "TechPower": {
+    "value": 15.0,
+    "label": "Spirit Power",
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER"
+   },
+   "TechResist": {
+    "value": 12.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST"
+   },
+   "FollowSpeed": {
+    "value": 8.0,
+    "raw": "8m"
+   },
+   "DPS": {
+    "value": 100.0,
+    "label": "Damage Per Second",
+    "scale": {
+     "class_name": "scale_function_tech_damage",
+     "subclass_name": "DPS_scale_function",
+     "specific_stat_scale_type": "ETechPower",
+     "stat_scale": 0.25
+    }
+   },
+   "TickRate": {
+    "value": 0.25
+   },
+   "Radius": {
+    "value": 6.0,
+    "raw": "6m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "RevealDuration": {
+    "value": 4.0,
+    "label": "Reveal Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "RetargetRange": {
+    "value": 30.0,
+    "raw": "30m"
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 2068250483,
   "class_name": "upgrade_shivas_bracelet",
   "name": "Frostbite Charm",
@@ -4572,6 +6295,207 @@
   ]
  },
  {
+  "id": 1868703531,
+  "class_name": "upgrade_charity_kettle",
+  "name": "upgrade_charity_kettle",
+  "slot": "vitality",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 125.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "BonusHealthRegen": {
+    "value": 3.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND"
+   },
+   "DonationPercent": {
+    "value": 15.0,
+    "negative_attribute": true
+   },
+   "DonationMatchPercent": {
+    "value": 100.0
+   },
+   "MinimumDonation": {
+    "value": 500.0
+   },
+   "HealthPerDonation": {
+    "value": 50.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2238059955,
+  "class_name": "upgrade_gingerbread_man",
+  "name": "upgrade_gingerbread_man",
+  "slot": "vitality",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "StatusResistancePercent": {
+    "value": 6.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   },
+   "BonusMoveSpeed": {
+    "value": 3.0,
+    "raw": "3m",
+    "label": "Move Speed",
+    "postfix": " m",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "MovementSpeedBonusDuration": {
+    "value": 3.0,
+    "label": "Move Speed Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "StaminaCooldownReduction": {
+    "value": 50.0,
+    "label": "Stamina Recovery",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STAMINA_REGEN_PER_SECOND_PERCENTAGE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2102154635,
+  "class_name": "upgrade_no_peeking",
+  "name": "upgrade_no_peeking",
+  "slot": "vitality",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 100.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusSprintSpeed": {
+    "value": 2.0,
+    "raw": "2m",
+    "label": "Sprint Speed",
+    "postfix": "m",
+    "provided_property_type": "MODIFIER_VALUE_SPRINT_SPEED_BONUS"
+   },
+   "OutOfCombatHealthRegen": {
+    "value": 4.0,
+    "label": "Out of Combat Regen",
+    "provided_property_type": "MODIFIER_VALUE_OUT_OF_COMBAT_HEALTH_REGEN"
+   },
+   "PresentClaimTime": {
+    "value": 120.0
+   },
+   "PresentBuffCopies": {
+    "value": 2.0
+   },
+   "HideTime": {
+    "value": 2.0
+   },
+   "ZoneRadius": {
+    "value": 20.0,
+    "raw": "20m"
+   },
+   "HidingAllowance": {
+    "value": 8.0,
+    "raw": "8m"
+   },
+   "MinZoneDistance": {
+    "value": 50.0,
+    "raw": "50m"
+   },
+   "MinObjectiveDistance": {
+    "value": 30.0,
+    "raw": "30m"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2278225876,
+  "class_name": "upgrade_snow_boots",
+  "name": "upgrade_snow_boots",
+  "slot": "vitality",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "StatusResistancePercent": {
+    "value": 15.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   },
+   "SlowResistancePercent": {
+    "value": 60.0,
+    "label": "Slow Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SLOW_RESISTANCE"
+   },
+   "IceTractionPercent": {
+    "value": 75.0,
+    "provided_property_type": "MODIFIER_VALUE_LOW_FRICTION_GROUND_TRACTION_PERCENT"
+   },
+   "BonusHealthRegen": {
+    "value": 3.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND"
+   },
+   "DisplacementResistance": {
+    "value": 70.0,
+    "provided_property_type": "MODIFIER_VALUE_DISPLACEMENT_RESISTANCE"
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 1235347618,
   "class_name": "upgrade_regenerating_bullet_shield",
   "name": "Battle Vest",
@@ -5539,6 +7463,343 @@
   ]
  },
  {
+  "id": 2350313356,
+  "class_name": "upgrade_christmas_morning",
+  "name": "upgrade_christmas_morning",
+  "slot": "vitality",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusSprintSpeed": {
+    "value": 4.0,
+    "raw": "4m",
+    "label": "Sprint Speed",
+    "postfix": "m",
+    "provided_property_type": "MODIFIER_VALUE_SPRINT_SPEED_BONUS"
+   },
+   "HealAmount": {
+    "value": 40.0,
+    "label": "Heal Amount",
+    "scale": {
+     "class_name": "scale_function_multi_stats",
+     "subclass_name": "HealAmount_scale_function",
+     "specific_stat_scale_type": "ELevelUpBoons",
+     "stat_scale": 0.75,
+     "scaling_stats": [
+      "ELevelUpBoons",
+      "EHealingOutput"
+     ]
+    }
+   },
+   "BreakableDropChance": {
+    "value": 30.0,
+    "provided_property_type": "MODIFIER_VALUE_BREAKABLE_PROP_DROP_CHANCE_PERCENT"
+   },
+   "BonusMoveSpeed": {
+    "value": 3.0,
+    "raw": "3m",
+    "label": "Move Speed",
+    "postfix": " m",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "MovementSpeedBonusDuration": {
+    "value": 4.0,
+    "label": "Move Speed Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2414127321,
+  "class_name": "upgrade_dash_away_all",
+  "name": "upgrade_dash_away_all",
+  "slot": "vitality",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 35.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 5.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "TechResist": {
+    "value": 10.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST"
+   },
+   "Radius": {
+    "value": 15.0,
+    "raw": "15m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "DashSpeedPercent": {
+    "value": 25.0,
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_GROUND_DASH_INCREASE_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2970038317,
+  "class_name": "upgrade_gift_exchange",
+  "name": "upgrade_gift_exchange",
+  "slot": "vitality",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "press",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 30.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 25.0,
+    "raw": "25m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.2,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "CombatBarrier": {
+    "value": 400.0,
+    "label": "Barrier",
+    "provided_property_type": "MODIFIER_VALUE_BARRIER_HEALTH",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BarrierDuration": {
+    "value": 10.0,
+    "label": "Barrier Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "BonusMoveSpeed": {
+    "value": 3.0,
+    "raw": "3m",
+    "label": "Move Speed",
+    "postfix": " m",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "MovementSpeedBonusDuration": {
+    "value": 3.0,
+    "label": "Move Speed Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "MovementSpeedBonusDuration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3850116880,
+  "class_name": "upgrade_return_to_sender",
+  "name": "upgrade_return_to_sender",
+  "slot": "vitality",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 175.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "BonusHealthRegen": {
+    "value": 4.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND"
+   },
+   "ReflectDamageBonus": {
+    "value": -20.0
+   },
+   "ReflectDamagePercent": {
+    "value": 80.0
+   },
+   "ParryHoldTime": {
+    "value": 1.75,
+    "provided_property_type": "MODIFIER_VALUE_PARRY_MAX_HOLD_TIME"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4278293532,
+  "class_name": "upgrade_spiked_eggnog",
+  "name": "upgrade_spiked_eggnog",
+  "slot": "vitality",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 20.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 10.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 150.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "BulletResist": {
+    "value": 35.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "TechResist": {
+    "value": 35.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BonusHealthRegen": {
+    "value": 35.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "BonusHealthRegen_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "BonusMoveSpeed": {
+    "value": 2.0,
+    "raw": "2m",
+    "label": "Move Speed",
+    "postfix": " m",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "AccuracyPenalty": {
+    "value": -60.0,
+    "provided_property_type": "MODIFIER_VALUE_FIREARM_ACCURACY_PERCENTAGE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "negative_attribute": true
+   },
+   "StumbleDuration": {
+    "value": 0.75
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 3140772621,
   "class_name": "upgrade_improved_bullet_armor",
   "name": "Bullet Resilience",
@@ -6411,8 +8672,7 @@
    {
     "TechRadiusMultiplier": 20.0,
     "TechRangeMultiplier": 20.0,
-    "HealPercentAmount": 15.0,
-    "AbilityCooldown": -45.0
+    "HealPercentAmount": 30.0
    }
   ]
  },
@@ -6691,6 +8951,453 @@
     "AbilityCooldown": -3.0
    }
   ]
+ },
+ {
+  "id": 3254119279,
+  "class_name": "upgrade_christmas_miracle",
+  "name": "upgrade_christmas_miracle",
+  "slot": "vitality",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 90.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "MaxHealthRestorePercent": {
+    "value": 15.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "MaxHealthRestorePercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "DeathImmunityDuration": {
+    "value": 2.0,
+    "label": "Death Immunity Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 463867210,
+  "class_name": "upgrade_home_for_christmas",
+  "name": "upgrade_home_for_christmas",
+  "slot": "vitality",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 50.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityChannelTime": {
+    "value": 4.0,
+    "label": "Channel Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_multi_stats",
+     "subclass_name": "scale_duration",
+     "scaling_stats": [
+      "EChannelDuration",
+      "ETechDuration"
+     ]
+    }
+   },
+   "ZipLineSpeedPercent": {
+    "value": 30.0,
+    "label": "Zipline Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_ZIP_LINE_SPEED_PERCENTAGE"
+   },
+   "BulletResist": {
+    "value": 8.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "TechResist": {
+    "value": 8.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST"
+   },
+   "StatusResistancePercent": {
+    "value": 8.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 743563447,
+  "class_name": "upgrade_jolly_old_elf",
+  "name": "upgrade_jolly_old_elf",
+  "slot": "vitality",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 6.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 300.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "BonusHealthRegen": {
+    "value": 7.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND"
+   },
+   "HealPercent": {
+    "value": 6.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "HealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "Radius": {
+    "value": 25.0,
+    "raw": "25m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 732324797,
+  "class_name": "upgrade_santas_sleigh",
+  "name": "upgrade_santas_sleigh",
+  "slot": "vitality",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 75.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 140.0,
+    "raw": "140m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.5,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "BonusHealth": {
+    "value": 150.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "PickupRadius": {
+    "value": 5.5,
+    "raw": "5.5m"
+   },
+   "SpawnDistanceBehind": {
+    "value": 15.0,
+    "raw": "15m"
+   },
+   "CombatBarrier": {
+    "value": 500.0,
+    "label": "Barrier",
+    "provided_property_type": "MODIFIER_VALUE_BARRIER_HEALTH",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BarrierDuration": {
+    "value": 15.0,
+    "label": "Barrier Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2397995982,
+  "class_name": "upgrade_snow_angel",
+  "name": "upgrade_snow_angel",
+  "slot": "vitality",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityDuration": {
+    "value": 16.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "RespawnTime": {
+    "value": -15.0,
+    "label": "Respawn Time",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_RESPAWN_TIME_PERCENTAGE"
+   },
+   "TechResist": {
+    "value": 18.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST"
+   },
+   "BonusHealthRegen": {
+    "value": 100.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "BonusHealthRegen_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "Radius": {
+    "value": 30.0,
+    "raw": "30m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 350509971,
+  "class_name": "upgrade_static_sweater",
+  "name": "upgrade_static_sweater",
+  "slot": "vitality",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 12.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 175.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "BonusHealthRegen": {
+    "value": 14.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND"
+   },
+   "DamageThreshold": {
+    "value": 350.0,
+    "label": "Damage Threshold"
+   },
+   "DamageWindow": {
+    "value": 2.5,
+    "label": "Time Frame",
+    "postfix": "s"
+   },
+   "ProcDamage": {
+    "value": 200.0,
+    "label": "Spirit Damage"
+   },
+   "DisarmDuration": {
+    "value": 2.5,
+    "label": "Disarm Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1162400897,
+  "class_name": "upgrade_warm_mittens",
+  "name": "upgrade_warm_mittens",
+  "slot": "vitality",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BulletResist": {
+    "value": 20.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "BonusHealthRegen": {
+    "value": 10.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND"
+   },
+   "BonusMeleeDamagePercent": {
+    "value": 10.0,
+    "label": "Melee Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MELEE_DAMAGE_INCREASE"
+   },
+   "MeleeDistanceScale": {
+    "value": 40.0,
+    "label": "Heavy Melee Distance",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MELEE_TRAVEL_DISTANCE_PERCENTAGE"
+   },
+   "AllyBarrier": {
+    "value": 400.0,
+    "label": "Barrier",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AllyBarrier_scale_function",
+     "specific_stat_scale_type": "ELevelUpBoons",
+     "stat_scale": 4.0
+    }
+   },
+   "AllyFireRate": {
+    "value": 20.0,
+    "label": "Fire Rate",
+    "postfix": "%"
+   },
+   "BuffDuration": {
+    "value": 12.0,
+    "label": "Buff Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "HeavyMeleeBonusPercent": {
+    "value": 50.0
+   },
+   "HeavyPushSpeed": {
+    "value": 600.0
+   },
+   "HeavyPushLift": {
+    "value": 200.0
+   },
+   "AllyCooldown": {
+    "value": 15.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AllyCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   }
+  },
+  "upgrades": []
  },
  {
   "id": 3361811174,
@@ -8128,6 +10835,476 @@
   ]
  },
  {
+  "id": 4134140617,
+  "class_name": "upgrade_christmas_truce",
+  "name": "upgrade_christmas_truce",
+  "slot": "vitality",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 150.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 5.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BulletResist": {
+    "value": 10.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "TechResist": {
+    "value": 10.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST"
+   },
+   "StatusResistancePercent": {
+    "value": 10.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1084122747,
+  "class_name": "upgrade_eight_maids_a_milking",
+  "name": "upgrade_eight_maids_a_milking",
+  "slot": "vitality",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BulletLifestealPercent": {
+    "value": 30.0,
+    "label": "Bullet Lifesteal",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_LIFESTEAL",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "BulletLifestealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "AbilityLifestealPercentHero": {
+    "value": 30.0,
+    "label": "Spirit Lifesteal",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_LIFESTEAL",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityLifestealPercentHero_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "MaxOverhealBarrierPercent": {
+    "value": 60.0
+   },
+   "BarrierDuration": {
+    "value": 180.0,
+    "label": "Barrier Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4100490041,
+  "class_name": "upgrade_ghost_of_christmas_past",
+  "name": "upgrade_ghost_of_christmas_past",
+  "slot": "vitality",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 60.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 200.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "RewindTime": {
+    "value": 4.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 380694629,
+  "class_name": "upgrade_long_winters_nap",
+  "name": "upgrade_long_winters_nap",
+  "slot": "vitality",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 60.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 3.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 450.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "HealReductionResistPercent": {
+    "value": 40.0,
+    "provided_property_type": "MODIFIER_VALUE_HEAL_REDUCTION_RESISTANCE"
+   },
+   "DamageReduction": {
+    "value": 65.0,
+    "label": "Damage Reduction",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_ALL_DAMAGE_TAKEN_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "WakeHealPercent": {
+    "value": 40.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "WakeHealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "EnemyCheckRadius": {
+    "value": 40.0,
+    "raw": "40m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "EnemyCheckRadius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "NapCooldownReduction": {
+    "value": 12.0
+   },
+   "SnoozeDuration": {
+    "value": 2.0
+   },
+   "SnoozeBonusHealPercent": {
+    "value": 30.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "SnoozeBonusHealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1234648014,
+  "class_name": "upgrade_mistletoe",
+  "name": "upgrade_mistletoe",
+  "slot": "vitality",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "press",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 85.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 13.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 20.0,
+    "raw": "20m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.2,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "BonusHealth": {
+    "value": 250.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "BonusHealthRegen": {
+    "value": 8.0,
+    "label": "Health Regen",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_REGEN_PER_SECOND"
+   },
+   "LinkRadius": {
+    "value": 20.0,
+    "raw": "20m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "LinkRadius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "HealSharePercent": {
+    "value": 100.0
+   },
+   "RescueHealthPercent": {
+    "value": 20.0,
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "RescueHealthPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "RescueImmunityDuration": {
+    "value": 1.5,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "RescueImmunityDuration_scale_function"
+    }
+   },
+   "MeetMoveSpeed": {
+    "value": 3.0,
+    "raw": "3m"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2606535388,
+  "class_name": "upgrade_santas_suit",
+  "name": "upgrade_santas_suit",
+  "slot": "vitality",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 25.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 4.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 375.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "GravityScale": {
+    "value": 80.0,
+    "label": "Gravity Scale",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_GRAVITY_SCALE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "negative_attribute": true
+   },
+   "DisplacementResistance": {
+    "value": 80.0,
+    "provided_property_type": "MODIFIER_VALUE_DISPLACEMENT_RESISTANCE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4064595550,
+  "class_name": "upgrade_ugly_sweater",
+  "name": "upgrade_ugly_sweater",
+  "slot": "vitality",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 70.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 2.4,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 500.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "Radius": {
+    "value": 15.0,
+    "raw": "15m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "MoveSpeedMax": {
+    "value": 2.0,
+    "raw": "2m",
+    "label": "Move Speed",
+    "postfix": " m/s",
+    "provided_property_type": "MODIFIER_VALUE_MOVE_SPEED_LIMIT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BuffBulletResist": {
+    "value": 65.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BuffTechResist": {
+    "value": 65.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 3729138568,
   "class_name": "upgrade_celestial_guidance",
   "name": "Celestial Blessing",
@@ -8142,7 +11319,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 30.0,
+    "value": 40.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
@@ -8205,7 +11382,7 @@
   },
   "upgrades": [
    {
-    "AbilityCooldown": -20.0,
+    "AbilityCooldown": -10.0,
     "BuffDuration": 2.0,
     "MinHeal": 200.0
    }
@@ -8294,7 +11471,7 @@
   "is_active": false,
   "components": [],
   "description": {
-   "desc": "When sliding, evade bullets, gain fire rate and deal damage to enemies around you. Cooldown is per target."
+   "desc": "Allow sliding up hills. When sliding, evade bullets, gain fire rate and deal spirit damage to enemies around you. Cooldown is per target."
   },
   "properties": {
    "AbilityUnitTargetLimit": {
@@ -8521,7 +11698,7 @@
   "is_active": false,
   "components": [],
   "description": {
-   "desc": "When Airborne, You deal more damage and take reduced damage. Allows unlimited Air Dash and Jumping."
+   "desc": "When Airborne, you deal more damage. Allows unlimited Air Dash and Jumping."
   },
   "properties": {
    "AbilityUnitTargetLimit": {
@@ -8530,11 +11707,6 @@
    "AirBonusDamageGiven": {
     "value": 40.0,
     "label": "In Air Damage",
-    "postfix": "%"
-   },
-   "AirBonusDamageTaken": {
-    "value": -40.0,
-    "label": "In Air Damage Received",
     "postfix": "%"
    },
    "StaminaCooldownReduction": {
@@ -8564,7 +11736,6 @@
   "upgrades": [
    {
     "AirBonusDamageGiven": 10.0,
-    "AirBonusDamageTaken": -10.0,
     "StaminaCooldownReduction": 30.0
    }
   ]
@@ -8580,7 +11751,7 @@
   "is_active": false,
   "components": [],
   "description": {
-   "desc": "Go Invisible on Stamina use with no detection range. Doing a melee attack while invisible will cause you to steal bullet and spirit resistance from them and deal damage over time."
+   "desc": "Go invisible on Stamina use with no detection range. Your next melee attack will cause you to steal bullet and spirit resistance and deal damage over time."
   },
   "properties": {
    "AbilityDuration": {
@@ -8975,6 +12146,266 @@
     "HealFromNPC": 40.0
    }
   ]
+ },
+ {
+  "id": 382309054,
+  "class_name": "upgrade_christmas_cracker",
+  "name": "upgrade_christmas_cracker",
+  "slot": "weapon",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 12.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "ProcBonusMagicDamage": {
+    "value": 125.0,
+    "label": "Spirit Damage"
+   },
+   "PopFireRate": {
+    "value": 25.0,
+    "label": "Fire Rate",
+    "postfix": "%"
+   },
+   "BuffDuration": {
+    "value": 4.0,
+    "label": "Buff Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "PullWindow": {
+    "value": 2.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3600916897,
+  "class_name": "upgrade_hand_warmers",
+  "name": "upgrade_hand_warmers",
+  "slot": "weapon",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "WarmedUpFireRate": {
+    "value": 25.0,
+    "provided_property_type": "MODIFIER_VALUE_FIRE_RATE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "FireRateWarmUpTime": {
+    "value": 2.0
+   },
+   "FireRateCoolDownTime": {
+    "value": 1.5
+   },
+   "FireRateSlowResistance": {
+    "value": 100.0,
+    "provided_property_type": "MODIFIER_VALUE_FIRE_RATE_SLOW_RESISTANCE"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 547493558,
+  "class_name": "upgrade_icicle_rounds",
+  "name": "upgrade_icicle_rounds",
+  "slot": "weapon",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 5.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusBulletSpeedPercent": {
+    "value": 50.0,
+    "label": "Bullet Velocity",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_BULLET_SPEED_PERCENT"
+   },
+   "BaseAttackDamagePercent": {
+    "value": 12.0,
+    "label": "Weapon Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_WEAPON_DAMAGE_INCREASE"
+   },
+   "ProcChance": {
+    "value": 100.0,
+    "label": "Proc Chance",
+    "postfix": "%"
+   },
+   "ProcBonusMagicDamage": {
+    "value": 75.0,
+    "label": "Spirit Damage"
+   },
+   "SlowPercent": {
+    "value": 25.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 2.0,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1761002877,
+  "class_name": "upgrade_lump_of_coal",
+  "name": "upgrade_lump_of_coal",
+  "slot": "weapon",
+  "tier": 1,
+  "cost": 800,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 18.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusClipSizePercent": {
+    "value": 20.0,
+    "label": "Max Ammo",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_AMMO_CLIP_SIZE_PERCENT"
+   },
+   "BaseAttackDamagePercent": {
+    "value": 10.0,
+    "label": "Weapon Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_WEAPON_DAMAGE_INCREASE"
+   },
+   "Damage": {
+    "value": 50.0,
+    "label": "Damage"
+   },
+   "GunDPSSeconds": {
+    "value": 0.6
+   },
+   "BulletArmorReduction": {
+    "value": -10.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_AND_MELEE_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "CooldownIncrease": {
+    "value": 10.0
+   },
+   "DebuffDuration": {
+    "value": 10.0,
+    "label": "Debuff Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1941450526,
+  "class_name": "upgrade_stocking_stuffer",
+  "name": "upgrade_stocking_stuffer",
+  "slot": "weapon",
+  "tier": 1,
+  "cost": 800,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusClipSizePercent": {
+    "value": 40.0,
+    "label": "Max Ammo",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_AMMO_CLIP_SIZE_PERCENT"
+   },
+   "BonusHealth": {
+    "value": 100.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "StuffedAmmoPerTrooperKill": {
+    "value": 3.0
+   },
+   "StuffedAmmoPerHeroKill": {
+    "value": 10.0
+   },
+   "MaxStuffedAmmoPercent": {
+    "value": 100.0
+   },
+   "StuffedRoundWeaponDamage": {
+    "value": 50.0
+   }
+  },
+  "upgrades": []
  },
  {
   "id": 381961617,
@@ -10004,6 +13435,417 @@
     "BonusHealth": 125.0
    }
   ]
+ },
+ {
+  "id": 3218191344,
+  "class_name": "upgrade_boxing_day",
+  "name": "upgrade_boxing_day",
+  "slot": "weapon",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "MeleeResistPercent": {
+    "value": 30.0,
+    "label": "Melee Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MELEE_RESIST"
+   },
+   "SoulsStolen": {
+    "value": 100.0
+   },
+   "PresentMeleeDamagePercent": {
+    "value": 5.0
+   },
+   "PresentLifetime": {
+    "value": 30.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "KnockbackSpeed": {
+    "value": 1.0,
+    "raw": "1m"
+   },
+   "KnockbackLift": {
+    "value": 6.0,
+    "raw": "6m"
+   },
+   "PresentThrowDistance": {
+    "value": 2.5,
+    "raw": "2.5m"
+   },
+   "PresentThrowLift": {
+    "value": 10.0,
+    "raw": "10m"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3091091464,
+  "class_name": "upgrade_gift_of_the_magi",
+  "name": "upgrade_gift_of_the_magi",
+  "slot": "weapon",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusFireRate": {
+    "value": 10.0,
+    "label": "Fire Rate",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_FIRE_RATE"
+   },
+   "BaseAttackDamagePercent": {
+    "value": 10.0,
+    "label": "Weapon Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_WEAPON_DAMAGE_INCREASE"
+   },
+   "BonusClipSizePercent": {
+    "value": 10.0,
+    "label": "Max Ammo",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_AMMO_CLIP_SIZE_PERCENT"
+   },
+   "GiftFireRate": {
+    "value": 40.0
+   },
+   "GiftWeaponDamage": {
+    "value": 40.0
+   },
+   "GiftAmmo": {
+    "value": 40.0
+   },
+   "GiftDuration": {
+    "value": 120.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "KillCreditWindow": {
+    "value": 3.0
+   },
+   "FireRatePerGiftedKill": {
+    "value": 4.0
+   },
+   "WeaponDamagePerGiftedKill": {
+    "value": 4.0
+   },
+   "AmmoPerGiftedKill": {
+    "value": 4.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2579383466,
+  "class_name": "upgrade_sleigh_bell",
+  "name": "upgrade_sleigh_bell",
+  "slot": "weapon",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 8.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusAttackRangePercent": {
+    "value": 5.0,
+    "label": "Weapon Fall-off Range",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_ATTACK_RANGE_PERCENT"
+   },
+   "BonusBulletSpeedPercent": {
+    "value": 50.0,
+    "label": "Bullet Velocity",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_BULLET_SPEED_PERCENT"
+   },
+   "BulletResist": {
+    "value": 10.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "HeadshotsToRing": {
+    "value": 3.0
+   },
+   "HeadshotWindow": {
+    "value": 8.0
+   },
+   "BellRingTime": {
+    "value": 3.0
+   },
+   "MarkDuration": {
+    "value": 8.0,
+    "label": "Mark Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "MoveDamagePerMeter": {
+    "value": 5.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 2868007498,
+  "class_name": "upgrade_snow_shovel",
+  "name": "upgrade_snow_shovel",
+  "slot": "weapon",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusMeleeDamagePercent": {
+    "value": 10.0,
+    "label": "Melee Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MELEE_DAMAGE_INCREASE"
+   },
+   "MeleeResistPercent": {
+    "value": 25.0,
+    "label": "Melee Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MELEE_RESIST"
+   },
+   "SnowDamagePercent": {
+    "value": 70.0
+   },
+   "SnowRange": {
+    "value": 14.0,
+    "raw": "14m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "SnowRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "SnowConeAngle": {
+    "value": 60.0
+   },
+   "SlowPercent": {
+    "value": 30.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "GroundDashReductionPercent": {
+    "value": -20.0,
+    "label": "Dash Distance",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_GROUND_DASH_REDUCTION_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 2.5,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "SlowDuration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1621939436,
+  "class_name": "upgrade_snowblind",
+  "name": "upgrade_snowblind",
+  "slot": "weapon",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 100.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "ProcBonusMagicDamage": {
+    "value": 100.0,
+    "label": "Spirit Damage"
+   },
+   "WhiteoutDuration": {
+    "value": 2.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "SlowPercent": {
+    "value": 30.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "GroundDashReductionPercent": {
+    "value": -30.0,
+    "label": "Dash Distance",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_GROUND_DASH_REDUCTION_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "ImmunityDuration": {
+    "value": 14.0,
+    "label": "Immunity Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "ImmunityDuration_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3083953864,
+  "class_name": "upgrade_yule_log",
+  "name": "upgrade_yule_log",
+  "slot": "weapon",
+  "tier": 2,
+  "cost": 1600,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 30.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 18.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BaseAttackDamagePercent": {
+    "value": 15.0,
+    "label": "Weapon Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_WEAPON_DAMAGE_INCREASE"
+   },
+   "BulletResist": {
+    "value": 6.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "BonusFireRate": {
+    "value": 25.0,
+    "label": "Fire Rate",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_FIRE_RATE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BulletLifestealPercent": {
+    "value": 40.0,
+    "label": "Bullet Lifesteal",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_LIFESTEAL",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "BulletLifestealPercent_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "SlowResistancePercent": {
+    "value": 40.0,
+    "label": "Slow Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SLOW_RESISTANCE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "Radius": {
+    "value": 20.0,
+    "raw": "20m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   }
+  },
+  "upgrades": []
  },
  {
   "id": 1932939246,
@@ -11674,6 +15516,343 @@
   ]
  },
  {
+  "id": 323884032,
+  "class_name": "upgrade_naughty_list",
+  "name": "upgrade_naughty_list",
+  "slot": "weapon",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 150.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "NaughtyWeaponDamage": {
+    "value": 80.0,
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "NaughtyBulletLifesteal": {
+    "value": 30.0,
+    "usage_flags": [
+     "ConditionallyApplied"
+    ],
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "NaughtyBulletLifesteal_scale_function",
+     "specific_stat_scale_type": "EHealingOutput"
+    }
+   },
+   "BonusSouls": {
+    "value": 600.0
+   },
+   "NaughtyListDuration": {
+    "value": 180.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "Radius": {
+    "value": 40.0,
+    "raw": "40m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1248317188,
+  "class_name": "upgrade_new_years_countdown",
+  "name": "upgrade_new_years_countdown",
+  "slot": "weapon",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusHealth": {
+    "value": 175.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "BaseAttackDamagePercent": {
+    "value": 18.0,
+    "label": "Weapon Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_WEAPON_DAMAGE_INCREASE"
+   },
+   "BonusBulletSpeedPercent": {
+    "value": 50.0,
+    "label": "Bullet Velocity",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_BULLET_SPEED_PERCENT"
+   },
+   "CountdownStart": {
+    "value": 10.0
+   },
+   "CountdownDuration": {
+    "value": 10.0
+   },
+   "CountMaxHealthDamage": {
+    "value": 2.0
+   },
+   "FireworksMaxHealthDamage": {
+    "value": 10.0
+   },
+   "StunDuration": {
+    "value": 1.5,
+    "label": "Stun Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "ExplosionRadius": {
+    "value": 12.0,
+    "raw": "12m",
+    "label": "Explosion Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "ExplosionRadius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "FireworksShowDuration": {
+    "value": 6.0
+   },
+   "ProcCooldown": {
+    "value": 1.0,
+    "label": "Max Frequency",
+    "postfix": "s"
+   },
+   "SlowPercent": {
+    "value": 50.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 1.0,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "SlowDuration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4163013390,
+  "class_name": "upgrade_nutcracker",
+  "name": "upgrade_nutcracker",
+  "slot": "weapon",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "TechPowerPerWeaponDamage": {
+    "value": 1.0,
+    "provided_property_type": "MODIFIER_VALUE_TECH_POWER_PER_WEAPON_DAMAGE"
+   },
+   "OnHitBulletDamagePercent": {
+    "value": 100.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 4279740251,
+  "class_name": "upgrade_scrooges_ledger",
+  "name": "upgrade_scrooges_ledger",
+  "slot": "weapon",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusClipSizePercent": {
+    "value": 50.0,
+    "label": "Max Ammo",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_AMMO_CLIP_SIZE_PERCENT"
+   },
+   "BulletResist": {
+    "value": 11.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "BuildUpPerShot": {
+    "value": 3.0,
+    "label": "Buildup Per Shot",
+    "postfix": "%",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "buildup_scale_function",
+     "specific_stat_scale_type": "EBuildUpRate"
+    }
+   },
+   "BuildUpDuration": {
+    "value": 5.0,
+    "label": "Buildup Decay Time",
+    "postfix": "s"
+   },
+   "IncomeStealPercent": {
+    "value": 15.0
+   },
+   "LedgerDuration": {
+    "value": 240.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "BulletArmorReduction": {
+    "value": -10.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_AND_MELEE_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 471745408,
+  "class_name": "upgrade_secret_santa",
+  "name": "upgrade_secret_santa",
+  "slot": "weapon",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "SecretSantaWeaponDamage": {
+    "value": 30.0,
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1395618134,
+  "class_name": "upgrade_two_turtle_doves",
+  "name": "upgrade_two_turtle_doves",
+  "slot": "weapon",
+  "tier": 3,
+  "cost": 3200,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BonusAttackRangePercent": {
+    "value": 5.0,
+    "label": "Weapon Fall-off Range",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BONUS_ATTACK_RANGE_PERCENT"
+   },
+   "BonusClipSizePercent": {
+    "value": 25.0,
+    "label": "Max Ammo",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_AMMO_CLIP_SIZE_PERCENT"
+   },
+   "DoveDamagePercent": {
+    "value": 40.0
+   },
+   "SlowPercent": {
+    "value": 25.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 2.0,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "AltFireAmmoMultiplier": {
+    "value": 2.0
+   },
+   "AltFireRatePercent": {
+    "value": -40.0
+   },
+   "AltFireShotDamagePercent": {
+    "value": 50.0
+   },
+   "DoveSpreadAngle": {
+    "value": 1.5
+   },
+   "DoveSeekAngle": {
+    "value": 46.0
+   },
+   "DoveSeekHalfWidth": {
+    "value": 1.0,
+    "raw": "1m"
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 673001892,
   "class_name": "upgrade_aprounds",
   "name": "Armor Piercer",
@@ -12589,6 +16768,448 @@
   ]
  },
  {
+  "id": 2096857420,
+  "class_name": "upgrade_candy_cane_hook",
+  "name": "upgrade_candy_cane_hook",
+  "slot": "weapon",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 20.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 45.0,
+    "raw": "45m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.2,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "BaseAttackDamagePercent": {
+    "value": 15.0,
+    "label": "Weapon Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_WEAPON_DAMAGE_INCREASE"
+   },
+   "BulletResist": {
+    "value": 8.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3387869212,
+  "class_name": "upgrade_deep_freeze_rounds",
+  "name": "upgrade_deep_freeze_rounds",
+  "slot": "weapon",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "passive",
+  "is_active": false,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BaseAttackDamagePercent": {
+    "value": 25.0,
+    "label": "Weapon Damage",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_WEAPON_DAMAGE_INCREASE"
+   },
+   "BonusFireRate": {
+    "value": 15.0,
+    "label": "Fire Rate",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_FIRE_RATE"
+   },
+   "StatusResistancePercent": {
+    "value": 7.0,
+    "label": "Debuff Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_STATUS_RESISTANCE"
+   },
+   "BuildUpPerShot": {
+    "value": 1.82,
+    "label": "Buildup Per Shot",
+    "postfix": "%",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "buildup_scale_function",
+     "specific_stat_scale_type": "EBuildUpRate"
+    }
+   },
+   "BuildUpDuration": {
+    "value": 5.0,
+    "label": "Buildup Decay Time",
+    "postfix": "s"
+   },
+   "FreezeDuration": {
+    "value": 1.0,
+    "label": "Freeze Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "SlowPercent": {
+    "value": 30.0,
+    "label": "Move Speed",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_SLOW_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "SlowDuration": {
+    "value": 3.0,
+    "label": "Slow Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "SlowDuration_scale_function"
+    }
+   },
+   "ColdBuildUpBonusPercent": {
+    "value": 25.0
+   },
+   "ImmunityDuration": {
+    "value": 14.0,
+    "label": "Immunity Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "ImmunityDuration_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 3842681306,
+  "class_name": "upgrade_ghost_of_christmas_yet_to_come",
+  "name": "upgrade_ghost_of_christmas_yet_to_come",
+  "slot": "weapon",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "press",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 120.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityCastRange": {
+    "value": 35.0,
+    "raw": "35m",
+    "label": "Cast Range",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "AbilityCastDelay": {
+    "value": 0.1,
+    "label": "Cast Delay",
+    "postfix": "s"
+   },
+   "BonusSprintSpeed": {
+    "value": 4.0,
+    "raw": "4m",
+    "label": "Sprint Speed",
+    "postfix": "m",
+    "provided_property_type": "MODIFIER_VALUE_SPRINT_SPEED_BONUS"
+   },
+   "BonusHealth": {
+    "value": 200.0,
+    "label": "Bonus Health",
+    "provided_property_type": "MODIFIER_VALUE_HEALTH_MAX"
+   },
+   "DoomDelay": {
+    "value": 120.0
+   },
+   "BulletArmorReduction": {
+    "value": -20.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_AND_MELEE_RESIST_REDUCTION",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "PulseInterval": {
+    "value": 2.0,
+    "label": "Pulse Interval",
+    "postfix": "s"
+   },
+   "FinalWarningTime": {
+    "value": 3.0
+   },
+   "MarkedQuadrantCount": {
+    "value": 3.0
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 1941842657,
+  "class_name": "upgrade_popgun",
+  "name": "upgrade_popgun",
+  "slot": "weapon",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 4.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "BulletResist": {
+    "value": 14.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "BonusMoveSpeed": {
+    "value": 1.0,
+    "raw": "1m",
+    "label": "Move Speed",
+    "postfix": " m",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX"
+   },
+   "GravityScale": {
+    "value": -25.0,
+    "label": "Gravity Scale",
+    "postfix": "%"
+   },
+   "BlastDamagePercent": {
+    "value": 250.0
+   },
+   "PelletCount": {
+    "value": 12.0
+   },
+   "BlastRange": {
+    "value": 13.0,
+    "raw": "13m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "BlastRange_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "BlastSpreadAngle": {
+    "value": 12.0
+   },
+   "KnockbackSpeed": {
+    "value": 20.0,
+    "raw": "20m"
+   },
+   "KnockbackLift": {
+    "value": 8.0,
+    "raw": "8m"
+   },
+   "SelfLaunchSpeed": {
+    "value": 22.0,
+    "raw": "22m"
+   },
+   "SelfLaunchRange": {
+    "value": 5.0,
+    "raw": "5m"
+   },
+   "SelfLaunchMinPitch": {
+    "value": 40.0
+   },
+   "AirKickbackSpeed": {
+    "value": 12.0,
+    "raw": "12m"
+   },
+   "AirControlPercent": {
+    "value": 100.0,
+    "label": "Air Control",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_AIR_CONTROL_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "AirControlAccelPercent": {
+    "value": 100.0,
+    "label": "Air Acceleration",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_AIR_CONTROL_ACCEL_PERCENT",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "AirControlDuration": {
+    "value": 4.0,
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   }
+  },
+  "upgrades": []
+ },
+ {
+  "id": 40510815,
+  "class_name": "upgrade_to_all_a_good_night",
+  "name": "upgrade_to_all_a_good_night",
+  "slot": "weapon",
+  "tier": 4,
+  "cost": 6400,
+  "activation": "instant_cast",
+  "is_active": true,
+  "components": [],
+  "description": {},
+  "properties": {
+   "AbilityCooldown": {
+    "value": 75.0,
+    "label": "Cooldown",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityCooldown_scale_function",
+     "specific_stat_scale_type": "EItemCooldown"
+    }
+   },
+   "AbilityDuration": {
+    "value": 7.0,
+    "label": "Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "AbilityDuration_scale_function",
+     "specific_stat_scale_type": "ETechDuration"
+    }
+   },
+   "AbilityUnitTargetLimit": {
+    "value": 1.0
+   },
+   "InnateBulletResist": {
+    "value": 10.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST"
+   },
+   "Radius": {
+    "value": 30.0,
+    "raw": "30m",
+    "label": "Radius",
+    "postfix": "m",
+    "scale": {
+     "class_name": "scale_function_single_stat",
+     "subclass_name": "Radius_scale_function",
+     "specific_stat_scale_type": "ETechRange"
+    }
+   },
+   "BonusFireRate": {
+    "value": 60.0,
+    "label": "Fire Rate",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_FIRE_RATE",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "BonusMoveSpeed": {
+    "value": 5.0,
+    "raw": "5m",
+    "label": "Move Speed",
+    "postfix": " m",
+    "provided_property_type": "MODIFIER_VALUE_MOVEMENT_SPEED_MAX",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "CheerCooldownReduction": {
+    "value": 20.0
+   },
+   "SleepDuration": {
+    "value": 3.0,
+    "label": "Sleep Duration",
+    "postfix": "s",
+    "scale": {
+     "class_name": "scale_function_tech_duration",
+     "subclass_name": "duration_scale_function"
+    }
+   },
+   "BulletResist": {
+    "value": 50.0,
+    "label": "Bullet Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_BULLET_ARMOR_DAMAGE_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   },
+   "TechResist": {
+    "value": 50.0,
+    "label": "Spirit Resist",
+    "postfix": "%",
+    "provided_property_type": "MODIFIER_VALUE_TECH_RESIST",
+    "usage_flags": [
+     "ConditionallyApplied"
+    ]
+   }
+  },
+  "upgrades": []
+ },
+ {
   "id": 3568217437,
   "class_name": "upgrade_eldritch_shot",
   "name": "Haunting Shot",
@@ -12603,7 +17224,7 @@
   },
   "properties": {
    "AbilityCooldown": {
-    "value": 2.5,
+    "value": 3.0,
     "label": "Cooldown",
     "postfix": "s",
     "scale": {
