@@ -1,0 +1,236 @@
+{
+ "now": {
+  "sample": "drift_sample.jsonl.gz",
+  "matches": 2000,
+  "player_matches": 21608,
+  "amp_booking": "merged",
+  "mix": 0.024,
+  "phase": 0.0333,
+  "heroes": {
+   "Kelvin": {
+    "players": 176,
+    "mix": 0.073,
+    "phase": 0.076
+   },
+   "Lady Geist": {
+    "players": 68,
+    "mix": 0.054,
+    "phase": 0.057
+   },
+   "Lash": {
+    "players": 1093,
+    "mix": 0.052,
+    "phase": 0.052
+   },
+   "Warden": {
+    "players": 705,
+    "mix": 0.042,
+    "phase": 0.057
+   },
+   "Graves": {
+    "players": 444,
+    "mix": 0.037,
+    "phase": 0.04
+   },
+   "Seven": {
+    "players": 819,
+    "mix": 0.033,
+    "phase": 0.036
+   },
+   "Pocket": {
+    "players": 573,
+    "mix": 0.033,
+    "phase": 0.035
+   },
+   "Rat King": {
+    "players": 305,
+    "mix": 0.033,
+    "phase": 0.039
+   },
+   "Yamato": {
+    "players": 244,
+    "mix": 0.032,
+    "phase": 0.043
+   },
+   "Abrams": {
+    "players": 840,
+    "mix": 0.031,
+    "phase": 0.032
+   },
+   "Calico": {
+    "players": 520,
+    "mix": 0.031,
+    "phase": 0.035
+   },
+   "Shiv": {
+    "players": 1095,
+    "mix": 0.031,
+    "phase": 0.039
+   },
+   "Silver": {
+    "players": 603,
+    "mix": 0.03,
+    "phase": 0.032
+   },
+   "Sinclair": {
+    "players": 267,
+    "mix": 0.029,
+    "phase": 0.036
+   },
+   "Drifter": {
+    "players": 1089,
+    "mix": 0.029,
+    "phase": 0.041
+   },
+   "Apollo": {
+    "players": 369,
+    "mix": 0.029,
+    "phase": 0.031
+   },
+   "Violet": {
+    "players": 287,
+    "mix": 0.029,
+    "phase": 0.035
+   },
+   "Bebop": {
+    "players": 1089,
+    "mix": 0.027,
+    "phase": 0.041
+   },
+   "Dynamo": {
+    "players": 406,
+    "mix": 0.023,
+    "phase": 0.026
+   },
+   "Nurse Harrow": {
+    "players": 157,
+    "mix": 0.023,
+    "phase": 0.035
+   },
+   "Wraith": {
+    "players": 368,
+    "mix": 0.022,
+    "phase": 0.023
+   },
+   "Deadman Danny": {
+    "players": 191,
+    "mix": 0.022,
+    "phase": 0.037
+   },
+   "Paradox": {
+    "players": 901,
+    "mix": 0.021,
+    "phase": 0.026
+   },
+   "Celeste": {
+    "players": 190,
+    "mix": 0.021,
+    "phase": 0.026
+   },
+   "Victor": {
+    "players": 303,
+    "mix": 0.019,
+    "phase": 0.027
+   },
+   "McGinnis": {
+    "players": 309,
+    "mix": 0.017,
+    "phase": 0.029
+   },
+   "Solomon": {
+    "players": 128,
+    "mix": 0.017,
+    "phase": 0.027
+   },
+   "Ivy": {
+    "players": 456,
+    "mix": 0.016,
+    "phase": 0.025
+   },
+   "Mina": {
+    "players": 648,
+    "mix": 0.016,
+    "phase": 0.02
+   },
+   "Infernus": {
+    "players": 691,
+    "mix": 0.015,
+    "phase": 0.026
+   },
+   "Viscous": {
+    "players": 119,
+    "mix": 0.015,
+    "phase": 0.024
+   },
+   "Mo & Krill": {
+    "players": 316,
+    "mix": 0.013,
+    "phase": 0.025
+   },
+   "Venator": {
+    "players": 907,
+    "mix": 0.013,
+    "phase": 0.031
+   },
+   "Billy": {
+    "players": 499,
+    "mix": 0.012,
+    "phase": 0.029
+   },
+   "Mirage": {
+    "players": 184,
+    "mix": 0.011,
+    "phase": 0.025
+   },
+   "Vindicta": {
+    "players": 677,
+    "mix": 0.01,
+    "phase": 0.035
+   },
+   "Holliday": {
+    "players": 298,
+    "mix": 0.01,
+    "phase": 0.017
+   },
+   "Vyper": {
+    "players": 418,
+    "mix": 0.01,
+    "phase": 0.032
+   },
+   "Paige": {
+    "players": 630,
+    "mix": 0.01,
+    "phase": 0.025
+   },
+   "Haze": {
+    "players": 1085,
+    "mix": 0.009,
+    "phase": 0.024
+   },
+   "The Doorman": {
+    "players": 254,
+    "mix": 0.008,
+    "phase": 0.019
+   },
+   "Rem": {
+    "players": 359,
+    "mix": 0.008,
+    "phase": 0.019
+   },
+   "Baba": {
+    "players": 194,
+    "mix": 0.008,
+    "phase": 0.014
+   },
+   "Grey Talon": {
+    "players": 334,
+    "mix": 0.006,
+    "phase": 0.024
+   }
+  },
+  "date": "2026-12-28"
+ },
+ "flags": [],
+ "label_alerts": [],
+ "drift": false
+}
