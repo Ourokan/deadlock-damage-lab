@@ -90,7 +90,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      # player builds are ~50 MB a day and the SQL endpoint allows ~20 queries an hour, so keep what was fetched
+      # player builds are ~50 MB a day, so keep what was fetched
       - uses: actions/cache/restore@v4
         with:
           path: data/builds/player_builds

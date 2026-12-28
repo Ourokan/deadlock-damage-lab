@@ -26,7 +26,7 @@ Pulled 2026-10-14 from the Deadlock API (api.deadlock-api.com). Current patch: *
 One gzipped JSONL file per UTC day since 2026-09-30. One line per player per match:
 `match_id, account_id, hero_id, won, net_worth, badge (avg match rank, tier*10+subrank), duration_s, level, final_items (item ids held at end), purchases ([item_id, buy_time_s, sold_time_s]), ability_points ([ability_id, time_s])`.
 Item and ability ids match `game/*.json` `id`.
-Totals: 3.22M player rows from ~233k ranked matches (2026-09-30 to 2026-10-14). `2026-10-14.jsonl.gz` is partial (up to ~15:30 UTC); delete it and re-run `fetch_builds.py` to refresh. The SQL endpoint caps each query at 100k rows, so the script queries 3-hour windows.
+Totals: 3.22M player rows from ~233k ranked matches (2026-09-30 to 2026-10-14). `2026-10-14.jsonl.gz` is partial (up to ~15:30 UTC); delete it and re-run `fetch_builds.py` to refresh. The script reads the bulk metadata endpoint (`/v1/matches/metadata`), an hour of matches at a time. Players who opted out of tracking have a negative stand-in `account_id` (-1 - player slot).
 
 **New heroes:** Solomon (released 2026-10-09) and Deadman Danny (id 78, released 2026-10-13) are in all files, including stats, abilities and gun. Danny has only ~13k ranked player rows so far, so his item win rates are noisy. Re-pull his builds after a week.
 
@@ -39,6 +39,6 @@ Totals: 3.22M player rows from ~233k ranked matches (2026-09-30 to 2026-10-14). 
 
 ## Notes for step 2 (combat model)
 - Player gun stats don't need Statlocker: Deadlock API `match_player` has per-player `stats.shots_hit`, `stats.shots_missed`, `stats.hero_bullets_hit`, `stats.hero_bullets_hit_crit` (headshots) over time, queryable by `account_id`.
-- `/v1/sql` on the Deadlock API is marked deprecated in favour of the data lake at data.deadlock-api.com, which this environment cannot reach yet. If SQL is removed, add `data.deadlock-api.com` to the allowed domains.
+- `/v1/sql` on the Deadlock API stops queries after 45 s, blocks a client for an hour after 5 timeouts (since 2026-12-27) and is marked deprecated in favour of the data lake at data.deadlock-api.com, which this environment cannot reach yet. If SQL is removed, add `data.deadlock-api.com` to the allowed domains.
 - `assets.deadlock-api.com` fails through the proxy (502), but the same assets are served at `api.deadlock-api.com/v1/assets/*`, so it isn't needed.
 - No Python packages could be installed (pip finds no versions), so the scripts are stdlib only.

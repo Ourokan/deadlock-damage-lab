@@ -42,8 +42,8 @@ anyway). `pipeline/check_patch.py` pulls the game data and changelog from the De
   brackets read 7 or 14 days.
 - **Hotfix** (gameplay numbers changed, no new changelog): reruns right away on the same patch's builds.
 
-A rerun pulls player builds (`data/scripts/fetch_builds.py`, cached between runs; the SQL endpoint allows ~20
-queries an hour, so 14 days take ~3 hours and a fetch that runs out of time continues on the next run), rebuilds
+A rerun pulls player builds (`data/scripts/fetch_builds.py`, cached between runs; it reads the
+bulk metadata endpoint an hour of matches at a time, and a fetch that runs out of time continues on the next run), rebuilds
 the opponent pools, then reruns the searches one rank tier at a time (`.github/workflows/rerun-tier.yml`), in the
 order of `pipeline/tiers.json`: Phantom and up first, then Ascendant and up, Eternus and up, and all ranks. Phantom
 and up is the standard (`build_pool.PRIMARY`): its tier runs the damage, item buy order, ability order, survival, duel, overall and full game path
