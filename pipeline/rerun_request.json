@@ -1,5 +1,5 @@
 {
   "_note": "Changing this file on main forces a patch rerun (.github/workflows/patch-rerun.yml). Bump requested_at and say why.",
-  "requested_at": "2026-12-27T21:25:00Z",
-  "reason": "December catch-up (#303): Riposte rework, 7-hero December retune"
+  "requested_at": "2026-12-28T00:53:00Z",
+  "reason": "Player builds come from the bulk metadata endpoint now: catch up on the reruns that failed since 2026-12-20"
 }
