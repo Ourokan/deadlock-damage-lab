@@ -123,7 +123,7 @@ def item_meta(G):
     return {str(i.id): {"name": i.name, "class_name": i.class_name, "slot": i.slot, "tier": i.tier, "cost": i.cost,
                         "active": i.activation != "passive", "effect_modeled": i.class_name in MODELED,
                         "stats_only": i.class_name not in MODELED and stats_only(i)}
-            for i in G.items.values() if i.cost > 0}
+            for i in G.items.values() if i.cost > 0 and not i.event}
 
 
 def main():

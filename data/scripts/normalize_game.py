@@ -77,6 +77,10 @@ for x in items:
               "tier": x.get("item_tier"), "cost": x.get("cost"), "activation": x.get("activation"),
               "is_active": x.get("is_active_item"), "components": x.get("component_items") or [],
               "description": desc(x), "properties": props(x.get("properties")), "upgrades": upgrades(x.get("upgrades"))})
+    # event items (the Christmas 2026 Broker's 69: free, in normal matches 12-22 to 12-25 only) carry a tier, a cost and
+    # shopable like the shop's own; only their image folder tells them apart. They stay in the list, so the site can
+    # still show results that hold one, but the searches, the player pools and the win edges skip them.
+    if "/seasonal/" in (x.get("shop_image") or x.get("image") or ""): S[-1]["event"] = True
 S.sort(key=lambda s: (s["slot"] or "", s["tier"] or 0, s["name"] or ""))
 for name, data in (("heroes", H), ("abilities", A), ("weapons", W), ("shop_items", S)):
     json.dump(data, open(os.path.join(OUT, f"{name}.json"), "w"), indent=1)

@@ -35,7 +35,7 @@ DATA = f"{ROOT}/data/builds/player_builds"
 WORK = f"{ROOT}/analysis/work/item_win_edge"
 OUT = f"{ROOT}/analysis/out"
 # the repo's game data is the current patch's (the patch rerun pulls it before reading new builds)
-ITEMS = {x["id"]: x for x in json.load(open(f"{REPO}/data/game/shop_items.json"))}
+ITEMS = {x["id"]: x for x in json.load(open(f"{REPO}/data/game/shop_items.json")) if not x.get("event")}
 COST = {i: x["cost"] for i, x in ITEMS.items()}
 TIER = {i: x["tier"] for i, x in ITEMS.items()}
 SLOT = {i: x["slot"] for i, x in ITEMS.items()}

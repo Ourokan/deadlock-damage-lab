@@ -28,7 +28,7 @@ WORK = f"{ROOT}/analysis/work/item_win_edge"
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = f"{REPO}/analysis/out"
 EDGE_PATH = f"{OUT}/hero_item_edge.json"
-ITEMS = {x["id"]: x for x in json.load(open(f"{REPO}/data/game/shop_items.json"))}
+ITEMS = {x["id"]: x for x in json.load(open(f"{REPO}/data/game/shop_items.json")) if not x.get("event")}
 MIN_BR = 1          # item_win_edge.bracket(): 0 = badge//10 <= 6, 1 = 7-9 (Ritualist-Phantom), 2 = >= 10; so >= 1 is Ritualist+
 Z = 1.96
 # Hero-specific edges are shrunk toward the item's all-hero edge (empirical Bayes). TAU = spread of true

@@ -122,7 +122,9 @@ S.popular_build = _popular
 # real win-edge blend (overall_search.win_value): neutral without items, movement items left out, capped per item
 haze = G.hero("Haze").id
 assert O.win_value([], haze) == 1.0 and O.win_value([ids["Stalker"]], haze) == 1.0
-assert O.win_value([ids["Decay"]], haze) < 1.0, O.win_value([ids["Decay"]], haze)
+# (some item always loses for a hero, but which one moves with each rerun's games: Haze's Decay did until 2026-12-28)
+_lose = min(O._win[int(haze)], key=O._win[int(haze)].get)
+assert O._win[int(haze)][_lose] < 0 and O.win_value([_lose], haze) < 1.0, O.win_value([_lose], haze)
 assert all(abs(v) <= O.WIN_CAP for row in O._win.values() for v in row.values())
 # real death rate (overall_search.death_rate_value): the static fit's item names must still exist in the game
 _fr = O.fight_rate_data()

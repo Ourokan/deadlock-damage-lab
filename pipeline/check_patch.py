@@ -132,7 +132,7 @@ def main():
     request = pending_request(state, datetime.datetime.now(datetime.timezone.utc))
     shop = os.path.join(game, "shop_items.json")
     with open(shop) as f:
-        items = {P._key(e) for e in json.load(f) if isinstance(e, dict)}
+        items = {P._key(e) for e in json.load(f) if isinstance(e, dict) and not e.get("event")}   # no meta shift
     changed = len([k for k in P.changed_entries(os.path.join(ROOT, "data", "game"), game) if k in items])
     action, reason, new = decide(state, P.game_hash(game), patches, today, a.force, request, changed)
     print(f"{action}: {reason}")

@@ -175,7 +175,7 @@ def main():
     lo_b, hi_b, _, days = BRACKETS[bracket]
     sfx = suffix(bracket)
     G = game()
-    cost = {i: it.cost for i, it in G.items.items() if it.cost > 0}
+    cost = {i: it.cost for i, it in G.items.items() if it.cost > 0 and not it.event}
     # the patch's full days only (data/patch.json), newest `days` of them
     patch_days = {f"{d}.jsonl.gz" for d in patch_state.build_days()}
     files = sorted(glob.glob(os.path.join(ROOT, "..", "data", "builds", "player_builds", "*.jsonl.gz")))
