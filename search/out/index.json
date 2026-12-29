@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T04:29:03Z",
+ "generated": "2026-12-29T22:44:56Z",
  "patch": "09-29-2026",
  "budgets": [
   {
@@ -40,7 +40,7 @@
    "aim_percentile": "p75",
    "label": "Phantom and up",
    "patch": "09-29-2026",
-   "generated": "2026-12-28T04:29:03Z"
+   "generated": "2026-12-29T22:44:56Z"
   },
   {
    "id": "eternus",
@@ -64,34 +64,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5761,
-      "best_score": 0.6287,
+      "best_win_rate": 0.5796,
+      "best_score": 0.6053,
       "popular_win_rate": 0.4977,
-      "popular_score": 0.4807
+      "popular_score": 0.4811
      },
      "18000": {
-      "best_win_rate": 0.8754,
-      "best_score": 1.1096,
-      "popular_win_rate": 0.655,
-      "popular_score": 0.7547
+      "best_win_rate": 0.8572,
+      "best_score": 1.0448,
+      "popular_win_rate": 0.6894,
+      "popular_score": 0.8089
      },
      "27000": {
-      "best_win_rate": 0.8654,
-      "best_score": 1.0773,
-      "popular_win_rate": 0.805,
-      "popular_score": 0.9886
+      "best_win_rate": 0.8535,
+      "best_score": 1.0784,
+      "popular_win_rate": 0.8575,
+      "popular_score": 1.0516
      },
      "37000": {
-      "best_win_rate": 0.9217,
-      "best_score": 1.2036,
-      "popular_win_rate": 0.8394,
-      "popular_score": 1.0732
+      "best_win_rate": 0.9033,
+      "best_score": 1.1833,
+      "popular_win_rate": 0.8448,
+      "popular_score": 1.0821
      },
      "50000": {
-      "best_win_rate": 0.954,
-      "best_score": 1.2593,
-      "popular_win_rate": 0.7382,
-      "popular_score": 0.8935
+      "best_win_rate": 0.9215,
+      "best_score": 1.2734,
+      "popular_win_rate": 0.6103,
+      "popular_score": 0.7006
      }
     },
     "all": {
@@ -166,34 +166,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7055,
-      "best_score": 0.8153,
-      "popular_win_rate": 0.424,
-      "popular_score": 0.3699
+      "best_win_rate": 0.6686,
+      "best_score": 0.7656,
+      "popular_win_rate": 0.43,
+      "popular_score": 0.3755
      },
      "18000": {
-      "best_win_rate": 0.8295,
-      "best_score": 1.0056,
-      "popular_win_rate": 0.5518,
-      "popular_score": 0.5691
+      "best_win_rate": 0.8331,
+      "best_score": 1.0264,
+      "popular_win_rate": 0.5215,
+      "popular_score": 0.54
      },
      "27000": {
-      "best_win_rate": 0.8618,
-      "best_score": 1.0882,
-      "popular_win_rate": 0.6801,
-      "popular_score": 0.8222
+      "best_win_rate": 0.9551,
+      "best_score": 1.2283,
+      "popular_win_rate": 0.6828,
+      "popular_score": 0.8281
      },
      "37000": {
-      "best_win_rate": 0.9123,
-      "best_score": 1.2043,
-      "popular_win_rate": 0.6606,
-      "popular_score": 0.7829
+      "best_win_rate": 0.8577,
+      "best_score": 1.1449,
+      "popular_win_rate": 0.6362,
+      "popular_score": 0.7463
      },
      "50000": {
-      "best_win_rate": 0.8622,
-      "best_score": 1.1844,
-      "popular_win_rate": 0.4405,
-      "popular_score": 0.4956
+      "best_win_rate": 0.9393,
+      "best_score": 1.2898,
+      "popular_win_rate": 0.5744,
+      "popular_score": 0.6615
      }
     },
     "all": {
@@ -268,34 +268,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5697,
-      "best_score": 0.5668,
-      "popular_win_rate": 0.0918,
-      "popular_score": -0.1245
+      "best_win_rate": 0.6427,
+      "best_score": 0.6892,
+      "popular_win_rate": 0.0867,
+      "popular_score": -0.1309
      },
      "18000": {
-      "best_win_rate": 0.8326,
-      "best_score": 1.0099,
-      "popular_win_rate": 0.177,
-      "popular_score": -0.0114
+      "best_win_rate": 0.8067,
+      "best_score": 0.9849,
+      "popular_win_rate": 0.2391,
+      "popular_score": 0.069
      },
      "27000": {
-      "best_win_rate": 0.8783,
-      "best_score": 1.1491,
-      "popular_win_rate": 0.2502,
-      "popular_score": 0.1008
+      "best_win_rate": 0.9115,
+      "best_score": 1.1732,
+      "popular_win_rate": 0.2611,
+      "popular_score": 0.1109
      },
      "37000": {
-      "best_win_rate": 0.851,
-      "best_score": 1.1154,
-      "popular_win_rate": 0.1468,
-      "popular_score": -0.0257
+      "best_win_rate": 0.8348,
+      "best_score": 1.0591,
+      "popular_win_rate": 0.1522,
+      "popular_score": -0.0123
      },
      "50000": {
-      "best_win_rate": 0.8095,
-      "best_score": 1.0231,
-      "popular_win_rate": 0.1637,
-      "popular_score": -0.0285
+      "best_win_rate": 0.891,
+      "best_score": 1.1745,
+      "popular_win_rate": 0.3271,
+      "popular_score": 0.2349
      }
     },
     "all": {
@@ -370,34 +370,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.9801,
-      "best_score": 1.288,
-      "popular_win_rate": 0.934,
-      "popular_score": 1.2024
+      "best_win_rate": 0.9803,
+      "best_score": 1.2884,
+      "popular_win_rate": 0.9342,
+      "popular_score": 1.2021
      },
      "18000": {
-      "best_win_rate": 0.9946,
-      "best_score": 1.3543,
-      "popular_win_rate": 0.9413,
-      "popular_score": 1.2499
+      "best_win_rate": 0.9629,
+      "best_score": 1.2988,
+      "popular_win_rate": 0.9423,
+      "popular_score": 1.2528
      },
      "27000": {
-      "best_win_rate": 0.9724,
-      "best_score": 1.2884,
-      "popular_win_rate": 0.8503,
-      "popular_score": 1.0914
+      "best_win_rate": 0.9697,
+      "best_score": 1.3032,
+      "popular_win_rate": 0.8252,
+      "popular_score": 1.0665
      },
      "37000": {
-      "best_win_rate": 0.9717,
-      "best_score": 1.3427,
-      "popular_win_rate": 0.9205,
-      "popular_score": 1.2308
+      "best_win_rate": 0.9536,
+      "best_score": 1.2919,
+      "popular_win_rate": 0.8834,
+      "popular_score": 1.1849
      },
      "50000": {
-      "best_win_rate": 1.0,
-      "best_score": 1.3804,
-      "popular_win_rate": 0.9158,
-      "popular_score": 1.2634
+      "best_win_rate": 0.9824,
+      "best_score": 1.364,
+      "popular_win_rate": 0.9383,
+      "popular_score": 1.2888
      }
     },
     "all": {
@@ -472,34 +472,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.8937,
-      "best_score": 1.1609,
-      "popular_win_rate": 0.7455,
-      "popular_score": 0.9731
+      "best_win_rate": 0.8266,
+      "best_score": 1.0754,
+      "popular_win_rate": 0.7477,
+      "popular_score": 0.9761
      },
      "18000": {
-      "best_win_rate": 0.9482,
-      "best_score": 1.3004,
-      "popular_win_rate": 0.6249,
-      "popular_score": 0.7612
+      "best_win_rate": 0.9624,
+      "best_score": 1.2933,
+      "popular_win_rate": 0.6625,
+      "popular_score": 0.8014
      },
      "27000": {
-      "best_win_rate": 0.9321,
-      "best_score": 1.2846,
-      "popular_win_rate": 0.7138,
-      "popular_score": 0.856
+      "best_win_rate": 0.9473,
+      "best_score": 1.3473,
+      "popular_win_rate": 0.7322,
+      "popular_score": 0.8804
      },
      "37000": {
-      "best_win_rate": 0.9763,
-      "best_score": 1.4226,
-      "popular_win_rate": 0.7194,
-      "popular_score": 0.846
+      "best_win_rate": 0.9302,
+      "best_score": 1.3205,
+      "popular_win_rate": 0.7593,
+      "popular_score": 0.9089
      },
      "50000": {
-      "best_win_rate": 0.9765,
-      "best_score": 1.4439,
-      "popular_win_rate": 0.7477,
-      "popular_score": 0.9348
+      "best_win_rate": 0.9751,
+      "best_score": 1.4627,
+      "popular_win_rate": 0.7037,
+      "popular_score": 0.8805
      }
     },
     "all": {
@@ -574,34 +574,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.4723,
-      "best_score": 0.4783,
-      "popular_win_rate": 0.2777,
-      "popular_score": 0.1731
+      "best_win_rate": 0.4675,
+      "best_score": 0.4702,
+      "popular_win_rate": 0.2693,
+      "popular_score": 0.1648
      },
      "18000": {
-      "best_win_rate": 0.7512,
-      "best_score": 0.8962,
-      "popular_win_rate": 0.2528,
-      "popular_score": 0.1468
+      "best_win_rate": 0.732,
+      "best_score": 0.8784,
+      "popular_win_rate": 0.2704,
+      "popular_score": 0.1668
      },
      "27000": {
-      "best_win_rate": 0.7133,
-      "best_score": 0.8563,
-      "popular_win_rate": 0.2647,
-      "popular_score": 0.1444
+      "best_win_rate": 0.8838,
+      "best_score": 1.1356,
+      "popular_win_rate": 0.2674,
+      "popular_score": 0.1363
      },
      "37000": {
-      "best_win_rate": 0.7527,
-      "best_score": 0.9686,
-      "popular_win_rate": 0.2446,
-      "popular_score": 0.1093
+      "best_win_rate": 0.8721,
+      "best_score": 1.1585,
+      "popular_win_rate": 0.3234,
+      "popular_score": 0.2798
      },
      "50000": {
-      "best_win_rate": 0.8955,
-      "best_score": 1.228,
-      "popular_win_rate": 0.2817,
-      "popular_score": 0.2294
+      "best_win_rate": 0.9039,
+      "best_score": 1.2415,
+      "popular_win_rate": 0.3302,
+      "popular_score": 0.2913
      }
     },
     "all": {
@@ -676,34 +676,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5275,
-      "best_score": 0.5307,
-      "popular_win_rate": 0.3974,
-      "popular_score": 0.3053
+      "best_win_rate": 0.5548,
+      "best_score": 0.6235,
+      "popular_win_rate": 0.3978,
+      "popular_score": 0.3055
      },
      "18000": {
-      "best_win_rate": 0.6257,
-      "best_score": 0.7162,
-      "popular_win_rate": 0.4215,
-      "popular_score": 0.3621
+      "best_win_rate": 0.649,
+      "best_score": 0.7657,
+      "popular_win_rate": 0.4708,
+      "popular_score": 0.4223
      },
      "27000": {
-      "best_win_rate": 0.9352,
-      "best_score": 1.2287,
-      "popular_win_rate": 0.5401,
-      "popular_score": 0.5877
+      "best_win_rate": 0.8835,
+      "best_score": 1.1274,
+      "popular_win_rate": 0.5626,
+      "popular_score": 0.6173
      },
      "37000": {
-      "best_win_rate": 0.8561,
-      "best_score": 1.0774,
-      "popular_win_rate": 0.6039,
-      "popular_score": 0.6462
+      "best_win_rate": 0.9179,
+      "best_score": 1.2017,
+      "popular_win_rate": 0.5987,
+      "popular_score": 0.6499
      },
      "50000": {
-      "best_win_rate": 0.8737,
-      "best_score": 1.153,
-      "popular_win_rate": 0.5971,
-      "popular_score": 0.687
+      "best_win_rate": 0.8406,
+      "best_score": 1.0931,
+      "popular_win_rate": 0.6105,
+      "popular_score": 0.7109
      }
     },
     "all": {
@@ -778,34 +778,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.882,
-      "best_score": 1.0592,
-      "popular_win_rate": 0.6843,
-      "popular_score": 0.8237
+      "best_win_rate": 0.8673,
+      "best_score": 1.0523,
+      "popular_win_rate": 0.6716,
+      "popular_score": 0.8085
      },
      "18000": {
-      "best_win_rate": 0.9197,
-      "best_score": 1.1995,
-      "popular_win_rate": 0.7336,
-      "popular_score": 0.8633
+      "best_win_rate": 0.8884,
+      "best_score": 1.1257,
+      "popular_win_rate": 0.7292,
+      "popular_score": 0.864
      },
      "27000": {
-      "best_win_rate": 0.9388,
-      "best_score": 1.3546,
-      "popular_win_rate": 0.6396,
-      "popular_score": 0.7574
+      "best_win_rate": 0.9621,
+      "best_score": 1.3697,
+      "popular_win_rate": 0.6751,
+      "popular_score": 0.7801
      },
      "37000": {
-      "best_win_rate": 0.9351,
-      "best_score": 1.3084,
-      "popular_win_rate": 0.6308,
-      "popular_score": 0.7421
+      "best_win_rate": 0.8191,
+      "best_score": 1.0981,
+      "popular_win_rate": 0.6165,
+      "popular_score": 0.7384
      },
      "50000": {
-      "best_win_rate": 0.9679,
-      "best_score": 1.418,
-      "popular_win_rate": 0.5743,
-      "popular_score": 0.6591
+      "best_win_rate": 0.9734,
+      "best_score": 1.4521,
+      "popular_win_rate": 0.6141,
+      "popular_score": 0.7088
      }
     },
     "all": {
@@ -880,34 +880,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5762,
-      "best_score": 0.6293,
-      "popular_win_rate": 0.3899,
-      "popular_score": 0.3185
+      "best_win_rate": 0.6232,
+      "best_score": 0.6835,
+      "popular_win_rate": 0.39,
+      "popular_score": 0.3183
      },
      "18000": {
-      "best_win_rate": 0.767,
-      "best_score": 0.9089,
-      "popular_win_rate": 0.4586,
-      "popular_score": 0.4043
+      "best_win_rate": 0.6597,
+      "best_score": 0.7737,
+      "popular_win_rate": 0.509,
+      "popular_score": 0.4733
      },
      "27000": {
-      "best_win_rate": 0.634,
-      "best_score": 0.7352,
-      "popular_win_rate": 0.414,
-      "popular_score": 0.3152
+      "best_win_rate": 0.5907,
+      "best_score": 0.6548,
+      "popular_win_rate": 0.4891,
+      "popular_score": 0.458
      },
      "37000": {
-      "best_win_rate": 0.9222,
-      "best_score": 1.2142,
-      "popular_win_rate": 0.5677,
-      "popular_score": 0.6112
+      "best_win_rate": 0.9095,
+      "best_score": 1.1924,
+      "popular_win_rate": 0.5948,
+      "popular_score": 0.653
      },
      "50000": {
-      "best_win_rate": 0.9381,
-      "best_score": 1.2498,
-      "popular_win_rate": 0.5333,
-      "popular_score": 0.5487
+      "best_win_rate": 0.9477,
+      "best_score": 1.2576,
+      "popular_win_rate": 0.531,
+      "popular_score": 0.5474
      }
     },
     "all": {
@@ -982,34 +982,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5963,
-      "best_score": 0.6848,
-      "popular_win_rate": 0.5175,
-      "popular_score": 0.5204
+      "best_win_rate": 0.759,
+      "best_score": 0.9176,
+      "popular_win_rate": 0.5176,
+      "popular_score": 0.521
      },
      "18000": {
-      "best_win_rate": 0.842,
-      "best_score": 1.0378,
-      "popular_win_rate": 0.5806,
-      "popular_score": 0.6355
+      "best_win_rate": 0.8638,
+      "best_score": 1.0652,
+      "popular_win_rate": 0.581,
+      "popular_score": 0.6312
      },
      "27000": {
-      "best_win_rate": 0.9263,
-      "best_score": 1.1808,
-      "popular_win_rate": 0.7043,
-      "popular_score": 0.8377
+      "best_win_rate": 0.9249,
+      "best_score": 1.1768,
+      "popular_win_rate": 0.7219,
+      "popular_score": 0.8623
      },
      "37000": {
-      "best_win_rate": 0.9392,
-      "best_score": 1.2438,
-      "popular_win_rate": 0.713,
-      "popular_score": 0.8711
+      "best_win_rate": 0.9561,
+      "best_score": 1.2412,
+      "popular_win_rate": 0.8223,
+      "popular_score": 1.0473
      },
      "50000": {
-      "best_win_rate": 0.9232,
-      "best_score": 1.2157,
-      "popular_win_rate": 0.79,
-      "popular_score": 1.0186
+      "best_win_rate": 0.943,
+      "best_score": 1.2634,
+      "popular_win_rate": 0.8635,
+      "popular_score": 1.1204
      }
     },
     "all": {
@@ -1084,34 +1084,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5075,
-      "best_score": 0.4282,
-      "popular_win_rate": 0.3011,
-      "popular_score": 0.1889
+      "best_win_rate": 0.4804,
+      "best_score": 0.4234,
+      "popular_win_rate": 0.2918,
+      "popular_score": 0.1796
      },
      "18000": {
-      "best_win_rate": 0.6838,
-      "best_score": 0.8001,
-      "popular_win_rate": 0.3236,
-      "popular_score": 0.1951
+      "best_win_rate": 0.6681,
+      "best_score": 0.7478,
+      "popular_win_rate": 0.3658,
+      "popular_score": 0.2489
      },
      "27000": {
-      "best_win_rate": 0.8525,
-      "best_score": 1.0998,
-      "popular_win_rate": 0.3002,
-      "popular_score": 0.173
+      "best_win_rate": 0.83,
+      "best_score": 1.0494,
+      "popular_win_rate": 0.3011,
+      "popular_score": 0.1761
      },
      "37000": {
-      "best_win_rate": 0.9131,
-      "best_score": 1.2064,
-      "popular_win_rate": 0.2731,
-      "popular_score": 0.1388
+      "best_win_rate": 0.896,
+      "best_score": 1.1725,
+      "popular_win_rate": 0.3058,
+      "popular_score": 0.1777
      },
      "50000": {
-      "best_win_rate": 0.8849,
-      "best_score": 1.1817,
-      "popular_win_rate": 0.2507,
-      "popular_score": 0.0723
+      "best_win_rate": 0.9089,
+      "best_score": 1.1809,
+      "popular_win_rate": 0.2477,
+      "popular_score": 0.0722
      }
     },
     "all": {
@@ -1186,34 +1186,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5925,
-      "best_score": 0.6432,
-      "popular_win_rate": 0.4358,
-      "popular_score": 0.4519
+      "best_win_rate": 0.607,
+      "best_score": 0.6838,
+      "popular_win_rate": 0.4362,
+      "popular_score": 0.4526
      },
      "18000": {
-      "best_win_rate": 0.72,
-      "best_score": 0.8472,
-      "popular_win_rate": 0.4058,
-      "popular_score": 0.3337
+      "best_win_rate": 0.6389,
+      "best_score": 0.7171,
+      "popular_win_rate": 0.3791,
+      "popular_score": 0.308
      },
      "27000": {
-      "best_win_rate": 0.8115,
-      "best_score": 0.9814,
-      "popular_win_rate": 0.3398,
-      "popular_score": 0.2899
+      "best_win_rate": 0.7225,
+      "best_score": 0.8726,
+      "popular_win_rate": 0.3604,
+      "popular_score": 0.3081
      },
      "37000": {
-      "best_win_rate": 0.7617,
-      "best_score": 0.9474,
-      "popular_win_rate": 0.3377,
-      "popular_score": 0.2415
+      "best_win_rate": 0.7538,
+      "best_score": 0.9245,
+      "popular_win_rate": 0.3808,
+      "popular_score": 0.2943
      },
      "50000": {
-      "best_win_rate": 0.8485,
-      "best_score": 1.0609,
-      "popular_win_rate": 0.3242,
-      "popular_score": 0.2356
+      "best_win_rate": 0.8201,
+      "best_score": 1.0293,
+      "popular_win_rate": 0.3796,
+      "popular_score": 0.3014
      }
     },
     "all": {
@@ -1288,34 +1288,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.6888,
-      "best_score": 0.794,
-      "popular_win_rate": 0.5994,
-      "popular_score": 0.6692
+      "best_win_rate": 0.719,
+      "best_score": 0.8049,
+      "popular_win_rate": 0.6128,
+      "popular_score": 0.6856
      },
      "18000": {
-      "best_win_rate": 0.7853,
-      "best_score": 0.9328,
-      "popular_win_rate": 0.5746,
-      "popular_score": 0.6069
+      "best_win_rate": 0.7634,
+      "best_score": 0.9202,
+      "popular_win_rate": 0.5235,
+      "popular_score": 0.5491
      },
      "27000": {
-      "best_win_rate": 0.7349,
-      "best_score": 0.8485,
-      "popular_win_rate": 0.5294,
-      "popular_score": 0.5311
+      "best_win_rate": 0.7507,
+      "best_score": 0.903,
+      "popular_win_rate": 0.5428,
+      "popular_score": 0.5503
      },
      "37000": {
-      "best_win_rate": 0.8814,
-      "best_score": 1.1161,
-      "popular_win_rate": 0.6454,
-      "popular_score": 0.741
+      "best_win_rate": 0.8311,
+      "best_score": 1.0653,
+      "popular_win_rate": 0.6358,
+      "popular_score": 0.7275
      },
      "50000": {
-      "best_win_rate": 0.7999,
-      "best_score": 0.988,
-      "popular_win_rate": 0.6293,
-      "popular_score": 0.7306
+      "best_win_rate": 0.7556,
+      "best_score": 0.9354,
+      "popular_win_rate": 0.6454,
+      "popular_score": 0.7398
      }
     },
     "all": {
@@ -1390,34 +1390,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7526,
-      "best_score": 0.8738,
-      "popular_win_rate": 0.3864,
-      "popular_score": 0.3559
+      "best_win_rate": 0.7544,
+      "best_score": 0.8758,
+      "popular_win_rate": 0.3824,
+      "popular_score": 0.351
      },
      "18000": {
-      "best_win_rate": 0.7529,
-      "best_score": 0.8899,
-      "popular_win_rate": 0.5455,
-      "popular_score": 0.5711
+      "best_win_rate": 0.839,
+      "best_score": 1.0289,
+      "popular_win_rate": 0.5441,
+      "popular_score": 0.5619
      },
      "27000": {
-      "best_win_rate": 0.8533,
-      "best_score": 1.1171,
-      "popular_win_rate": 0.3374,
-      "popular_score": 0.2923
+      "best_win_rate": 0.9208,
+      "best_score": 1.2245,
+      "popular_win_rate": 0.3729,
+      "popular_score": 0.3381
      },
      "37000": {
-      "best_win_rate": 0.8745,
-      "best_score": 1.1699,
-      "popular_win_rate": 0.3718,
-      "popular_score": 0.3336
+      "best_win_rate": 0.7586,
+      "best_score": 0.9251,
+      "popular_win_rate": 0.4437,
+      "popular_score": 0.422
      },
      "50000": {
-      "best_win_rate": 0.8256,
-      "best_score": 1.1079,
-      "popular_win_rate": 0.688,
-      "popular_score": 0.8476
+      "best_win_rate": 0.9195,
+      "best_score": 1.2529,
+      "popular_win_rate": 0.666,
+      "popular_score": 0.821
      }
     },
     "all": {
@@ -1492,34 +1492,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.4941,
-      "best_score": 0.5173,
-      "popular_win_rate": 0.2446,
-      "popular_score": 0.1443
+      "best_win_rate": 0.5138,
+      "best_score": 0.5393,
+      "popular_win_rate": 0.2495,
+      "popular_score": 0.1496
      },
      "18000": {
-      "best_win_rate": 0.6439,
-      "best_score": 0.7122,
-      "popular_win_rate": 0.3525,
-      "popular_score": 0.2173
+      "best_win_rate": 0.5758,
+      "best_score": 0.5629,
+      "popular_win_rate": 0.3901,
+      "popular_score": 0.2855
      },
      "27000": {
-      "best_win_rate": 0.6022,
-      "best_score": 0.5208,
-      "popular_win_rate": 0.3105,
-      "popular_score": 0.2241
+      "best_win_rate": 0.5523,
+      "best_score": 0.5608,
+      "popular_win_rate": 0.3477,
+      "popular_score": 0.254
      },
      "37000": {
-      "best_win_rate": 0.8574,
-      "best_score": 1.1327,
-      "popular_win_rate": 0.3905,
-      "popular_score": 0.3188
+      "best_win_rate": 0.698,
+      "best_score": 0.8462,
+      "popular_win_rate": 0.3674,
+      "popular_score": 0.3052
      },
      "50000": {
-      "best_win_rate": 0.7917,
-      "best_score": 1.0247,
-      "popular_win_rate": 0.4164,
-      "popular_score": 0.4077
+      "best_win_rate": 0.896,
+      "best_score": 1.1929,
+      "popular_win_rate": 0.426,
+      "popular_score": 0.4075
      }
     },
     "all": {
@@ -1594,34 +1594,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.6931,
-      "best_score": 0.8303,
-      "popular_win_rate": 0.5259,
-      "popular_score": 0.5735
+      "best_win_rate": 0.6951,
+      "best_score": 0.8353,
+      "popular_win_rate": 0.5182,
+      "popular_score": 0.5659
      },
      "18000": {
-      "best_win_rate": 0.7221,
-      "best_score": 0.8613,
-      "popular_win_rate": 0.4882,
-      "popular_score": 0.4847
+      "best_win_rate": 0.8193,
+      "best_score": 1.0072,
+      "popular_win_rate": 0.5435,
+      "popular_score": 0.5498
      },
      "27000": {
-      "best_win_rate": 0.8542,
-      "best_score": 1.101,
-      "popular_win_rate": 0.4975,
-      "popular_score": 0.4877
+      "best_win_rate": 0.8928,
+      "best_score": 1.163,
+      "popular_win_rate": 0.519,
+      "popular_score": 0.5208
      },
      "37000": {
-      "best_win_rate": 0.8756,
-      "best_score": 1.1548,
-      "popular_win_rate": 0.4735,
-      "popular_score": 0.4149
+      "best_win_rate": 0.9599,
+      "best_score": 1.3098,
+      "popular_win_rate": 0.4565,
+      "popular_score": 0.4076
      },
      "50000": {
-      "best_win_rate": 0.9344,
-      "best_score": 1.2676,
-      "popular_win_rate": 0.5572,
-      "popular_score": 0.6206
+      "best_win_rate": 0.8662,
+      "best_score": 1.1575,
+      "popular_win_rate": 0.5123,
+      "popular_score": 0.5747
      }
     },
     "all": {
@@ -1696,34 +1696,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.9726,
-      "best_score": 1.2447,
-      "popular_win_rate": 0.7964,
-      "popular_score": 1.0158
+      "best_win_rate": 0.9728,
+      "best_score": 1.2453,
+      "popular_win_rate": 0.7987,
+      "popular_score": 1.0193
      },
      "18000": {
-      "best_win_rate": 0.9895,
-      "best_score": 1.3296,
-      "popular_win_rate": 0.9598,
-      "popular_score": 1.2888
+      "best_win_rate": 0.9897,
+      "best_score": 1.329,
+      "popular_win_rate": 0.9814,
+      "popular_score": 1.3152
      },
      "27000": {
-      "best_win_rate": 0.9574,
-      "best_score": 1.2609,
-      "popular_win_rate": 0.9513,
-      "popular_score": 1.2591
+      "best_win_rate": 0.9746,
+      "best_score": 1.34,
+      "popular_win_rate": 0.9622,
+      "popular_score": 1.2726
      },
      "37000": {
-      "best_win_rate": 1.0,
-      "best_score": 1.4257,
-      "popular_win_rate": 0.8692,
-      "popular_score": 1.144
+      "best_win_rate": 0.948,
+      "best_score": 1.3078,
+      "popular_win_rate": 0.8792,
+      "popular_score": 1.1582
      },
      "50000": {
-      "best_win_rate": 0.9823,
-      "best_score": 1.3873,
-      "popular_win_rate": 0.8636,
-      "popular_score": 1.1444
+      "best_win_rate": 1.0,
+      "best_score": 1.3446,
+      "popular_win_rate": 0.8499,
+      "popular_score": 1.1301
      }
     },
     "all": {
@@ -1798,34 +1798,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.469,
-      "best_score": 0.3797,
-      "popular_win_rate": 0.2637,
-      "popular_score": 0.1321
+      "best_win_rate": 0.4865,
+      "best_score": 0.4151,
+      "popular_win_rate": 0.2634,
+      "popular_score": 0.1311
      },
      "18000": {
-      "best_win_rate": 0.6786,
-      "best_score": 0.7896,
-      "popular_win_rate": 0.37,
-      "popular_score": 0.2991
+      "best_win_rate": 0.6552,
+      "best_score": 0.7903,
+      "popular_win_rate": 0.4163,
+      "popular_score": 0.3609
      },
      "27000": {
-      "best_win_rate": 0.819,
-      "best_score": 1.0897,
-      "popular_win_rate": 0.3817,
-      "popular_score": 0.3156
+      "best_win_rate": 0.8233,
+      "best_score": 1.1183,
+      "popular_win_rate": 0.3549,
+      "popular_score": 0.2874
      },
      "37000": {
-      "best_win_rate": 0.8786,
-      "best_score": 1.1536,
-      "popular_win_rate": 0.5445,
-      "popular_score": 0.6248
+      "best_win_rate": 0.8837,
+      "best_score": 1.1703,
+      "popular_win_rate": 0.4945,
+      "popular_score": 0.556
      },
      "50000": {
-      "best_win_rate": 0.8169,
-      "best_score": 1.0792,
-      "popular_win_rate": 0.408,
-      "popular_score": 0.4334
+      "best_win_rate": 0.8699,
+      "best_score": 1.2082,
+      "popular_win_rate": 0.5284,
+      "popular_score": 0.5991
      }
     },
     "all": {
@@ -1900,34 +1900,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7105,
-      "best_score": 0.8261,
-      "popular_win_rate": 0.5026,
-      "popular_score": 0.522
+      "best_win_rate": 0.7028,
+      "best_score": 0.8204,
+      "popular_win_rate": 0.4944,
+      "popular_score": 0.5137
      },
      "18000": {
-      "best_win_rate": 0.8216,
-      "best_score": 1.0498,
-      "popular_win_rate": 0.5398,
-      "popular_score": 0.6017
+      "best_win_rate": 0.848,
+      "best_score": 1.0857,
+      "popular_win_rate": 0.5732,
+      "popular_score": 0.6406
      },
      "27000": {
-      "best_win_rate": 0.8913,
-      "best_score": 1.1852,
-      "popular_win_rate": 0.5198,
-      "popular_score": 0.5329
+      "best_win_rate": 0.8868,
+      "best_score": 1.1857,
+      "popular_win_rate": 0.5136,
+      "popular_score": 0.531
      },
      "37000": {
-      "best_win_rate": 0.9065,
-      "best_score": 1.1828,
-      "popular_win_rate": 0.5431,
-      "popular_score": 0.6221
+      "best_win_rate": 0.9317,
+      "best_score": 1.2714,
+      "popular_win_rate": 0.6171,
+      "popular_score": 0.7144
      },
      "50000": {
-      "best_win_rate": 0.9401,
-      "best_score": 1.2553,
-      "popular_win_rate": 0.5788,
-      "popular_score": 0.6064
+      "best_win_rate": 0.9664,
+      "best_score": 1.3506,
+      "popular_win_rate": 0.5763,
+      "popular_score": 0.6073
      }
     },
     "all": {
@@ -2002,34 +2002,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.8166,
-      "best_score": 1.0678,
-      "popular_win_rate": 0.6211,
-      "popular_score": 0.82
+      "best_win_rate": 0.8162,
+      "best_score": 1.0683,
+      "popular_win_rate": 0.6265,
+      "popular_score": 0.8262
      },
      "18000": {
-      "best_win_rate": 0.8495,
-      "best_score": 1.1341,
-      "popular_win_rate": 0.6457,
-      "popular_score": 0.8773
+      "best_win_rate": 0.8178,
+      "best_score": 1.0862,
+      "popular_win_rate": 0.6662,
+      "popular_score": 0.9023
      },
      "27000": {
-      "best_win_rate": 0.9336,
-      "best_score": 1.2778,
-      "popular_win_rate": 0.7251,
-      "popular_score": 0.9351
+      "best_win_rate": 0.8985,
+      "best_score": 1.2088,
+      "popular_win_rate": 0.6596,
+      "popular_score": 0.8647
      },
      "37000": {
-      "best_win_rate": 0.8841,
-      "best_score": 1.2321,
-      "popular_win_rate": 0.6382,
-      "popular_score": 0.8136
+      "best_win_rate": 0.9124,
+      "best_score": 1.2769,
+      "popular_win_rate": 0.6734,
+      "popular_score": 0.8627
      },
      "50000": {
-      "best_win_rate": 0.8775,
-      "best_score": 1.206,
-      "popular_win_rate": 0.6787,
-      "popular_score": 0.8884
+      "best_win_rate": 0.9471,
+      "best_score": 1.3308,
+      "popular_win_rate": 0.6896,
+      "popular_score": 0.8832
      }
     },
     "all": {
@@ -2104,34 +2104,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7838,
-      "best_score": 0.9437,
-      "popular_win_rate": 0.7045,
-      "popular_score": 0.8139
+      "best_win_rate": 0.823,
+      "best_score": 0.997,
+      "popular_win_rate": 0.7073,
+      "popular_score": 0.8187
      },
      "18000": {
-      "best_win_rate": 0.9079,
-      "best_score": 1.2203,
-      "popular_win_rate": 0.5937,
-      "popular_score": 0.6501
+      "best_win_rate": 0.8321,
+      "best_score": 1.0379,
+      "popular_win_rate": 0.5605,
+      "popular_score": 0.6133
      },
      "27000": {
-      "best_win_rate": 0.8413,
-      "best_score": 1.0616,
-      "popular_win_rate": 0.5934,
-      "popular_score": 0.6765
+      "best_win_rate": 0.8668,
+      "best_score": 1.1138,
+      "popular_win_rate": 0.6206,
+      "popular_score": 0.7147
      },
      "37000": {
-      "best_win_rate": 0.8892,
-      "best_score": 1.1698,
-      "popular_win_rate": 0.7184,
-      "popular_score": 0.8905
+      "best_win_rate": 0.811,
+      "best_score": 1.0432,
+      "popular_win_rate": 0.7594,
+      "popular_score": 0.9486
      },
      "50000": {
-      "best_win_rate": 0.8932,
-      "best_score": 1.1446,
-      "popular_win_rate": 0.5081,
-      "popular_score": 0.5496
+      "best_win_rate": 0.8821,
+      "best_score": 1.1902,
+      "popular_win_rate": 0.5874,
+      "popular_score": 0.6542
      }
     },
     "all": {
@@ -2206,34 +2206,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.6675,
-      "best_score": 0.7356,
-      "popular_win_rate": 0.4292,
-      "popular_score": 0.3973
+      "best_win_rate": 0.669,
+      "best_score": 0.7361,
+      "popular_win_rate": 0.4297,
+      "popular_score": 0.3979
      },
      "18000": {
-      "best_win_rate": 0.7803,
-      "best_score": 0.9603,
-      "popular_win_rate": 0.5901,
-      "popular_score": 0.6302
+      "best_win_rate": 0.832,
+      "best_score": 0.9874,
+      "popular_win_rate": 0.5961,
+      "popular_score": 0.643
      },
      "27000": {
-      "best_win_rate": 0.7708,
-      "best_score": 0.8722,
-      "popular_win_rate": 0.5669,
-      "popular_score": 0.5928
+      "best_win_rate": 0.8045,
+      "best_score": 0.9951,
+      "popular_win_rate": 0.6374,
+      "popular_score": 0.6779
      },
      "37000": {
-      "best_win_rate": 0.8982,
-      "best_score": 1.1701,
-      "popular_win_rate": 0.5787,
-      "popular_score": 0.6064
+      "best_win_rate": 0.8968,
+      "best_score": 1.1727,
+      "popular_win_rate": 0.5957,
+      "popular_score": 0.6396
      },
      "50000": {
-      "best_win_rate": 0.792,
-      "best_score": 0.9623,
-      "popular_win_rate": 0.5888,
-      "popular_score": 0.6086
+      "best_win_rate": 0.8765,
+      "best_score": 1.0951,
+      "popular_win_rate": 0.622,
+      "popular_score": 0.6395
      }
     },
     "all": {
@@ -2308,34 +2308,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.6557,
-      "best_score": 0.7506,
-      "popular_win_rate": 0.2725,
-      "popular_score": 0.2066
+      "best_win_rate": 0.6363,
+      "best_score": 0.7125,
+      "popular_win_rate": 0.2675,
+      "popular_score": 0.2014
      },
      "18000": {
-      "best_win_rate": 0.8732,
-      "best_score": 1.0574,
-      "popular_win_rate": 0.54,
-      "popular_score": 0.5661
+      "best_win_rate": 0.8846,
+      "best_score": 1.0814,
+      "popular_win_rate": 0.5908,
+      "popular_score": 0.6262
      },
      "27000": {
-      "best_win_rate": 0.9034,
-      "best_score": 1.1405,
-      "popular_win_rate": 0.6256,
-      "popular_score": 0.6782
+      "best_win_rate": 0.9543,
+      "best_score": 1.266,
+      "popular_win_rate": 0.6201,
+      "popular_score": 0.6838
      },
      "37000": {
-      "best_win_rate": 0.9299,
-      "best_score": 1.2597,
-      "popular_win_rate": 0.6799,
-      "popular_score": 0.7769
+      "best_win_rate": 0.9077,
+      "best_score": 1.1936,
+      "popular_win_rate": 0.6801,
+      "popular_score": 0.7709
      },
      "50000": {
-      "best_win_rate": 0.9836,
-      "best_score": 1.3599,
-      "popular_win_rate": 0.5647,
-      "popular_score": 0.6327
+      "best_win_rate": 0.8969,
+      "best_score": 1.1288,
+      "popular_win_rate": 0.5373,
+      "popular_score": 0.6062
      }
     },
     "all": {
@@ -2410,34 +2410,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7037,
-      "best_score": 0.8436,
-      "popular_win_rate": 0.4038,
-      "popular_score": 0.3341
+      "best_win_rate": 0.6808,
+      "best_score": 0.7825,
+      "popular_win_rate": 0.3949,
+      "popular_score": 0.3252
      },
      "18000": {
-      "best_win_rate": 0.818,
-      "best_score": 1.0466,
-      "popular_win_rate": 0.587,
-      "popular_score": 0.661
+      "best_win_rate": 0.8237,
+      "best_score": 1.0128,
+      "popular_win_rate": 0.6249,
+      "popular_score": 0.71
      },
      "27000": {
-      "best_win_rate": 0.874,
-      "best_score": 1.1431,
-      "popular_win_rate": 0.479,
-      "popular_score": 0.4755
+      "best_win_rate": 0.8921,
+      "best_score": 1.1415,
+      "popular_win_rate": 0.4735,
+      "popular_score": 0.4692
      },
      "37000": {
-      "best_win_rate": 0.9096,
-      "best_score": 1.2065,
-      "popular_win_rate": 0.5168,
-      "popular_score": 0.5859
+      "best_win_rate": 0.9199,
+      "best_score": 1.2112,
+      "popular_win_rate": 0.6059,
+      "popular_score": 0.7067
      },
      "50000": {
-      "best_win_rate": 0.9014,
-      "best_score": 1.2508,
-      "popular_win_rate": 0.6685,
-      "popular_score": 0.7761
+      "best_win_rate": 0.9424,
+      "best_score": 1.3095,
+      "popular_win_rate": 0.6878,
+      "popular_score": 0.7961
      }
     },
     "all": {
@@ -2512,34 +2512,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.6205,
-      "best_score": 0.6664,
-      "popular_win_rate": 0.3553,
-      "popular_score": 0.2586
+      "best_win_rate": 0.6257,
+      "best_score": 0.6728,
+      "popular_win_rate": 0.347,
+      "popular_score": 0.2499
      },
      "18000": {
-      "best_win_rate": 0.5529,
-      "best_score": 0.567,
-      "popular_win_rate": 0.2879,
-      "popular_score": 0.1273
+      "best_win_rate": 0.6699,
+      "best_score": 0.7444,
+      "popular_win_rate": 0.3108,
+      "popular_score": 0.1677
      },
      "27000": {
-      "best_win_rate": 0.7448,
-      "best_score": 0.926,
-      "popular_win_rate": 0.1957,
-      "popular_score": 0.0077
+      "best_win_rate": 0.8434,
+      "best_score": 1.0817,
+      "popular_win_rate": 0.2349,
+      "popular_score": 0.0499
      },
      "37000": {
-      "best_win_rate": 0.7398,
-      "best_score": 0.9249,
-      "popular_win_rate": 0.2584,
-      "popular_score": 0.0829
+      "best_win_rate": 0.8905,
+      "best_score": 1.1715,
+      "popular_win_rate": 0.2862,
+      "popular_score": 0.1086
      },
      "50000": {
-      "best_win_rate": 0.6909,
-      "best_score": 0.7939,
-      "popular_win_rate": 0.2889,
-      "popular_score": 0.1109
+      "best_win_rate": 0.8961,
+      "best_score": 1.2297,
+      "popular_win_rate": 0.3632,
+      "popular_score": 0.237
      }
     },
     "all": {
@@ -2614,34 +2614,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7726,
-      "best_score": 0.971,
-      "popular_win_rate": 0.7018,
-      "popular_score": 0.8569
+      "best_win_rate": 0.7757,
+      "best_score": 0.9756,
+      "popular_win_rate": 0.6966,
+      "popular_score": 0.8503
      },
      "18000": {
-      "best_win_rate": 0.7977,
-      "best_score": 1.0007,
-      "popular_win_rate": 0.5475,
-      "popular_score": 0.6138
+      "best_win_rate": 0.8472,
+      "best_score": 1.1231,
+      "popular_win_rate": 0.4923,
+      "popular_score": 0.532
      },
      "27000": {
-      "best_win_rate": 0.8666,
-      "best_score": 1.1444,
-      "popular_win_rate": 0.599,
-      "popular_score": 0.7531
+      "best_win_rate": 0.8714,
+      "best_score": 1.1911,
+      "popular_win_rate": 0.5722,
+      "popular_score": 0.6895
      },
      "37000": {
-      "best_win_rate": 0.8608,
-      "best_score": 1.1909,
-      "popular_win_rate": 0.5593,
-      "popular_score": 0.6841
+      "best_win_rate": 0.819,
+      "best_score": 1.0926,
+      "popular_win_rate": 0.6233,
+      "popular_score": 0.7663
      },
      "50000": {
-      "best_win_rate": 0.8803,
-      "best_score": 1.1816,
-      "popular_win_rate": 0.7332,
-      "popular_score": 0.9379
+      "best_win_rate": 0.8234,
+      "best_score": 1.1051,
+      "popular_win_rate": 0.7061,
+      "popular_score": 0.924
      }
     },
     "all": {
@@ -2716,34 +2716,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5023,
-      "best_score": 0.5357,
-      "popular_win_rate": 0.3034,
-      "popular_score": 0.1989
+      "best_win_rate": 0.6602,
+      "best_score": 0.7293,
+      "popular_win_rate": 0.1427,
+      "popular_score": 0.0103
      },
      "18000": {
-      "best_win_rate": 0.7373,
-      "best_score": 0.8802,
-      "popular_win_rate": 0.2004,
-      "popular_score": 0.0682
+      "best_win_rate": 0.706,
+      "best_score": 0.8074,
+      "popular_win_rate": 0.243,
+      "popular_score": 0.1189
      },
      "27000": {
-      "best_win_rate": 0.6871,
-      "best_score": 0.8594,
-      "popular_win_rate": 0.3376,
-      "popular_score": 0.2654
+      "best_win_rate": 0.5986,
+      "best_score": 0.7009,
+      "popular_win_rate": 0.3602,
+      "popular_score": 0.2982
      },
      "37000": {
-      "best_win_rate": 0.6345,
-      "best_score": 0.7966,
-      "popular_win_rate": 0.2254,
-      "popular_score": 0.0783
+      "best_win_rate": 0.7607,
+      "best_score": 0.9725,
+      "popular_win_rate": 0.2142,
+      "popular_score": 0.0798
      },
      "50000": {
-      "best_win_rate": 0.7806,
-      "best_score": 1.0262,
-      "popular_win_rate": 0.1691,
-      "popular_score": 0.0155
+      "best_win_rate": 0.7323,
+      "best_score": 0.9725,
+      "popular_win_rate": 0.2327,
+      "popular_score": 0.0967
      }
     },
     "all": {
@@ -2818,34 +2818,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7474,
-      "best_score": 0.8499,
-      "popular_win_rate": 0.4725,
-      "popular_score": 0.4504
+      "best_win_rate": 0.7394,
+      "best_score": 0.8253,
+      "popular_win_rate": 0.4714,
+      "popular_score": 0.4496
      },
      "18000": {
-      "best_win_rate": 0.8067,
-      "best_score": 0.9152,
-      "popular_win_rate": 0.4281,
-      "popular_score": 0.3923
+      "best_win_rate": 0.8355,
+      "best_score": 1.0139,
+      "popular_win_rate": 0.3929,
+      "popular_score": 0.3476
      },
      "27000": {
-      "best_win_rate": 0.8277,
-      "best_score": 0.9771,
-      "popular_win_rate": 0.3885,
-      "popular_score": 0.3441
+      "best_win_rate": 0.8188,
+      "best_score": 0.9726,
+      "popular_win_rate": 0.4168,
+      "popular_score": 0.3835
      },
      "37000": {
-      "best_win_rate": 0.8744,
-      "best_score": 1.0905,
-      "popular_win_rate": 0.3121,
-      "popular_score": 0.2096
+      "best_win_rate": 0.8877,
+      "best_score": 1.1259,
+      "popular_win_rate": 0.3101,
+      "popular_score": 0.2212
      },
      "50000": {
-      "best_win_rate": 0.8522,
-      "best_score": 1.0342,
-      "popular_win_rate": 0.3035,
-      "popular_score": 0.1864
+      "best_win_rate": 0.8702,
+      "best_score": 1.1106,
+      "popular_win_rate": 0.2787,
+      "popular_score": 0.1728
      }
     },
     "all": {
@@ -2922,32 +2922,32 @@
      "10000": {
       "best_win_rate": 0.9255,
       "best_score": 1.2469,
-      "popular_win_rate": 0.816,
-      "popular_score": 1.0827
+      "popular_win_rate": 0.8164,
+      "popular_score": 1.0822
      },
      "18000": {
-      "best_win_rate": 0.8273,
-      "best_score": 1.058,
-      "popular_win_rate": 0.6377,
-      "popular_score": 0.7266
+      "best_win_rate": 0.8926,
+      "best_score": 1.1589,
+      "popular_win_rate": 0.6283,
+      "popular_score": 0.7164
      },
      "27000": {
-      "best_win_rate": 0.9575,
-      "best_score": 1.2563,
-      "popular_win_rate": 0.5896,
-      "popular_score": 0.6752
+      "best_win_rate": 0.9456,
+      "best_score": 1.2917,
+      "popular_win_rate": 0.6163,
+      "popular_score": 0.7022
      },
      "37000": {
-      "best_win_rate": 0.9523,
-      "best_score": 1.3014,
-      "popular_win_rate": 0.5666,
-      "popular_score": 0.6187
+      "best_win_rate": 0.9196,
+      "best_score": 1.2559,
+      "popular_win_rate": 0.5819,
+      "popular_score": 0.6283
      },
      "50000": {
-      "best_win_rate": 0.9435,
-      "best_score": 1.2759,
-      "popular_win_rate": 0.6864,
-      "popular_score": 0.8546
+      "best_win_rate": 0.9597,
+      "best_score": 1.3658,
+      "popular_win_rate": 0.75,
+      "popular_score": 0.9353
      }
     },
     "all": {
@@ -3022,34 +3022,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.9306,
-      "best_score": 1.209,
-      "popular_win_rate": 0.7355,
-      "popular_score": 0.84
+      "best_win_rate": 0.9383,
+      "best_score": 1.2133,
+      "popular_win_rate": 0.7383,
+      "popular_score": 0.8438
      },
      "18000": {
-      "best_win_rate": 0.8959,
-      "best_score": 1.1296,
-      "popular_win_rate": 0.7741,
-      "popular_score": 0.9057
+      "best_win_rate": 0.9482,
+      "best_score": 1.2534,
+      "popular_win_rate": 0.7511,
+      "popular_score": 0.8746
      },
      "27000": {
-      "best_win_rate": 0.8299,
-      "best_score": 1.0428,
-      "popular_win_rate": 0.6343,
-      "popular_score": 0.6636
+      "best_win_rate": 0.926,
+      "best_score": 1.1868,
+      "popular_win_rate": 0.5772,
+      "popular_score": 0.6068
      },
      "37000": {
-      "best_win_rate": 0.9696,
-      "best_score": 1.2948,
-      "popular_win_rate": 0.7889,
-      "popular_score": 0.9356
+      "best_win_rate": 0.9207,
+      "best_score": 1.1818,
+      "popular_win_rate": 0.7465,
+      "popular_score": 0.8844
      },
      "50000": {
-      "best_win_rate": 0.9019,
-      "best_score": 1.1427,
-      "popular_win_rate": 0.7038,
-      "popular_score": 0.8133
+      "best_win_rate": 0.9401,
+      "best_score": 1.2011,
+      "popular_win_rate": 0.6407,
+      "popular_score": 0.7707
      }
     },
     "all": {
@@ -3124,34 +3124,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.6733,
-      "best_score": 0.7428,
-      "popular_win_rate": 0.238,
-      "popular_score": 0.1118
+      "best_win_rate": 0.6413,
+      "best_score": 0.7047,
+      "popular_win_rate": 0.2343,
+      "popular_score": 0.1079
      },
      "18000": {
-      "best_win_rate": 0.8235,
-      "best_score": 1.0181,
-      "popular_win_rate": 0.2053,
-      "popular_score": 0.058
+      "best_win_rate": 0.7754,
+      "best_score": 0.9265,
+      "popular_win_rate": 0.2866,
+      "popular_score": 0.1537
      },
      "27000": {
-      "best_win_rate": 0.8198,
-      "best_score": 1.023,
-      "popular_win_rate": 0.2592,
-      "popular_score": 0.1086
+      "best_win_rate": 0.8311,
+      "best_score": 1.0442,
+      "popular_win_rate": 0.225,
+      "popular_score": 0.0675
      },
      "37000": {
-      "best_win_rate": 0.8652,
-      "best_score": 1.0955,
-      "popular_win_rate": 0.158,
-      "popular_score": -0.0097
+      "best_win_rate": 0.85,
+      "best_score": 1.0344,
+      "popular_win_rate": 0.1959,
+      "popular_score": 0.0395
      },
      "50000": {
-      "best_win_rate": 0.8079,
-      "best_score": 1.0996,
-      "popular_win_rate": 0.1378,
-      "popular_score": -0.0539
+      "best_win_rate": 0.8252,
+      "best_score": 1.0856,
+      "popular_win_rate": 0.2239,
+      "popular_score": 0.0524
      }
     },
     "all": {
@@ -3226,34 +3226,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.4992,
-      "best_score": 0.5401,
-      "popular_win_rate": 0.369,
-      "popular_score": 0.3135
+      "best_win_rate": 0.6227,
+      "best_score": 0.7083,
+      "popular_win_rate": 0.3524,
+      "popular_score": 0.2969
      },
      "18000": {
-      "best_win_rate": 0.6106,
-      "best_score": 0.6389,
-      "popular_win_rate": 0.4403,
-      "popular_score": 0.3996
+      "best_win_rate": 0.6659,
+      "best_score": 0.7576,
+      "popular_win_rate": 0.4721,
+      "popular_score": 0.4342
      },
      "27000": {
-      "best_win_rate": 0.6549,
-      "best_score": 0.7343,
-      "popular_win_rate": 0.3174,
-      "popular_score": 0.2159
+      "best_win_rate": 0.6831,
+      "best_score": 0.7691,
+      "popular_win_rate": 0.3207,
+      "popular_score": 0.2242
      },
      "37000": {
-      "best_win_rate": 0.7147,
-      "best_score": 0.8346,
-      "popular_win_rate": 0.4669,
-      "popular_score": 0.3282
+      "best_win_rate": 0.7467,
+      "best_score": 0.8638,
+      "popular_win_rate": 0.4146,
+      "popular_score": 0.2722
      },
      "50000": {
-      "best_win_rate": 0.6829,
-      "best_score": 0.7723,
-      "popular_win_rate": 0.4028,
-      "popular_score": 0.2565
+      "best_win_rate": 0.6683,
+      "best_score": 0.7202,
+      "popular_win_rate": 0.3742,
+      "popular_score": 0.2623
      }
     },
     "all": {
@@ -3328,34 +3328,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.851,
-      "best_score": 1.0632,
-      "popular_win_rate": 0.4981,
-      "popular_score": 0.5077
+      "best_win_rate": 0.8523,
+      "best_score": 1.0717,
+      "popular_win_rate": 0.5016,
+      "popular_score": 0.5122
      },
      "18000": {
-      "best_win_rate": 0.8274,
-      "best_score": 1.2319,
-      "popular_win_rate": 0.7214,
-      "popular_score": 1.0513
+      "best_win_rate": 0.9213,
+      "best_score": 1.3759,
+      "popular_win_rate": 0.747,
+      "popular_score": 1.0883
      },
      "27000": {
-      "best_win_rate": 0.8978,
-      "best_score": 1.3323,
-      "popular_win_rate": 0.7753,
-      "popular_score": 1.1742
+      "best_win_rate": 0.9229,
+      "best_score": 1.3829,
+      "popular_win_rate": 0.7584,
+      "popular_score": 1.156
      },
      "37000": {
-      "best_win_rate": 0.9382,
-      "best_score": 1.4253,
-      "popular_win_rate": 0.8205,
-      "popular_score": 1.1961
+      "best_win_rate": 0.9338,
+      "best_score": 1.4205,
+      "popular_win_rate": 0.8336,
+      "popular_score": 1.2276
      },
      "50000": {
-      "best_win_rate": 0.904,
-      "best_score": 1.3816,
-      "popular_win_rate": 0.8445,
-      "popular_score": 1.2179
+      "best_win_rate": 0.9442,
+      "best_score": 1.4162,
+      "popular_win_rate": 0.8018,
+      "popular_score": 1.1551
      }
     },
     "all": {
@@ -3430,34 +3430,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.667,
-      "best_score": 0.7586,
-      "popular_win_rate": 0.4988,
-      "popular_score": 0.5293
+      "best_win_rate": 0.6526,
+      "best_score": 0.732,
+      "popular_win_rate": 0.5046,
+      "popular_score": 0.5376
      },
      "18000": {
-      "best_win_rate": 0.8142,
-      "best_score": 1.0166,
-      "popular_win_rate": 0.5133,
-      "popular_score": 0.5257
+      "best_win_rate": 0.7521,
+      "best_score": 0.9043,
+      "popular_win_rate": 0.4153,
+      "popular_score": 0.4221
      },
      "27000": {
-      "best_win_rate": 0.8925,
-      "best_score": 1.1593,
-      "popular_win_rate": 0.6456,
-      "popular_score": 0.722
+      "best_win_rate": 0.8853,
+      "best_score": 1.123,
+      "popular_win_rate": 0.6677,
+      "popular_score": 0.744
      },
      "37000": {
-      "best_win_rate": 0.9178,
-      "best_score": 1.1737,
-      "popular_win_rate": 0.7346,
-      "popular_score": 0.8947
+      "best_win_rate": 0.9336,
+      "best_score": 1.2971,
+      "popular_win_rate": 0.6926,
+      "popular_score": 0.8431
      },
      "50000": {
-      "best_win_rate": 0.8872,
-      "best_score": 1.2328,
-      "popular_win_rate": 0.7149,
-      "popular_score": 0.9019
+      "best_win_rate": 0.9016,
+      "best_score": 1.2654,
+      "popular_win_rate": 0.711,
+      "popular_score": 0.8833
      }
     },
     "all": {
@@ -3532,34 +3532,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.9637,
-      "best_score": 1.3256,
-      "popular_win_rate": 0.8823,
-      "popular_score": 1.2226
+      "best_win_rate": 0.9304,
+      "best_score": 1.2778,
+      "popular_win_rate": 0.8851,
+      "popular_score": 1.2239
      },
      "18000": {
-      "best_win_rate": 0.8879,
-      "best_score": 1.229,
-      "popular_win_rate": 0.7973,
-      "popular_score": 1.0822
+      "best_win_rate": 0.8722,
+      "best_score": 1.1977,
+      "popular_win_rate": 0.7822,
+      "popular_score": 1.0724
      },
      "27000": {
-      "best_win_rate": 0.9172,
-      "best_score": 1.2497,
-      "popular_win_rate": 0.8708,
-      "popular_score": 1.1702
+      "best_win_rate": 0.936,
+      "best_score": 1.2844,
+      "popular_win_rate": 0.7949,
+      "popular_score": 1.0854
      },
      "37000": {
-      "best_win_rate": 0.8427,
-      "best_score": 1.1573,
-      "popular_win_rate": 0.7039,
-      "popular_score": 0.9526
+      "best_win_rate": 0.8755,
+      "best_score": 1.2224,
+      "popular_win_rate": 0.7337,
+      "popular_score": 0.9879
      },
      "50000": {
-      "best_win_rate": 0.9505,
-      "best_score": 1.3515,
-      "popular_win_rate": 0.7093,
-      "popular_score": 0.9739
+      "best_win_rate": 0.9745,
+      "best_score": 1.3786,
+      "popular_win_rate": 0.757,
+      "popular_score": 1.0355
      }
     },
     "all": {
@@ -3634,34 +3634,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5195,
-      "best_score": 0.634,
-      "popular_win_rate": 0.4401,
-      "popular_score": 0.4655
+      "best_win_rate": 0.5564,
+      "best_score": 0.6659,
+      "popular_win_rate": 0.4402,
+      "popular_score": 0.4659
      },
      "18000": {
-      "best_win_rate": 0.7779,
-      "best_score": 1.0363,
-      "popular_win_rate": 0.4449,
-      "popular_score": 0.4593
+      "best_win_rate": 0.6254,
+      "best_score": 0.7748,
+      "popular_win_rate": 0.499,
+      "popular_score": 0.5253
      },
      "27000": {
-      "best_win_rate": 0.7796,
-      "best_score": 1.0552,
-      "popular_win_rate": 0.715,
-      "popular_score": 0.9858
+      "best_win_rate": 0.8041,
+      "best_score": 1.0719,
+      "popular_win_rate": 0.7638,
+      "popular_score": 1.0485
      },
      "37000": {
-      "best_win_rate": 0.8572,
-      "best_score": 1.1845,
-      "popular_win_rate": 0.7879,
-      "popular_score": 1.0885
+      "best_win_rate": 0.8681,
+      "best_score": 1.2021,
+      "popular_win_rate": 0.8118,
+      "popular_score": 1.1281
      },
      "50000": {
-      "best_win_rate": 0.9678,
-      "best_score": 1.365,
-      "popular_win_rate": 0.756,
-      "popular_score": 1.0574
+      "best_win_rate": 0.9796,
+      "best_score": 1.3805,
+      "popular_win_rate": 0.8004,
+      "popular_score": 1.1042
      }
     },
     "all": {
@@ -3736,34 +3736,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.4382,
-      "best_score": 0.2855,
-      "popular_win_rate": 0.1873,
-      "popular_score": -0.0223
+      "best_win_rate": 0.4571,
+      "best_score": 0.2998,
+      "popular_win_rate": 0.2001,
+      "popular_score": -0.0018
      },
      "18000": {
-      "best_win_rate": 0.4563,
-      "best_score": 0.3027,
-      "popular_win_rate": 0.1257,
-      "popular_score": -0.116
+      "best_win_rate": 0.4398,
+      "best_score": 0.2603,
+      "popular_win_rate": 0.1337,
+      "popular_score": -0.1103
      },
      "27000": {
-      "best_win_rate": 0.5,
-      "best_score": 0.3981,
-      "popular_win_rate": 0.1623,
-      "popular_score": -0.0523
+      "best_win_rate": 0.5078,
+      "best_score": 0.4363,
+      "popular_win_rate": 0.2083,
+      "popular_score": 0.0018
      },
      "37000": {
-      "best_win_rate": 0.4885,
-      "best_score": 0.5136,
-      "popular_win_rate": 0.1211,
-      "popular_score": -0.1158
+      "best_win_rate": 0.5122,
+      "best_score": 0.584,
+      "popular_win_rate": 0.1245,
+      "popular_score": -0.1045
      },
      "50000": {
-      "best_win_rate": 0.5611,
-      "best_score": 0.572,
-      "popular_win_rate": 0.0606,
-      "popular_score": -0.1811
+      "best_win_rate": 0.6549,
+      "best_score": 0.8,
+      "popular_win_rate": 0.1125,
+      "popular_score": -0.1206
      }
     },
     "all": {
@@ -3838,34 +3838,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.9174,
-      "best_score": 1.2656,
-      "popular_win_rate": 0.8556,
-      "popular_score": 1.1791
+      "best_win_rate": 0.8593,
+      "best_score": 1.2114,
+      "popular_win_rate": 0.8576,
+      "popular_score": 1.1825
      },
      "18000": {
-      "best_win_rate": 0.9836,
-      "best_score": 1.4302,
-      "popular_win_rate": 0.9007,
-      "popular_score": 1.2261
+      "best_win_rate": 0.9786,
+      "best_score": 1.3999,
+      "popular_win_rate": 0.8953,
+      "popular_score": 1.2138
      },
      "27000": {
-      "best_win_rate": 0.9541,
-      "best_score": 1.2989,
-      "popular_win_rate": 0.9541,
-      "popular_score": 1.2989
+      "best_win_rate": 0.9797,
+      "best_score": 1.3288,
+      "popular_win_rate": 0.9429,
+      "popular_score": 1.2897
      },
      "37000": {
-      "best_win_rate": 0.9657,
-      "best_score": 1.407,
-      "popular_win_rate": 0.8794,
-      "popular_score": 1.1932
+      "best_win_rate": 0.9653,
+      "best_score": 1.3663,
+      "popular_win_rate": 0.9259,
+      "popular_score": 1.2483
      },
      "50000": {
-      "best_win_rate": 0.9553,
-      "best_score": 1.3805,
-      "popular_win_rate": 0.7948,
-      "popular_score": 1.0894
+      "best_win_rate": 1.0,
+      "best_score": 1.4859,
+      "popular_win_rate": 0.8094,
+      "popular_score": 1.0688
      }
     },
     "all": {
@@ -3940,34 +3940,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7541,
-      "best_score": 0.9443,
-      "popular_win_rate": 0.4253,
-      "popular_score": 0.4372
+      "best_win_rate": 0.7839,
+      "best_score": 0.97,
+      "popular_win_rate": 0.4309,
+      "popular_score": 0.4439
      },
      "18000": {
-      "best_win_rate": 0.8188,
-      "best_score": 1.0391,
-      "popular_win_rate": 0.535,
-      "popular_score": 0.5903
+      "best_win_rate": 0.7478,
+      "best_score": 0.8877,
+      "popular_win_rate": 0.5205,
+      "popular_score": 0.5817
      },
      "27000": {
-      "best_win_rate": 0.8906,
-      "best_score": 1.2396,
-      "popular_win_rate": 0.6766,
-      "popular_score": 0.8238
+      "best_win_rate": 0.7966,
+      "best_score": 1.0358,
+      "popular_win_rate": 0.6288,
+      "popular_score": 0.7694
      },
      "37000": {
-      "best_win_rate": 0.7528,
-      "best_score": 1.0122,
-      "popular_win_rate": 0.5375,
-      "popular_score": 0.6185
+      "best_win_rate": 0.8275,
+      "best_score": 1.1035,
+      "popular_win_rate": 0.5733,
+      "popular_score": 0.6604
      },
      "50000": {
-      "best_win_rate": 0.8205,
-      "best_score": 1.0889,
-      "popular_win_rate": 0.6865,
-      "popular_score": 0.8423
+      "best_win_rate": 0.9244,
+      "best_score": 1.3003,
+      "popular_win_rate": 0.7038,
+      "popular_score": 0.8589
      }
     },
     "all": {
@@ -4042,34 +4042,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7,
-      "best_score": 0.8509,
-      "popular_win_rate": 0.4606,
-      "popular_score": 0.4678
+      "best_win_rate": 0.7016,
+      "best_score": 0.8528,
+      "popular_win_rate": 0.4591,
+      "popular_score": 0.4658
      },
      "18000": {
-      "best_win_rate": 0.733,
-      "best_score": 0.8359,
-      "popular_win_rate": 0.5178,
-      "popular_score": 0.5086
+      "best_win_rate": 0.7185,
+      "best_score": 0.8625,
+      "popular_win_rate": 0.5561,
+      "popular_score": 0.5572
      },
      "27000": {
-      "best_win_rate": 0.8788,
-      "best_score": 1.1552,
-      "popular_win_rate": 0.4543,
-      "popular_score": 0.4372
+      "best_win_rate": 0.9109,
+      "best_score": 1.2277,
+      "popular_win_rate": 0.4812,
+      "popular_score": 0.4738
      },
      "37000": {
-      "best_win_rate": 0.9212,
-      "best_score": 1.2796,
-      "popular_win_rate": 0.6069,
-      "popular_score": 0.6917
+      "best_win_rate": 0.9139,
+      "best_score": 1.2738,
+      "popular_win_rate": 0.5749,
+      "popular_score": 0.6492
      },
      "50000": {
-      "best_win_rate": 0.9619,
-      "best_score": 1.3335,
-      "popular_win_rate": 0.7311,
-      "popular_score": 0.9635
+      "best_win_rate": 0.9148,
+      "best_score": 1.2773,
+      "popular_win_rate": 0.713,
+      "popular_score": 0.9377
      }
     },
     "all": {
@@ -4144,34 +4144,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.7058,
-      "best_score": 0.8458,
-      "popular_win_rate": 0.7058,
-      "popular_score": 0.8458
+      "best_win_rate": 0.7167,
+      "best_score": 0.8595,
+      "popular_win_rate": 0.7167,
+      "popular_score": 0.8595
      },
      "18000": {
-      "best_win_rate": 0.9035,
-      "best_score": 1.1452,
-      "popular_win_rate": 0.727,
-      "popular_score": 0.8917
+      "best_win_rate": 0.8206,
+      "best_score": 1.0305,
+      "popular_win_rate": 0.7371,
+      "popular_score": 0.9126
      },
      "27000": {
-      "best_win_rate": 0.8134,
-      "best_score": 0.9887,
-      "popular_win_rate": 0.7562,
-      "popular_score": 0.9409
+      "best_win_rate": 0.8082,
+      "best_score": 1.0155,
+      "popular_win_rate": 0.7873,
+      "popular_score": 0.9833
      },
      "37000": {
-      "best_win_rate": 0.826,
-      "best_score": 1.0642,
-      "popular_win_rate": 0.7411,
-      "popular_score": 0.8775
+      "best_win_rate": 0.9025,
+      "best_score": 1.1994,
+      "popular_win_rate": 0.7163,
+      "popular_score": 0.8637
      },
      "50000": {
-      "best_win_rate": 0.934,
-      "best_score": 1.2101,
-      "popular_win_rate": 0.8572,
-      "popular_score": 1.0807
+      "best_win_rate": 0.9651,
+      "best_score": 1.3245,
+      "popular_win_rate": 0.8417,
+      "popular_score": 1.0644
      }
     },
     "all": {
@@ -4246,34 +4246,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.826,
-      "best_score": 1.066,
-      "popular_win_rate": 0.7658,
-      "popular_score": 0.9667
+      "best_win_rate": 0.8334,
+      "best_score": 1.0707,
+      "popular_win_rate": 0.7678,
+      "popular_score": 0.9703
      },
      "18000": {
-      "best_win_rate": 0.8572,
-      "best_score": 1.1384,
-      "popular_win_rate": 0.8572,
-      "popular_score": 1.1384
+      "best_win_rate": 0.9082,
+      "best_score": 1.2194,
+      "popular_win_rate": 0.8466,
+      "popular_score": 1.1217
      },
      "27000": {
-      "best_win_rate": 0.9308,
-      "best_score": 1.2126,
-      "popular_win_rate": 0.7461,
-      "popular_score": 0.9596
+      "best_win_rate": 0.96,
+      "best_score": 1.3282,
+      "popular_win_rate": 0.7402,
+      "popular_score": 0.9504
      },
      "37000": {
-      "best_win_rate": 0.9505,
-      "best_score": 1.3175,
-      "popular_win_rate": 0.719,
-      "popular_score": 0.8995
+      "best_win_rate": 0.9334,
+      "best_score": 1.2578,
+      "popular_win_rate": 0.7584,
+      "popular_score": 0.9486
      },
      "50000": {
-      "best_win_rate": 0.9602,
-      "best_score": 1.2554,
-      "popular_win_rate": 0.5771,
-      "popular_score": 0.6796
+      "best_win_rate": 0.9764,
+      "best_score": 1.386,
+      "popular_win_rate": 0.6028,
+      "popular_score": 0.7222
      }
     }
    }
@@ -4284,34 +4284,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.5062,
-      "best_score": 0.5139,
-      "popular_win_rate": 0.3899,
-      "popular_score": 0.3068
+      "best_win_rate": 0.5376,
+      "best_score": 0.5599,
+      "popular_win_rate": 0.3911,
+      "popular_score": 0.3074
      },
      "18000": {
-      "best_win_rate": 0.8109,
-      "best_score": 1.0272,
-      "popular_win_rate": 0.5442,
-      "popular_score": 0.6381
+      "best_win_rate": 0.8121,
+      "best_score": 1.0664,
+      "popular_win_rate": 0.5649,
+      "popular_score": 0.6531
      },
      "27000": {
-      "best_win_rate": 0.8265,
-      "best_score": 1.1051,
-      "popular_win_rate": 0.5334,
-      "popular_score": 0.6114
+      "best_win_rate": 0.9262,
+      "best_score": 1.2468,
+      "popular_win_rate": 0.6095,
+      "popular_score": 0.706
      },
      "37000": {
-      "best_win_rate": 0.8821,
-      "best_score": 1.2339,
-      "popular_win_rate": 0.5975,
-      "popular_score": 0.7288
+      "best_win_rate": 0.9268,
+      "best_score": 1.2271,
+      "popular_win_rate": 0.6183,
+      "popular_score": 0.6488
      },
      "50000": {
-      "best_win_rate": 0.9657,
-      "best_score": 1.3821,
-      "popular_win_rate": 0.717,
-      "popular_score": 0.894
+      "best_win_rate": 0.8939,
+      "best_score": 1.1836,
+      "popular_win_rate": 0.7417,
+      "popular_score": 0.9045
      }
     }
    }
@@ -4322,34 +4322,34 @@
    "brackets": {
     "phantom": {
      "10000": {
-      "best_win_rate": 0.8086,
-      "best_score": 0.9543,
-      "popular_win_rate": 0.5159,
-      "popular_score": 0.5513
+      "best_win_rate": 0.8015,
+      "best_score": 0.9465,
+      "popular_win_rate": 0.5191,
+      "popular_score": 0.5558
      },
      "18000": {
-      "best_win_rate": 0.7918,
-      "best_score": 0.9358,
-      "popular_win_rate": 0.5126,
-      "popular_score": 0.5519
+      "best_win_rate": 0.7491,
+      "best_score": 0.8878,
+      "popular_win_rate": 0.551,
+      "popular_score": 0.5925
      },
      "27000": {
-      "best_win_rate": 0.8713,
-      "best_score": 1.1176,
-      "popular_win_rate": 0.5319,
-      "popular_score": 0.5949
+      "best_win_rate": 0.9143,
+      "best_score": 1.1845,
+      "popular_win_rate": 0.57,
+      "popular_score": 0.6409
      },
      "37000": {
-      "best_win_rate": 0.8909,
-      "best_score": 1.148,
-      "popular_win_rate": 0.4553,
-      "popular_score": 0.4801
+      "best_win_rate": 0.8605,
+      "best_score": 1.0873,
+      "popular_win_rate": 0.5222,
+      "popular_score": 0.5582
      },
      "50000": {
-      "best_win_rate": 0.8999,
-      "best_score": 1.2194,
-      "popular_win_rate": 0.5628,
-      "popular_score": 0.64
+      "best_win_rate": 0.8373,
+      "best_score": 1.0783,
+      "popular_win_rate": 0.6525,
+      "popular_score": 0.7462
      }
     }
    }

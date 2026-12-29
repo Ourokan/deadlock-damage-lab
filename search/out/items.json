@@ -79,66 +79,6 @@
 "effect_modeled": true,
 "stats_only": false
 },
-"3071536463": {
-"name": "upgrade_jack_in_the_box",
-"class_name": "upgrade_jack_in_the_box",
-"slot": "spirit",
-"tier": 1,
-"cost": 800,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"3165371247": {
-"name": "upgrade_peppermint",
-"class_name": "upgrade_peppermint",
-"slot": "spirit",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2506409938": {
-"name": "upgrade_snow_day",
-"class_name": "upgrade_snow_day",
-"slot": "spirit",
-"tier": 1,
-"cost": 800,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"1883017096": {
-"name": "upgrade_sugar_cookie",
-"class_name": "upgrade_sugar_cookie",
-"slot": "spirit",
-"tier": 1,
-"cost": 800,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"4022609210": {
-"name": "upgrade_white_elephant_gift",
-"class_name": "upgrade_white_elephant_gift",
-"slot": "spirit",
-"tier": 1,
-"cost": 800,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"2581589262": {
-"name": "upgrade_wind_up_toy",
-"class_name": "upgrade_wind_up_toy",
-"slot": "spirit",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
 "1150006784": {
 "name": "Arcane Surge",
 "class_name": "upgrade_arcane_surge",
@@ -257,66 +197,6 @@
 "cost": 1600,
 "active": false,
 "effect_modeled": true,
-"stats_only": false
-},
-"3339604099": {
-"name": "upgrade_advent_calendar",
-"class_name": "upgrade_advent_calendar",
-"slot": "spirit",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"528063619": {
-"name": "upgrade_icicle_drop",
-"class_name": "upgrade_icicle_drop",
-"slot": "spirit",
-"tier": 2,
-"cost": 1600,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"4236831017": {
-"name": "upgrade_santas_workshop",
-"class_name": "upgrade_santas_workshop",
-"slot": "spirit",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"1708849286": {
-"name": "upgrade_six_geese_a_laying",
-"class_name": "upgrade_six_geese_a_laying",
-"slot": "spirit",
-"tier": 2,
-"cost": 1600,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"3644184391": {
-"name": "upgrade_six_geese_a_laying_hatched",
-"class_name": "upgrade_six_geese_a_laying_hatched",
-"slot": "spirit",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": true
-},
-"401807582": {
-"name": "upgrade_wish_you_were_here",
-"class_name": "upgrade_wish_you_were_here",
-"slot": "spirit",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
 "stats_only": false
 },
 "3144988365": {
@@ -447,66 +327,6 @@
 "cost": 3200,
 "active": false,
 "effect_modeled": true,
-"stats_only": false
-},
-"1897522810": {
-"name": "upgrade_christmas_snare",
-"class_name": "upgrade_christmas_snare",
-"slot": "spirit",
-"tier": 3,
-"cost": 3200,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"984486224": {
-"name": "upgrade_north_wind",
-"class_name": "upgrade_north_wind",
-"slot": "spirit",
-"tier": 3,
-"cost": 3200,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"71008798": {
-"name": "upgrade_not_a_snowman",
-"class_name": "upgrade_not_a_snowman",
-"slot": "spirit",
-"tier": 3,
-"cost": 3200,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"2731697713": {
-"name": "upgrade_rolling_snowball",
-"class_name": "upgrade_rolling_snowball",
-"slot": "spirit",
-"tier": 3,
-"cost": 3200,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"143512191": {
-"name": "upgrade_stroke_of_midnight",
-"class_name": "upgrade_stroke_of_midnight",
-"slot": "spirit",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"155791679": {
-"name": "upgrade_white_elephant",
-"class_name": "upgrade_white_elephant",
-"slot": "spirit",
-"tier": 3,
-"cost": 3200,
-"active": true,
-"effect_modeled": false,
 "stats_only": false
 },
 "3812615317": {
@@ -669,66 +489,6 @@
 "effect_modeled": false,
 "stats_only": false
 },
-"2547577593": {
-"name": "upgrade_ghost_of_christmas_present",
-"class_name": "upgrade_ghost_of_christmas_present",
-"slot": "spirit",
-"tier": 4,
-"cost": 6400,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"4054195768": {
-"name": "upgrade_krampusnacht",
-"class_name": "upgrade_krampusnacht",
-"slot": "spirit",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"2873104323": {
-"name": "upgrade_letter_to_santa",
-"class_name": "upgrade_letter_to_santa",
-"slot": "spirit",
-"tier": 4,
-"cost": 6400,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"829663967": {
-"name": "upgrade_second_helpings",
-"class_name": "upgrade_second_helpings",
-"slot": "spirit",
-"tier": 4,
-"cost": 6400,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2090559952": {
-"name": "upgrade_shake_the_globe",
-"class_name": "upgrade_shake_the_globe",
-"slot": "spirit",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"3923763717": {
-"name": "upgrade_star_of_wonder",
-"class_name": "upgrade_star_of_wonder",
-"slot": "spirit",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
 "2068250483": {
 "name": "Frostbite Charm",
 "class_name": "upgrade_shivas_bracelet",
@@ -878,46 +638,6 @@
 "active": false,
 "effect_modeled": false,
 "stats_only": true
-},
-"1868703531": {
-"name": "upgrade_charity_kettle",
-"class_name": "upgrade_charity_kettle",
-"slot": "vitality",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2238059955": {
-"name": "upgrade_gingerbread_man",
-"class_name": "upgrade_gingerbread_man",
-"slot": "vitality",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2102154635": {
-"name": "upgrade_no_peeking",
-"class_name": "upgrade_no_peeking",
-"slot": "vitality",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2278225876": {
-"name": "upgrade_snow_boots",
-"class_name": "upgrade_snow_boots",
-"slot": "vitality",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
 },
 "1235347618": {
 "name": "Battle Vest",
@@ -1069,56 +789,6 @@
 "effect_modeled": true,
 "stats_only": false
 },
-"2350313356": {
-"name": "upgrade_christmas_morning",
-"class_name": "upgrade_christmas_morning",
-"slot": "vitality",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2414127321": {
-"name": "upgrade_dash_away_all",
-"class_name": "upgrade_dash_away_all",
-"slot": "vitality",
-"tier": 2,
-"cost": 1600,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"2970038317": {
-"name": "upgrade_gift_exchange",
-"class_name": "upgrade_gift_exchange",
-"slot": "vitality",
-"tier": 2,
-"cost": 1600,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"3850116880": {
-"name": "upgrade_return_to_sender",
-"class_name": "upgrade_return_to_sender",
-"slot": "vitality",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"4278293532": {
-"name": "upgrade_spiked_eggnog",
-"class_name": "upgrade_spiked_eggnog",
-"slot": "vitality",
-"tier": 2,
-"cost": 1600,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
 "3140772621": {
 "name": "Bullet Resilience",
 "class_name": "upgrade_improved_bullet_armor",
@@ -1257,76 +927,6 @@
 "cost": 3200,
 "active": true,
 "effect_modeled": true,
-"stats_only": false
-},
-"3254119279": {
-"name": "upgrade_christmas_miracle",
-"class_name": "upgrade_christmas_miracle",
-"slot": "vitality",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"463867210": {
-"name": "upgrade_home_for_christmas",
-"class_name": "upgrade_home_for_christmas",
-"slot": "vitality",
-"tier": 3,
-"cost": 3200,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"743563447": {
-"name": "upgrade_jolly_old_elf",
-"class_name": "upgrade_jolly_old_elf",
-"slot": "vitality",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"732324797": {
-"name": "upgrade_santas_sleigh",
-"class_name": "upgrade_santas_sleigh",
-"slot": "vitality",
-"tier": 3,
-"cost": 3200,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"2397995982": {
-"name": "upgrade_snow_angel",
-"class_name": "upgrade_snow_angel",
-"slot": "vitality",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"350509971": {
-"name": "upgrade_static_sweater",
-"class_name": "upgrade_static_sweater",
-"slot": "vitality",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"1162400897": {
-"name": "upgrade_warm_mittens",
-"class_name": "upgrade_warm_mittens",
-"slot": "vitality",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
 "stats_only": false
 },
 "3361811174": {
@@ -1499,76 +1099,6 @@
 "effect_modeled": true,
 "stats_only": false
 },
-"4134140617": {
-"name": "upgrade_christmas_truce",
-"class_name": "upgrade_christmas_truce",
-"slot": "vitality",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"1084122747": {
-"name": "upgrade_eight_maids_a_milking",
-"class_name": "upgrade_eight_maids_a_milking",
-"slot": "vitality",
-"tier": 4,
-"cost": 6400,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"4100490041": {
-"name": "upgrade_ghost_of_christmas_past",
-"class_name": "upgrade_ghost_of_christmas_past",
-"slot": "vitality",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"380694629": {
-"name": "upgrade_long_winters_nap",
-"class_name": "upgrade_long_winters_nap",
-"slot": "vitality",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"1234648014": {
-"name": "upgrade_mistletoe",
-"class_name": "upgrade_mistletoe",
-"slot": "vitality",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"2606535388": {
-"name": "upgrade_santas_suit",
-"class_name": "upgrade_santas_suit",
-"slot": "vitality",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"4064595550": {
-"name": "upgrade_ugly_sweater",
-"class_name": "upgrade_ugly_sweater",
-"slot": "vitality",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
 "3729138568": {
 "name": "Celestial Blessing",
 "class_name": "upgrade_celestial_guidance",
@@ -1707,56 +1237,6 @@
 "cost": 800,
 "active": false,
 "effect_modeled": true,
-"stats_only": false
-},
-"382309054": {
-"name": "upgrade_christmas_cracker",
-"class_name": "upgrade_christmas_cracker",
-"slot": "weapon",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"3600916897": {
-"name": "upgrade_hand_warmers",
-"class_name": "upgrade_hand_warmers",
-"slot": "weapon",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"547493558": {
-"name": "upgrade_icicle_rounds",
-"class_name": "upgrade_icicle_rounds",
-"slot": "weapon",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"1761002877": {
-"name": "upgrade_lump_of_coal",
-"class_name": "upgrade_lump_of_coal",
-"slot": "weapon",
-"tier": 1,
-"cost": 800,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"1941450526": {
-"name": "upgrade_stocking_stuffer",
-"class_name": "upgrade_stocking_stuffer",
-"slot": "weapon",
-"tier": 1,
-"cost": 800,
-"active": false,
-"effect_modeled": false,
 "stats_only": false
 },
 "381961617": {
@@ -1917,66 +1397,6 @@
 "cost": 1600,
 "active": false,
 "effect_modeled": true,
-"stats_only": false
-},
-"3218191344": {
-"name": "upgrade_boxing_day",
-"class_name": "upgrade_boxing_day",
-"slot": "weapon",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"3091091464": {
-"name": "upgrade_gift_of_the_magi",
-"class_name": "upgrade_gift_of_the_magi",
-"slot": "weapon",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2579383466": {
-"name": "upgrade_sleigh_bell",
-"class_name": "upgrade_sleigh_bell",
-"slot": "weapon",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"2868007498": {
-"name": "upgrade_snow_shovel",
-"class_name": "upgrade_snow_shovel",
-"slot": "weapon",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"1621939436": {
-"name": "upgrade_snowblind",
-"class_name": "upgrade_snowblind",
-"slot": "weapon",
-"tier": 2,
-"cost": 1600,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"3083953864": {
-"name": "upgrade_yule_log",
-"class_name": "upgrade_yule_log",
-"slot": "weapon",
-"tier": 2,
-"cost": 1600,
-"active": true,
-"effect_modeled": false,
 "stats_only": false
 },
 "1932939246": {
@@ -2169,66 +1589,6 @@
 "effect_modeled": true,
 "stats_only": false
 },
-"323884032": {
-"name": "upgrade_naughty_list",
-"class_name": "upgrade_naughty_list",
-"slot": "weapon",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"1248317188": {
-"name": "upgrade_new_years_countdown",
-"class_name": "upgrade_new_years_countdown",
-"slot": "weapon",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"4163013390": {
-"name": "upgrade_nutcracker",
-"class_name": "upgrade_nutcracker",
-"slot": "weapon",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"4279740251": {
-"name": "upgrade_scrooges_ledger",
-"class_name": "upgrade_scrooges_ledger",
-"slot": "weapon",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"471745408": {
-"name": "upgrade_secret_santa",
-"class_name": "upgrade_secret_santa",
-"slot": "weapon",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"1395618134": {
-"name": "upgrade_two_turtle_doves",
-"class_name": "upgrade_two_turtle_doves",
-"slot": "weapon",
-"tier": 3,
-"cost": 3200,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
 "673001892": {
 "name": "Armor Piercer",
 "class_name": "upgrade_aprounds",
@@ -2337,56 +1697,6 @@
 "cost": 6400,
 "active": false,
 "effect_modeled": true,
-"stats_only": false
-},
-"2096857420": {
-"name": "upgrade_candy_cane_hook",
-"class_name": "upgrade_candy_cane_hook",
-"slot": "weapon",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"3387869212": {
-"name": "upgrade_deep_freeze_rounds",
-"class_name": "upgrade_deep_freeze_rounds",
-"slot": "weapon",
-"tier": 4,
-"cost": 6400,
-"active": false,
-"effect_modeled": false,
-"stats_only": false
-},
-"3842681306": {
-"name": "upgrade_ghost_of_christmas_yet_to_come",
-"class_name": "upgrade_ghost_of_christmas_yet_to_come",
-"slot": "weapon",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"1941842657": {
-"name": "upgrade_popgun",
-"class_name": "upgrade_popgun",
-"slot": "weapon",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
-"stats_only": false
-},
-"40510815": {
-"name": "upgrade_to_all_a_good_night",
-"class_name": "upgrade_to_all_a_good_night",
-"slot": "weapon",
-"tier": 4,
-"cost": 6400,
-"active": true,
-"effect_modeled": false,
 "stats_only": false
 },
 "3568217437": {

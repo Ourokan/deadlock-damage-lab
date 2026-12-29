@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T04:29:01Z",
+ "generated": "2026-12-29T22:44:55Z",
  "patch": "09-29-2026",
  "objectives": {
   "burst_5s": "damage dealt to the dummy in the first 5 s",
@@ -30,58 +30,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1649.3,
-      "popular": 675.6
+      "best": 1649.8,
+      "popular": 571.0
      },
      "fight_15s": {
-      "best": 3665.4,
-      "popular": 2328.3
+      "best": 3667.1,
+      "popular": 2502.4
      },
      "sustained_30s": {
-      "best": 6865.3,
-      "popular": 4630.1
+      "best": 6868.7,
+      "popular": 5378.6
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2510.8,
+      "best": 2509.2,
       "popular": 874.8
      },
      "fight_15s": {
-      "best": 5918.8,
-      "popular": 3559.5
+      "best": 5914.1,
+      "popular": 3557.8
      },
      "sustained_30s": {
-      "best": 12123.4,
-      "popular": 7583.6
+      "best": 12114.7,
+      "popular": 7578.6
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2988.6,
+      "best": 2982.7,
       "popular": 1059.0
      },
      "fight_15s": {
-      "best": 8733.4,
-      "popular": 4759.1
+      "best": 8951.2,
+      "popular": 4752.1
      },
      "sustained_30s": {
-      "best": 17745.8,
-      "popular": 11742.7
+      "best": 17602.6,
+      "popular": 11715.1
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4188.9,
-      "popular": 1163.3
+      "best": 4067.1,
+      "popular": 1317.0
      },
      "fight_15s": {
       "best": 13095.4,
-      "popular": 5987.9
+      "popular": 6120.7
      },
      "sustained_30s": {
-      "best": 24597.0,
-      "popular": 13714.2
+      "best": 24725.7,
+      "popular": 15047.5
      }
     }
    }
@@ -106,44 +106,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1681.1,
+      "best": 1681.5,
       "popular": 941.8
      },
      "fight_15s": {
-      "best": 4240.5,
+      "best": 4239.8,
       "popular": 2307.5
      },
      "sustained_30s": {
-      "best": 7022.4,
+      "best": 7026.6,
       "popular": 4272.7
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2305.0,
-      "popular": 1225.2
+      "best": 2343.1,
+      "popular": 1224.9
      },
      "fight_15s": {
-      "best": 6739.9,
-      "popular": 4265.3
+      "best": 6820.1,
+      "popular": 4262.0
      },
      "sustained_30s": {
-      "best": 12610.0,
-      "popular": 9144.9
+      "best": 12599.7,
+      "popular": 9138.2
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3049.4,
+      "best": 3044.1,
       "popular": 1296.0
      },
      "fight_15s": {
-      "best": 9317.8,
-      "popular": 5524.3
+      "best": 9108.8,
+      "popular": 5512.2
      },
      "sustained_30s": {
-      "best": 16722.5,
-      "popular": 11363.0
+      "best": 16670.8,
+      "popular": 11332.3
      }
     },
     "50000": {
@@ -182,58 +182,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1346.0,
-      "popular": 859.3
+      "best": 1336.5,
+      "popular": 859.5
      },
      "fight_15s": {
-      "best": 5203.1,
-      "popular": 3425.5
+      "best": 4232.8,
+      "popular": 2767.0
      },
      "sustained_30s": {
-      "best": 8476.7,
-      "popular": 4527.3
+      "best": 7554.7,
+      "popular": 3869.1
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2866.5,
-      "popular": 1404.0
+      "best": 2865.5,
+      "popular": 1403.6
      },
      "fight_15s": {
-      "best": 8556.2,
-      "popular": 4303.9
+      "best": 8355.7,
+      "popular": 4303.4
      },
      "sustained_30s": {
-      "best": 15642.8,
-      "popular": 8222.5
+      "best": 15635.1,
+      "popular": 8221.6
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4078.9,
-      "popular": 1696.2
+      "best": 3906.1,
+      "popular": 1694.7
      },
      "fight_15s": {
-      "best": 10372.2,
-      "popular": 5881.7
+      "best": 10441.5,
+      "popular": 5879.3
      },
      "sustained_30s": {
-      "best": 22561.4,
-      "popular": 11289.7
+      "best": 21830.7,
+      "popular": 10443.1
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4946.4,
-      "popular": 1666.9
+      "best": 5039.3,
+      "popular": 1815.1
      },
      "fight_15s": {
-      "best": 17353.6,
-      "popular": 5807.8
+      "best": 16618.2,
+      "popular": 5700.7
      },
      "sustained_30s": {
-      "best": 29200.2,
-      "popular": 11429.5
+      "best": 29825.5,
+      "popular": 10961.4
      }
     }
    }
@@ -244,7 +244,7 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 1760.3,
+      "best": 1737.9,
       "popular": 1426.0
      },
      "fight_15s": {
@@ -258,44 +258,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 2350.4,
-      "popular": 1686.7
+      "best": 2348.2,
+      "popular": 1687.1
      },
      "fight_15s": {
-      "best": 6021.5,
-      "popular": 4497.9
+      "best": 5945.6,
+      "popular": 4498.8
      },
      "sustained_30s": {
       "best": 10370.4,
-      "popular": 7599.7
+      "popular": 7601.0
      }
     },
     "27000": {
      "burst_5s": {
       "best": 3841.9,
-      "popular": 2017.0
+      "popular": 2016.5
      },
      "fight_15s": {
-      "best": 10104.5,
-      "popular": 5170.9
+      "best": 9960.0,
+      "popular": 5169.3
      },
      "sustained_30s": {
-      "best": 17607.8,
-      "popular": 8781.8
+      "best": 17246.5,
+      "popular": 8779.5
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 5331.8,
-      "popular": 2846.4
+      "best": 5067.5,
+      "popular": 2844.3
      },
      "fight_15s": {
-      "best": 16869.7,
-      "popular": 8289.3
+      "best": 16304.8,
+      "popular": 8279.6
      },
      "sustained_30s": {
-      "best": 32378.5,
-      "popular": 14588.2
+      "best": 32124.5,
+      "popular": 14575.2
      }
     },
     "50000": {
@@ -304,11 +304,11 @@
       "popular": 3905.4
      },
      "fight_15s": {
-      "best": 22666.3,
+      "best": 22772.5,
       "popular": 12987.1
      },
      "sustained_30s": {
-      "best": 42130.9,
+      "best": 43231.5,
       "popular": 24943.8
      }
     }
@@ -328,21 +328,21 @@
       "popular": 2026.5
      },
      "sustained_30s": {
-      "best": 4187.7,
+      "best": 4243.5,
       "popular": 3547.0
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 2865.9,
+      "best": 2814.6,
       "popular": 1518.7
      },
      "fight_15s": {
-      "best": 4885.9,
+      "best": 4887.2,
       "popular": 2727.4
      },
      "sustained_30s": {
-      "best": 7821.3,
+      "best": 7824.3,
       "popular": 4720.2
      }
     },
@@ -352,11 +352,11 @@
       "popular": 1850.0
      },
      "fight_15s": {
-      "best": 7112.8,
+      "best": 7106.7,
       "popular": 3119.4
      },
      "sustained_30s": {
-      "best": 13785.6,
+      "best": 13776.9,
       "popular": 5638.7
      }
     },
@@ -366,11 +366,11 @@
       "popular": 2211.1
      },
      "fight_15s": {
-      "best": 11401.5,
+      "best": 11374.9,
       "popular": 3881.0
      },
      "sustained_30s": {
-      "best": 21784.0,
+      "best": 21748.2,
       "popular": 6939.4
      }
     },
@@ -380,11 +380,11 @@
       "popular": 2642.5
      },
      "fight_15s": {
-      "best": 22475.9,
+      "best": 21798.6,
       "popular": 4626.4
      },
      "sustained_30s": {
-      "best": 32479.8,
+      "best": 32382.8,
       "popular": 8511.8
      }
     }
@@ -410,57 +410,57 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 2014.4,
+      "best": 1994.3,
       "popular": 1166.9
      },
      "fight_15s": {
-      "best": 3451.4,
+      "best": 3335.4,
       "popular": 2144.2
      },
      "sustained_30s": {
-      "best": 5633.1,
+      "best": 5635.5,
       "popular": 3537.4
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2700.6,
+      "best": 2634.8,
       "popular": 1692.6
      },
      "fight_15s": {
-      "best": 5616.2,
+      "best": 5593.7,
       "popular": 2856.4
      },
      "sustained_30s": {
-      "best": 9821.5,
+      "best": 9832.5,
       "popular": 4787.7
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3605.0,
-      "popular": 2107.5
+      "best": 3621.4,
+      "popular": 2352.4
      },
      "fight_15s": {
-      "best": 7677.3,
-      "popular": 3492.8
+      "best": 7996.2,
+      "popular": 4861.8
      },
      "sustained_30s": {
-      "best": 15316.4,
-      "popular": 5401.6
+      "best": 14947.8,
+      "popular": 8416.8
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4795.5,
+      "best": 4790.6,
       "popular": 3062.2
      },
      "fight_15s": {
-      "best": 10705.2,
+      "best": 10678.4,
       "popular": 6556.9
      },
      "sustained_30s": {
-      "best": 21025.6,
+      "best": 21249.3,
       "popular": 9128.2
      }
     }
@@ -472,11 +472,11 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 499.6,
+      "best": 486.1,
       "popular": 193.1
      },
      "fight_15s": {
-      "best": 1595.1,
+      "best": 1591.8,
       "popular": 875.6
      },
      "sustained_30s": {
@@ -486,58 +486,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1087.1,
+      "best": 1080.7,
       "popular": 385.2
      },
      "fight_15s": {
-      "best": 3418.6,
+      "best": 3398.0,
       "popular": 1682.6
      },
      "sustained_30s": {
-      "best": 4781.6,
+      "best": 4771.3,
       "popular": 2892.1
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2141.0,
+      "best": 2139.9,
       "popular": 796.5
      },
      "fight_15s": {
-      "best": 6199.3,
+      "best": 6188.7,
       "popular": 3732.2
      },
      "sustained_30s": {
-      "best": 8736.5,
+      "best": 8740.4,
       "popular": 5719.0
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2850.1,
+      "best": 2845.5,
       "popular": 957.3
      },
      "fight_15s": {
-      "best": 11721.6,
+      "best": 11338.9,
       "popular": 4512.0
      },
      "sustained_30s": {
-      "best": 15120.8,
+      "best": 14751.6,
       "popular": 7623.6
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4377.6,
-      "popular": 1569.9
+      "best": 4274.8,
+      "popular": 1711.2
      },
      "fight_15s": {
-      "best": 15794.7,
-      "popular": 7025.1
+      "best": 15748.2,
+      "popular": 6746.2
      },
      "sustained_30s": {
       "best": 21328.8,
-      "popular": 11853.0
+      "popular": 11012.5
      }
     }
    }
@@ -552,67 +552,67 @@
       "popular": 999.9
      },
      "fight_15s": {
-      "best": 2379.0,
+      "best": 2370.5,
       "popular": 2004.8
      },
      "sustained_30s": {
-      "best": 4618.2,
+      "best": 4490.7,
       "popular": 3739.9
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 2412.7,
+      "best": 2406.4,
       "popular": 1786.2
      },
      "fight_15s": {
-      "best": 4620.6,
+      "best": 4593.4,
       "popular": 3300.7
      },
      "sustained_30s": {
-      "best": 8557.6,
+      "best": 8563.1,
       "popular": 6211.4
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 5757.8,
-      "popular": 2704.8
+      "best": 5757.0,
+      "popular": 2704.0
      },
      "fight_15s": {
-      "best": 7997.3,
-      "popular": 4224.5
+      "best": 7993.9,
+      "popular": 4223.7
      },
      "sustained_30s": {
-      "best": 14856.2,
-      "popular": 9175.2
+      "best": 14847.2,
+      "popular": 9173.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 7808.6,
-      "popular": 3112.2
+      "best": 7805.9,
+      "popular": 3109.2
      },
      "fight_15s": {
-      "best": 11863.7,
-      "popular": 5267.4
+      "best": 11848.3,
+      "popular": 5264.4
      },
      "sustained_30s": {
-      "best": 19150.9,
-      "popular": 11103.6
+      "best": 19112.0,
+      "popular": 11308.4
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 13627.9,
+      "best": 14072.1,
       "popular": 3844.7
      },
      "fight_15s": {
-      "best": 30594.0,
+      "best": 28974.4,
       "popular": 8024.2
      },
      "sustained_30s": {
-      "best": 59637.0,
+      "best": 59277.2,
       "popular": 14538.0
      }
     }
@@ -638,44 +638,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1611.8,
-      "popular": 822.4
+      "best": 1612.2,
+      "popular": 826.1
      },
      "fight_15s": {
-      "best": 2997.3,
-      "popular": 1658.7
+      "best": 3056.8,
+      "popular": 1691.4
      },
      "sustained_30s": {
-      "best": 4862.5,
-      "popular": 2379.5
+      "best": 4864.4,
+      "popular": 2451.5
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2334.7,
-      "popular": 930.6
+      "best": 2287.7,
+      "popular": 899.0
      },
      "fight_15s": {
-      "best": 4644.9,
-      "popular": 2246.7
+      "best": 4406.3,
+      "popular": 1741.2
      },
      "sustained_30s": {
-      "best": 7061.1,
-      "popular": 3319.9
+      "best": 7006.0,
+      "popular": 2314.5
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3846.7,
-      "popular": 1751.1
+      "best": 3821.2,
+      "popular": 1745.7
      },
      "fight_15s": {
-      "best": 7560.5,
-      "popular": 2562.4
+      "best": 7470.8,
+      "popular": 2557.0
      },
      "sustained_30s": {
-      "best": 10666.0,
-      "popular": 3095.7
+      "best": 10725.3,
+      "popular": 3090.3
      }
     },
     "50000": {
@@ -684,7 +684,7 @@
       "popular": 1886.7
      },
      "fight_15s": {
-      "best": 10427.0,
+      "best": 10168.1,
       "popular": 3092.5
      },
      "sustained_30s": {
@@ -700,7 +700,7 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 1075.1,
+      "best": 1065.0,
       "popular": 655.9
      },
      "fight_15s": {
@@ -714,11 +714,11 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1780.9,
+      "best": 1781.7,
       "popular": 916.4
      },
      "fight_15s": {
-      "best": 2865.3,
+      "best": 3171.1,
       "popular": 1684.2
      },
      "sustained_30s": {
@@ -728,30 +728,30 @@
     },
     "27000": {
      "burst_5s": {
-      "best": 3523.1,
+      "best": 3447.7,
       "popular": 1362.7
      },
      "fight_15s": {
-      "best": 5314.4,
+      "best": 5450.4,
       "popular": 2871.6
      },
      "sustained_30s": {
-      "best": 10105.6,
+      "best": 9840.8,
       "popular": 5735.9
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 5123.0,
-      "popular": 1948.5
+      "best": 4975.1,
+      "popular": 2081.4
      },
      "fight_15s": {
-      "best": 8654.5,
-      "popular": 4253.2
+      "best": 8616.2,
+      "popular": 5277.5
      },
      "sustained_30s": {
-      "best": 15010.9,
-      "popular": 8208.1
+      "best": 14912.1,
+      "popular": 11408.1
      }
     },
     "50000": {
@@ -760,11 +760,11 @@
       "popular": 2966.0
      },
      "fight_15s": {
-      "best": 14258.6,
+      "best": 13368.4,
       "popular": 7163.7
      },
      "sustained_30s": {
-      "best": 21054.1,
+      "best": 20626.8,
       "popular": 15186.7
      }
     }
@@ -794,11 +794,11 @@
       "popular": 910.4
      },
      "fight_15s": {
-      "best": 3525.1,
+      "best": 3526.5,
       "popular": 1711.1
      },
      "sustained_30s": {
-      "best": 6545.5,
+      "best": 6548.2,
       "popular": 3603.8
      }
     },
@@ -808,26 +808,26 @@
       "popular": 1448.5
      },
      "fight_15s": {
-      "best": 5351.4,
+      "best": 5483.7,
       "popular": 2626.0
      },
      "sustained_30s": {
-      "best": 9905.6,
+      "best": 9802.6,
       "popular": 5066.6
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 5084.0,
-      "popular": 1784.8
+      "best": 3403.6,
+      "popular": 1992.5
      },
      "fight_15s": {
-      "best": 7536.8,
-      "popular": 3345.2
+      "best": 7223.7,
+      "popular": 4000.3
      },
      "sustained_30s": {
-      "best": 14052.6,
-      "popular": 5778.4
+      "best": 14038.4,
+      "popular": 6864.5
      }
     },
     "50000": {
@@ -836,11 +836,11 @@
       "popular": 1903.5
      },
      "fight_15s": {
-      "best": 11141.0,
+      "best": 10884.0,
       "popular": 3244.1
      },
      "sustained_30s": {
-      "best": 18973.5,
+      "best": 19016.7,
       "popular": 5614.6
      }
     }
@@ -866,44 +866,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1770.4,
+      "best": 1792.3,
       "popular": 988.9
      },
      "fight_15s": {
-      "best": 3354.4,
+      "best": 3390.6,
       "popular": 2034.5
      },
      "sustained_30s": {
-      "best": 5689.4,
+      "best": 6032.8,
       "popular": 3011.7
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2240.7,
-      "popular": 1608.2
+      "best": 2240.0,
+      "popular": 1607.6
      },
      "fight_15s": {
-      "best": 5212.3,
-      "popular": 3090.6
+      "best": 5210.7,
+      "popular": 3089.8
      },
      "sustained_30s": {
-      "best": 10331.2,
-      "popular": 4939.2
+      "best": 10327.6,
+      "popular": 4937.7
      }
     },
     "37000": {
      "burst_5s": {
       "best": 3525.8,
-      "popular": 1767.5
+      "popular": 1765.1
      },
      "fight_15s": {
-      "best": 8007.1,
-      "popular": 3237.0
+      "best": 7989.6,
+      "popular": 3233.7
      },
      "sustained_30s": {
-      "best": 16064.2,
-      "popular": 6012.0
+      "best": 15647.5,
+      "popular": 6006.5
      }
     },
     "50000": {
@@ -932,54 +932,54 @@
       "popular": 551.3
      },
      "fight_15s": {
-      "best": 1665.3,
+      "best": 1741.0,
       "popular": 1197.1
      },
      "sustained_30s": {
-      "best": 3150.1,
+      "best": 3198.2,
       "popular": 2607.6
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 1630.2,
+      "best": 1630.6,
       "popular": 842.0
      },
      "fight_15s": {
-      "best": 2934.8,
+      "best": 2921.0,
       "popular": 1905.6
      },
      "sustained_30s": {
-      "best": 5486.1,
+      "best": 5489.1,
       "popular": 3781.8
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2296.4,
+      "best": 2295.6,
       "popular": 949.6
      },
      "fight_15s": {
-      "best": 4732.1,
+      "best": 4723.2,
       "popular": 2122.5
      },
      "sustained_30s": {
-      "best": 8501.5,
+      "best": 8497.6,
       "popular": 4154.0
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3292.5,
-      "popular": 1089.3
+      "best": 3255.2,
+      "popular": 1088.7
      },
      "fight_15s": {
-      "best": 6490.7,
-      "popular": 2513.2
+      "best": 6478.0,
+      "popular": 2511.9
      },
      "sustained_30s": {
-      "best": 11381.3,
-      "popular": 5416.6
+      "best": 11362.3,
+      "popular": 5409.7
      }
     },
     "50000": {
@@ -988,11 +988,11 @@
       "popular": 1154.3
      },
      "fight_15s": {
-      "best": 9114.8,
+      "best": 9088.7,
       "popular": 2657.7
      },
      "sustained_30s": {
-      "best": 14795.1,
+      "best": 14659.7,
       "popular": 5771.3
      }
     }
@@ -1018,43 +1018,43 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 2576.1,
+      "best": 2576.6,
       "popular": 1546.1
      },
      "fight_15s": {
-      "best": 3877.6,
+      "best": 3879.2,
       "popular": 2177.7
      },
      "sustained_30s": {
-      "best": 6378.6,
+      "best": 6381.4,
       "popular": 3819.9
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 4236.2,
+      "best": 4235.4,
       "popular": 1821.4
      },
      "fight_15s": {
-      "best": 5484.8,
+      "best": 5482.2,
       "popular": 2409.3
      },
      "sustained_30s": {
-      "best": 8922.8,
+      "best": 9490.6,
       "popular": 4461.5
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 6436.5,
+      "best": 6428.1,
       "popular": 2112.6
      },
      "fight_15s": {
-      "best": 7352.2,
+      "best": 7524.5,
       "popular": 3448.3
      },
      "sustained_30s": {
-      "best": 13886.0,
+      "best": 13842.2,
       "popular": 5388.5
      }
     },
@@ -1080,7 +1080,7 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 1090.3,
+      "best": 1113.2,
       "popular": 747.4
      },
      "fight_15s": {
@@ -1094,57 +1094,57 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1685.1,
-      "popular": 1197.8
+      "best": 1711.6,
+      "popular": 1223.1
      },
      "fight_15s": {
-      "best": 3633.4,
-      "popular": 1973.7
+      "best": 3694.3,
+      "popular": 2032.2
      },
      "sustained_30s": {
-      "best": 5811.2,
-      "popular": 2867.0
+      "best": 6374.0,
+      "popular": 3097.4
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2523.7,
-      "popular": 1790.8
+      "best": 2508.9,
+      "popular": 1790.1
      },
      "fight_15s": {
-      "best": 5662.4,
-      "popular": 3757.6
+      "best": 5843.1,
+      "popular": 3751.5
      },
      "sustained_30s": {
-      "best": 10253.3,
-      "popular": 5290.8
+      "best": 10374.5,
+      "popular": 5284.2
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3433.2,
-      "popular": 2133.5
+      "best": 3404.0,
+      "popular": 2131.1
      },
      "fight_15s": {
-      "best": 7962.7,
-      "popular": 4589.2
+      "best": 7924.3,
+      "popular": 4566.6
      },
      "sustained_30s": {
-      "best": 14684.6,
-      "popular": 7044.4
+      "best": 14951.4,
+      "popular": 7019.5
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4713.2,
+      "best": 5415.8,
       "popular": 2469.8
      },
      "fight_15s": {
-      "best": 10710.0,
+      "best": 11734.9,
       "popular": 5074.8
      },
      "sustained_30s": {
-      "best": 21247.2,
+      "best": 22141.9,
       "popular": 6901.3
      }
     }
@@ -1170,43 +1170,43 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1876.3,
+      "best": 1869.0,
       "popular": 940.9
      },
      "fight_15s": {
-      "best": 3073.5,
+      "best": 3090.6,
       "popular": 1567.8
      },
      "sustained_30s": {
-      "best": 5545.8,
+      "best": 5548.1,
       "popular": 3043.9
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3218.0,
+      "best": 3216.9,
       "popular": 1136.8
      },
      "fight_15s": {
-      "best": 4966.3,
+      "best": 4961.0,
       "popular": 1901.7
      },
      "sustained_30s": {
-      "best": 8928.4,
+      "best": 9147.3,
       "popular": 3920.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4348.4,
+      "best": 4343.5,
       "popular": 1249.7
      },
      "fight_15s": {
-      "best": 8152.0,
+      "best": 8139.5,
       "popular": 2084.0
      },
      "sustained_30s": {
-      "best": 13991.3,
+      "best": 14024.9,
       "popular": 4269.5
      }
     },
@@ -1216,11 +1216,11 @@
       "popular": 2039.2
      },
      "fight_15s": {
-      "best": 12020.1,
+      "best": 11828.3,
       "popular": 4012.2
      },
      "sustained_30s": {
-      "best": 20269.5,
+      "best": 18818.6,
       "popular": 7215.0
      }
     }
@@ -1246,49 +1246,49 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 2420.9,
-      "popular": 1319.2
+      "best": 2386.6,
+      "popular": 1320.0
      },
      "fight_15s": {
-      "best": 6438.0,
-      "popular": 4356.4
+      "best": 6444.0,
+      "popular": 4360.1
      },
      "sustained_30s": {
-      "best": 11762.9,
-      "popular": 7544.2
+      "best": 11769.7,
+      "popular": 7548.1
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3978.8,
-      "popular": 1979.9
+      "best": 3973.5,
+      "popular": 1978.6
      },
      "fight_15s": {
-      "best": 10169.3,
-      "popular": 5707.8
+      "best": 10118.5,
+      "popular": 5702.3
      },
      "sustained_30s": {
-      "best": 19180.8,
-      "popular": 10118.1
+      "best": 19164.9,
+      "popular": 10112.4
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4966.7,
-      "popular": 2297.0
+      "best": 4943.4,
+      "popular": 2292.3
      },
      "fight_15s": {
-      "best": 13832.8,
-      "popular": 5876.8
+      "best": 13452.1,
+      "popular": 5858.1
      },
      "sustained_30s": {
-      "best": 25771.9,
-      "popular": 9479.0
+      "best": 28102.1,
+      "popular": 9459.3
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 6648.1,
+      "best": 6598.2,
       "popular": 2391.3
      },
      "fight_15s": {
@@ -1322,58 +1322,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1484.5,
+      "best": 1447.9,
       "popular": 460.7
      },
      "fight_15s": {
-      "best": 2603.2,
+      "best": 2605.3,
       "popular": 1478.8
      },
      "sustained_30s": {
-      "best": 4327.0,
+      "best": 4329.2,
       "popular": 2437.3
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2341.6,
+      "best": 2340.3,
       "popular": 822.2
      },
      "fight_15s": {
-      "best": 4627.2,
+      "best": 4633.7,
       "popular": 2161.1
      },
      "sustained_30s": {
-      "best": 7623.4,
+      "best": 7615.3,
       "popular": 3470.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3114.1,
-      "popular": 1283.9
+      "best": 3109.1,
+      "popular": 1282.6
      },
      "fight_15s": {
-      "best": 7027.3,
-      "popular": 3842.9
+      "best": 7012.5,
+      "popular": 3837.3
      },
      "sustained_30s": {
-      "best": 11471.7,
-      "popular": 6017.4
+      "best": 11442.6,
+      "popular": 6006.8
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4384.3,
-      "popular": 1534.3
+      "best": 4045.7,
+      "popular": 1887.3
      },
      "fight_15s": {
-      "best": 9904.1,
-      "popular": 4724.0
+      "best": 11207.8,
+      "popular": 5123.5
      },
      "sustained_30s": {
       "best": 16447.4,
-      "popular": 7187.8
+      "popular": 7516.3
      }
     }
    }
@@ -1398,44 +1398,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1636.6,
+      "best": 1637.5,
       "popular": 643.4
      },
      "fight_15s": {
-      "best": 3396.4,
+      "best": 3397.8,
       "popular": 1813.2
      },
      "sustained_30s": {
-      "best": 5337.3,
+      "best": 5289.5,
       "popular": 3054.8
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2296.8,
+      "best": 2295.4,
       "popular": 885.0
      },
      "fight_15s": {
-      "best": 5859.1,
+      "best": 5856.0,
       "popular": 2340.7
      },
      "sustained_30s": {
-      "best": 8777.4,
+      "best": 8458.0,
       "popular": 3773.7
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2766.9,
-      "popular": 1033.1
+      "best": 2761.6,
+      "popular": 1032.5
      },
      "fight_15s": {
-      "best": 8374.0,
-      "popular": 3672.9
+      "best": 8354.3,
+      "popular": 3666.8
      },
      "sustained_30s": {
-      "best": 12132.9,
-      "popular": 6708.4
+      "best": 12089.6,
+      "popular": 6688.0
      }
     },
     "50000": {
@@ -1444,11 +1444,11 @@
       "popular": 1232.4
      },
      "fight_15s": {
-      "best": 12726.2,
+      "best": 12481.7,
       "popular": 4604.4
      },
      "sustained_30s": {
-      "best": 17224.9,
+      "best": 17610.3,
       "popular": 7356.1
      }
     }
@@ -1474,7 +1474,7 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1500.4,
+      "best": 1500.9,
       "popular": 997.7
      },
      "fight_15s": {
@@ -1482,36 +1482,36 @@
       "popular": 2299.6
      },
      "sustained_30s": {
-      "best": 5246.2,
+      "best": 5248.3,
       "popular": 3973.0
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2515.7,
+      "best": 2514.0,
       "popular": 1284.9
      },
      "fight_15s": {
-      "best": 4385.0,
+      "best": 4234.2,
       "popular": 2778.8
      },
      "sustained_30s": {
-      "best": 7974.2,
+      "best": 7970.0,
       "popular": 5080.1
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3194.3,
-      "popular": 1774.9
+      "best": 3232.4,
+      "popular": 1772.9
      },
      "fight_15s": {
-      "best": 6541.7,
-      "popular": 3627.3
+      "best": 6520.7,
+      "popular": 3624.2
      },
      "sustained_30s": {
-      "best": 11720.6,
-      "popular": 6772.2
+      "best": 11374.3,
+      "popular": 6745.6
      }
     },
     "50000": {
@@ -1520,7 +1520,7 @@
       "popular": 2455.3
      },
      "fight_15s": {
-      "best": 10377.7,
+      "best": 10716.5,
       "popular": 5156.2
      },
      "sustained_30s": {
@@ -1550,44 +1550,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1765.4,
+      "best": 1765.7,
       "popular": 1154.8
      },
      "fight_15s": {
-      "best": 3697.2,
+      "best": 3698.6,
       "popular": 2550.1
      },
      "sustained_30s": {
-      "best": 7222.5,
+      "best": 7217.7,
       "popular": 4774.6
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2455.9,
-      "popular": 1467.9
+      "best": 2426.9,
+      "popular": 1467.4
      },
      "fight_15s": {
-      "best": 5677.5,
-      "popular": 3116.5
+      "best": 5674.6,
+      "popular": 3115.6
      },
      "sustained_30s": {
-      "best": 11374.9,
-      "popular": 5720.2
+      "best": 11366.4,
+      "popular": 5718.8
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3651.6,
-      "popular": 1938.1
+      "best": 3646.2,
+      "popular": 1934.3
      },
      "fight_15s": {
-      "best": 7652.3,
-      "popular": 4206.2
+      "best": 7635.6,
+      "popular": 4197.4
      },
      "sustained_30s": {
-      "best": 14222.7,
-      "popular": 7519.9
+      "best": 13904.5,
+      "popular": 7504.5
      }
     },
     "50000": {
@@ -1626,44 +1626,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1410.3,
+      "best": 1410.7,
       "popular": 898.2
      },
      "fight_15s": {
-      "best": 3332.7,
+      "best": 3320.9,
       "popular": 2316.5
      },
      "sustained_30s": {
-      "best": 5545.5,
+      "best": 5518.6,
       "popular": 3783.6
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2140.1,
-      "popular": 1245.8
+      "best": 2139.5,
+      "popular": 1184.7
      },
      "fight_15s": {
-      "best": 4586.0,
-      "popular": 2994.1
+      "best": 4862.0,
+      "popular": 2874.9
      },
      "sustained_30s": {
-      "best": 9047.1,
-      "popular": 5485.1
+      "best": 8778.2,
+      "popular": 5328.8
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2981.2,
-      "popular": 1485.4
+      "best": 2905.5,
+      "popular": 1483.3
      },
      "fight_15s": {
-      "best": 6878.6,
-      "popular": 3506.4
+      "best": 6860.2,
+      "popular": 3503.3
      },
      "sustained_30s": {
-      "best": 12861.7,
-      "popular": 6529.7
+      "best": 12813.7,
+      "popular": 6520.5
      }
     },
     "50000": {
@@ -1688,11 +1688,11 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 1306.1,
+      "best": 1303.0,
       "popular": 679.6
      },
      "fight_15s": {
-      "best": 2038.3,
+      "best": 2020.9,
       "popular": 1377.5
      },
      "sustained_30s": {
@@ -1702,44 +1702,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1852.9,
+      "best": 1853.6,
       "popular": 761.7
      },
      "fight_15s": {
-      "best": 4149.1,
+      "best": 4097.6,
       "popular": 1740.9
      },
      "sustained_30s": {
-      "best": 7516.2,
+      "best": 7535.9,
       "popular": 3770.3
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3631.1,
-      "popular": 1326.1
+      "best": 3559.3,
+      "popular": 1325.4
      },
      "fight_15s": {
-      "best": 7305.3,
-      "popular": 2908.1
+      "best": 7002.1,
+      "popular": 2906.9
      },
      "sustained_30s": {
-      "best": 13205.4,
-      "popular": 6328.9
+      "best": 13200.5,
+      "popular": 6326.6
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4826.6,
-      "popular": 1676.4
+      "best": 4821.3,
+      "popular": 1673.7
      },
      "fight_15s": {
-      "best": 10494.7,
-      "popular": 4397.6
+      "best": 10476.0,
+      "popular": 4392.7
      },
      "sustained_30s": {
-      "best": 19768.7,
-      "popular": 8104.6
+      "best": 18733.1,
+      "popular": 8096.8
      }
     },
     "50000": {
@@ -1752,7 +1752,7 @@
       "popular": 5539.2
      },
      "sustained_30s": {
-      "best": 31248.7,
+      "best": 29270.9,
       "popular": 10674.7
      }
     }
@@ -1778,44 +1778,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1240.2,
+      "best": 1240.6,
       "popular": 421.0
      },
      "fight_15s": {
-      "best": 3402.3,
-      "popular": 2035.2
+      "best": 3396.5,
+      "popular": 2036.1
      },
      "sustained_30s": {
-      "best": 6095.6,
-      "popular": 3450.1
+      "best": 6048.6,
+      "popular": 3452.4
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 1785.9,
+      "best": 1784.8,
       "popular": 509.1
      },
      "fight_15s": {
-      "best": 5317.7,
-      "popular": 2397.1
+      "best": 5235.4,
+      "popular": 2395.8
      },
      "sustained_30s": {
-      "best": 10026.9,
-      "popular": 4176.9
+      "best": 8566.8,
+      "popular": 4173.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2293.5,
-      "popular": 560.7
+      "best": 2319.1,
+      "popular": 585.5
      },
      "fight_15s": {
-      "best": 7490.0,
-      "popular": 3896.1
+      "best": 7013.5,
+      "popular": 4310.2
      },
      "sustained_30s": {
-      "best": 13843.9,
-      "popular": 7899.6
+      "best": 13026.1,
+      "popular": 7791.7
      }
     },
     "50000": {
@@ -1824,7 +1824,7 @@
       "popular": 705.8
      },
      "fight_15s": {
-      "best": 7024.2,
+      "best": 9620.0,
       "popular": 4507.0
      },
      "sustained_30s": {
@@ -1844,68 +1844,68 @@
       "popular": 411.0
      },
      "fight_15s": {
-      "best": 1716.2,
+      "best": 1739.8,
       "popular": 988.9
      },
      "sustained_30s": {
-      "best": 3502.6,
+      "best": 3584.6,
       "popular": 2098.4
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 1368.6,
+      "best": 1328.6,
       "popular": 626.0
      },
      "fight_15s": {
-      "best": 2946.3,
-      "popular": 1552.9
+      "best": 2909.2,
+      "popular": 1552.6
      },
      "sustained_30s": {
-      "best": 6189.8,
-      "popular": 3269.5
+      "best": 6000.3,
+      "popular": 3268.3
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2090.5,
+      "best": 1733.1,
       "popular": 795.1
      },
      "fight_15s": {
-      "best": 4248.6,
-      "popular": 1886.3
+      "best": 4376.5,
+      "popular": 1886.8
      },
      "sustained_30s": {
-      "best": 9649.9,
-      "popular": 4218.5
+      "best": 9465.1,
+      "popular": 4219.0
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2628.4,
+      "best": 2627.8,
       "popular": 938.1
      },
      "fight_15s": {
-      "best": 6606.6,
-      "popular": 2290.8
+      "best": 6624.6,
+      "popular": 2292.5
      },
      "sustained_30s": {
-      "best": 14697.0,
-      "popular": 5375.1
+      "best": 14752.2,
+      "popular": 5378.7
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 3281.2,
-      "popular": 976.6
+      "best": 3464.8,
+      "popular": 993.2
      },
      "fight_15s": {
       "best": 9811.3,
-      "popular": 2902.8
+      "popular": 2946.8
      },
      "sustained_30s": {
-      "best": 23621.8,
-      "popular": 6361.8
+      "best": 22080.1,
+      "popular": 6459.9
      }
     }
    }
@@ -1930,58 +1930,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1564.7,
-      "popular": 1079.2
+      "best": 1542.1,
+      "popular": 1066.4
      },
      "fight_15s": {
-      "best": 3692.9,
-      "popular": 2478.2
+      "best": 3971.2,
+      "popular": 2538.4
      },
      "sustained_30s": {
-      "best": 5276.9,
-      "popular": 3407.0
+      "best": 5426.7,
+      "popular": 3627.7
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2220.1,
-      "popular": 1543.7
+      "best": 2219.5,
+      "popular": 1337.6
      },
      "fight_15s": {
-      "best": 6139.9,
-      "popular": 3348.8
+      "best": 5189.2,
+      "popular": 3210.9
      },
      "sustained_30s": {
-      "best": 8644.6,
-      "popular": 4676.0
+      "best": 8227.8,
+      "popular": 4262.7
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3242.8,
-      "popular": 1894.2
+      "best": 3152.5,
+      "popular": 1892.0
      },
      "fight_15s": {
-      "best": 7478.6,
-      "popular": 4127.1
+      "best": 7468.2,
+      "popular": 4172.9
      },
      "sustained_30s": {
-      "best": 12771.8,
-      "popular": 6905.6
+      "best": 12746.4,
+      "popular": 6939.8
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4453.8,
-      "popular": 2244.7
+      "best": 4130.7,
+      "popular": 2482.7
      },
      "fight_15s": {
-      "best": 12046.5,
-      "popular": 5624.7
+      "best": 11428.5,
+      "popular": 5754.9
      },
      "sustained_30s": {
       "best": 20384.7,
-      "popular": 10424.8
+      "popular": 10890.4
      }
     }
    }
@@ -1992,67 +1992,67 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 1113.8,
+      "best": 1092.1,
       "popular": 746.1
      },
      "fight_15s": {
-      "best": 1888.5,
+      "best": 1893.4,
       "popular": 1168.6
      },
      "sustained_30s": {
-      "best": 3057.7,
+      "best": 3201.3,
       "popular": 2058.4
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 1780.2,
-      "popular": 1061.3
+      "best": 1743.8,
+      "popular": 1061.7
      },
      "fight_15s": {
-      "best": 3402.4,
-      "popular": 1838.8
+      "best": 3369.3,
+      "popular": 1839.4
      },
      "sustained_30s": {
-      "best": 6193.7,
-      "popular": 3339.6
+      "best": 6198.0,
+      "popular": 3340.7
      }
     },
     "27000": {
      "burst_5s": {
       "best": 2687.7,
-      "popular": 1221.8
+      "popular": 1221.3
      },
      "fight_15s": {
-      "best": 5631.0,
-      "popular": 2433.0
+      "best": 5625.0,
+      "popular": 2431.4
      },
      "sustained_30s": {
-      "best": 10933.4,
-      "popular": 4964.1
+      "best": 10923.2,
+      "popular": 4960.2
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3328.6,
-      "popular": 1698.0
+      "best": 3456.9,
+      "popular": 1696.1
      },
      "fight_15s": {
-      "best": 7893.4,
-      "popular": 3327.6
+      "best": 7868.0,
+      "popular": 3321.0
      },
      "sustained_30s": {
-      "best": 15386.3,
-      "popular": 5642.8
+      "best": 15245.5,
+      "popular": 5630.8
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 5675.6,
+      "best": 5573.6,
       "popular": 2221.3
      },
      "fight_15s": {
-      "best": 10293.4,
+      "best": 10104.7,
       "popular": 4415.1
      },
      "sustained_30s": {
@@ -2068,7 +2068,7 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 958.9,
+      "best": 1039.4,
       "popular": 698.1
      },
      "fight_15s": {
@@ -2082,44 +2082,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1868.0,
-      "popular": 1139.8
+      "best": 1868.9,
+      "popular": 1140.2
      },
      "fight_15s": {
-      "best": 4122.2,
-      "popular": 2566.9
+      "best": 4126.1,
+      "popular": 2567.7
      },
      "sustained_30s": {
-      "best": 7622.5,
-      "popular": 4663.9
+      "best": 7612.2,
+      "popular": 4665.5
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3146.3,
-      "popular": 1520.0
+      "best": 3144.5,
+      "popular": 1518.8
      },
      "fight_15s": {
-      "best": 5823.2,
-      "popular": 3115.0
+      "best": 6219.4,
+      "popular": 3113.2
      },
      "sustained_30s": {
-      "best": 11686.1,
-      "popular": 5590.2
+      "best": 11673.4,
+      "popular": 5586.8
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4055.2,
-      "popular": 1985.0
+      "best": 4026.5,
+      "popular": 1838.4
      },
      "fight_15s": {
-      "best": 8138.0,
-      "popular": 3790.5
+      "best": 7583.0,
+      "popular": 3872.3
      },
      "sustained_30s": {
-      "best": 16077.3,
-      "popular": 6895.5
+      "best": 15933.1,
+      "popular": 6780.8
      }
     },
     "50000": {
@@ -2128,7 +2128,7 @@
       "popular": 2152.3
      },
      "fight_15s": {
-      "best": 11173.2,
+      "best": 10973.6,
       "popular": 4074.6
      },
      "sustained_30s": {
@@ -2144,63 +2144,63 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 2086.9,
+      "best": 2083.3,
       "popular": 1698.5
      },
      "fight_15s": {
-      "best": 3284.3,
+      "best": 3252.4,
       "popular": 2440.8
      },
      "sustained_30s": {
-      "best": 4891.0,
+      "best": 4806.1,
       "popular": 3632.3
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 2993.8,
+      "best": 3000.7,
       "popular": 2048.6
      },
      "fight_15s": {
-      "best": 4959.3,
+      "best": 5046.6,
       "popular": 2833.5
      },
      "sustained_30s": {
-      "best": 8181.6,
+      "best": 8125.2,
       "popular": 4316.3
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 5632.1,
+      "best": 5749.4,
       "popular": 2546.0
      },
      "fight_15s": {
-      "best": 7661.0,
+      "best": 7656.1,
       "popular": 3603.7
      },
      "sustained_30s": {
-      "best": 10744.0,
+      "best": 10735.9,
       "popular": 5554.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 7328.9,
+      "best": 7060.2,
       "popular": 2754.8
      },
      "fight_15s": {
-      "best": 10471.5,
+      "best": 10380.0,
       "popular": 3856.7
      },
      "sustained_30s": {
-      "best": 15432.3,
+      "best": 15420.6,
       "popular": 6233.7
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 11343.0,
+      "best": 11579.4,
       "popular": 3964.2
      },
      "fight_15s": {
@@ -2208,7 +2208,7 @@
       "popular": 6227.3
      },
      "sustained_30s": {
-      "best": 27696.4,
+      "best": 27401.2,
       "popular": 10570.3
      }
     }
@@ -2224,7 +2224,7 @@
       "popular": 294.7
      },
      "fight_15s": {
-      "best": 1599.1,
+      "best": 1638.6,
       "popular": 1062.2
      },
      "sustained_30s": {
@@ -2234,58 +2234,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1270.2,
+      "best": 1270.6,
       "popular": 414.7
      },
      "fight_15s": {
-      "best": 2937.9,
+      "best": 2940.4,
       "popular": 1431.2
      },
      "sustained_30s": {
-      "best": 5635.0,
+      "best": 5637.7,
       "popular": 3103.2
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2157.9,
+      "best": 2156.5,
       "popular": 501.2
      },
      "fight_15s": {
-      "best": 4985.1,
+      "best": 4832.5,
       "popular": 1585.2
      },
      "sustained_30s": {
-      "best": 10029.5,
+      "best": 10018.8,
       "popular": 3339.4
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2785.3,
+      "best": 2751.6,
       "popular": 562.0
      },
      "fight_15s": {
-      "best": 6932.4,
+      "best": 6559.4,
       "popular": 2563.5
      },
      "sustained_30s": {
-      "best": 13650.0,
+      "best": 13236.9,
       "popular": 5769.5
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 3792.5,
-      "popular": 649.0
+      "best": 4084.7,
+      "popular": 585.5
      },
      "fight_15s": {
-      "best": 10410.9,
-      "popular": 3050.4
+      "best": 10470.7,
+      "popular": 2922.6
      },
      "sustained_30s": {
-      "best": 19226.5,
-      "popular": 6962.4
+      "best": 19573.5,
+      "popular": 6847.4
      }
     }
    }
@@ -2310,43 +2310,43 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1921.8,
+      "best": 1800.3,
       "popular": 1016.2
      },
      "fight_15s": {
-      "best": 3830.6,
+      "best": 3833.5,
       "popular": 1675.1
      },
      "sustained_30s": {
-      "best": 6753.1,
+      "best": 6755.7,
       "popular": 2725.3
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2881.7,
+      "best": 2880.6,
       "popular": 1168.2
      },
      "fight_15s": {
-      "best": 5614.7,
+      "best": 5608.7,
       "popular": 2458.3
      },
      "sustained_30s": {
-      "best": 10547.7,
+      "best": 10544.1,
       "popular": 4249.2
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4292.8,
+      "best": 4214.4,
       "popular": 1434.1
      },
      "fight_15s": {
-      "best": 7765.7,
+      "best": 7670.7,
       "popular": 2629.3
      },
      "sustained_30s": {
-      "best": 13997.3,
+      "best": 13961.5,
       "popular": 4299.3
      }
     },
@@ -2360,7 +2360,7 @@
       "popular": 3975.9
      },
      "sustained_30s": {
-      "best": 20497.5,
+      "best": 20352.5,
       "popular": 7054.7
      }
     }
@@ -2372,7 +2372,7 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 637.2,
+      "best": 630.1,
       "popular": 342.7
      },
      "fight_15s": {
@@ -2386,58 +2386,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1032.7,
+      "best": 1027.4,
       "popular": 482.8
      },
      "fight_15s": {
-      "best": 2478.9,
+      "best": 2479.4,
       "popular": 1639.3
      },
      "sustained_30s": {
-      "best": 5228.2,
+      "best": 5182.0,
       "popular": 3086.4
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 1496.2,
-      "popular": 759.7
+      "best": 1497.0,
+      "popular": 809.8
      },
      "fight_15s": {
-      "best": 3580.6,
-      "popular": 2051.1
+      "best": 3399.5,
+      "popular": 2113.3
      },
      "sustained_30s": {
-      "best": 7928.3,
-      "popular": 3688.0
+      "best": 7537.5,
+      "popular": 3683.8
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2105.8,
-      "popular": 806.9
+      "best": 2077.5,
+      "popular": 805.0
      },
      "fight_15s": {
-      "best": 4338.2,
-      "popular": 2163.0
+      "best": 4329.8,
+      "popular": 2159.8
      },
      "sustained_30s": {
-      "best": 10571.8,
-      "popular": 4244.1
+      "best": 10892.5,
+      "popular": 4238.6
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 3091.5,
-      "popular": 1004.4
+      "best": 3039.4,
+      "popular": 1136.4
      },
      "fight_15s": {
-      "best": 5845.9,
-      "popular": 2689.2
+      "best": 6059.5,
+      "popular": 3014.7
      },
      "sustained_30s": {
-      "best": 13520.9,
-      "popular": 5329.5
+      "best": 13876.3,
+      "popular": 5965.6
      }
     }
    }
@@ -2466,39 +2466,39 @@
       "popular": 1394.0
      },
      "fight_15s": {
-      "best": 4534.7,
+      "best": 4527.1,
       "popular": 2522.0
      },
      "sustained_30s": {
-      "best": 7988.0,
+      "best": 7988.5,
       "popular": 4676.8
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3921.4,
+      "best": 3920.5,
       "popular": 2121.1
      },
      "fight_15s": {
-      "best": 6491.2,
+      "best": 6450.4,
       "popular": 4236.4
      },
      "sustained_30s": {
-      "best": 12035.1,
+      "best": 12001.4,
       "popular": 6845.9
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 5141.2,
+      "best": 5138.1,
       "popular": 2335.8
      },
      "fight_15s": {
-      "best": 8549.4,
+      "best": 8739.0,
       "popular": 4905.7
      },
      "sustained_30s": {
-      "best": 16616.0,
+      "best": 16872.4,
       "popular": 7815.9
      }
     },
@@ -2532,50 +2532,50 @@
       "popular": 1503.3
      },
      "sustained_30s": {
-      "best": 3400.8,
+      "best": 3369.4,
       "popular": 2537.6
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 1849.7,
-      "popular": 1288.5
+      "best": 1850.1,
+      "popular": 1225.3
      },
      "fight_15s": {
-      "best": 3896.8,
-      "popular": 2721.8
+      "best": 3899.8,
+      "popular": 2850.3
      },
      "sustained_30s": {
-      "best": 6517.5,
-      "popular": 4753.6
+      "best": 6520.7,
+      "popular": 4877.0
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3039.3,
-      "popular": 1738.1
+      "best": 3113.9,
+      "popular": 1737.7
      },
      "fight_15s": {
-      "best": 6423.3,
-      "popular": 4130.2
+      "best": 6380.2,
+      "popular": 4128.2
      },
      "sustained_30s": {
-      "best": 11710.6,
-      "popular": 7299.2
+      "best": 11702.3,
+      "popular": 7295.3
      }
     },
     "37000": {
      "burst_5s": {
       "best": 4254.6,
-      "popular": 2131.0
+      "popular": 2128.8
      },
      "fight_15s": {
-      "best": 9263.6,
-      "popular": 5860.7
+      "best": 9340.1,
+      "popular": 5851.3
      },
      "sustained_30s": {
-      "best": 15168.2,
-      "popular": 10532.3
+      "best": 15346.5,
+      "popular": 10513.7
      }
     },
     "50000": {
@@ -2588,7 +2588,7 @@
       "popular": 8350.6
      },
      "sustained_30s": {
-      "best": 20061.2,
+      "best": 19332.1,
       "popular": 16084.4
      }
     }
@@ -2614,57 +2614,57 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1717.4,
+      "best": 1665.2,
       "popular": 1142.5
      },
      "fight_15s": {
-      "best": 3287.9,
+      "best": 3167.0,
       "popular": 1984.9
      },
      "sustained_30s": {
-      "best": 5669.3,
+      "best": 5654.5,
       "popular": 3596.4
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2737.5,
-      "popular": 1579.8
+      "best": 2735.8,
+      "popular": 1493.1
      },
      "fight_15s": {
-      "best": 4766.3,
-      "popular": 3186.4
+      "best": 4872.5,
+      "popular": 2719.3
      },
      "sustained_30s": {
-      "best": 8216.0,
-      "popular": 5669.9
+      "best": 8134.0,
+      "popular": 4815.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4541.4,
-      "popular": 1816.9
+      "best": 4308.8,
+      "popular": 1814.7
      },
      "fight_15s": {
-      "best": 6707.9,
-      "popular": 3699.3
+      "best": 6731.9,
+      "popular": 3695.6
      },
      "sustained_30s": {
-      "best": 11582.5,
-      "popular": 6339.5
+      "best": 12161.0,
+      "popular": 6334.0
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 7957.1,
+      "best": 7732.5,
       "popular": 3413.0
      },
      "fight_15s": {
-      "best": 12969.7,
+      "best": 12711.1,
       "popular": 5413.8
      },
      "sustained_30s": {
-      "best": 19000.5,
+      "best": 19146.3,
       "popular": 10059.4
      }
     }
@@ -2690,44 +2690,44 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1861.6,
-      "popular": 650.2
+      "best": 1807.4,
+      "popular": 650.3
      },
      "fight_15s": {
-      "best": 3599.1,
-      "popular": 1746.2
+      "best": 3517.3,
+      "popular": 1746.7
      },
      "sustained_30s": {
-      "best": 5436.2,
-      "popular": 3096.1
+      "best": 5286.9,
+      "popular": 3097.1
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2432.4,
-      "popular": 1009.6
+      "best": 2431.2,
+      "popular": 1009.0
      },
      "fight_15s": {
-      "best": 5320.5,
-      "popular": 2923.1
+      "best": 5317.8,
+      "popular": 2922.1
      },
      "sustained_30s": {
-      "best": 8563.2,
-      "popular": 5182.8
+      "best": 8524.5,
+      "popular": 5167.2
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4077.6,
-      "popular": 1378.1
+      "best": 3985.5,
+      "popular": 1405.0
      },
      "fight_15s": {
-      "best": 7969.1,
-      "popular": 4515.4
+      "best": 7990.5,
+      "popular": 4397.6
      },
      "sustained_30s": {
-      "best": 14457.5,
-      "popular": 8041.8
+      "best": 14841.8,
+      "popular": 7930.6
      }
     },
     "50000": {
@@ -2740,7 +2740,7 @@
       "popular": 5771.6
      },
      "sustained_30s": {
-      "best": 20204.9,
+      "best": 19852.6,
       "popular": 10438.4
      }
     }
@@ -2752,63 +2752,63 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 661.5,
-      "popular": 119.1
+      "best": 683.5,
+      "popular": 148.6
      },
      "fight_15s": {
-      "best": 1245.6,
-      "popular": 578.0
+      "best": 1249.4,
+      "popular": 613.6
      },
      "sustained_30s": {
       "best": 2184.8,
-      "popular": 1033.9
+      "popular": 1082.3
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 1276.6,
+      "best": 1266.2,
       "popular": 251.8
      },
      "fight_15s": {
-      "best": 2235.8,
+      "best": 2237.6,
       "popular": 788.9
      },
      "sustained_30s": {
-      "best": 3910.1,
+      "best": 3913.3,
       "popular": 1428.5
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 1722.8,
-      "popular": 482.0
+      "best": 1721.7,
+      "popular": 481.5
      },
      "fight_15s": {
-      "best": 3405.3,
-      "popular": 1217.6
+      "best": 3419.2,
+      "popular": 1216.8
      },
      "sustained_30s": {
-      "best": 5977.9,
-      "popular": 2012.5
+      "best": 6053.9,
+      "popular": 2011.4
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2122.6,
-      "popular": 539.4
+      "best": 2133.9,
+      "popular": 537.5
      },
      "fight_15s": {
-      "best": 4932.1,
-      "popular": 1541.9
+      "best": 4839.8,
+      "popular": 1538.6
      },
      "sustained_30s": {
-      "best": 9347.8,
-      "popular": 2178.6
+      "best": 9108.1,
+      "popular": 2174.7
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 3223.1,
+      "best": 3160.2,
       "popular": 695.2
      },
      "fight_15s": {
@@ -2816,7 +2816,7 @@
       "popular": 2161.7
      },
      "sustained_30s": {
-      "best": 13226.8,
+      "best": 13649.0,
       "popular": 3888.8
      }
     }
@@ -2832,26 +2832,26 @@
       "popular": 697.8
      },
      "fight_15s": {
-      "best": 3106.4,
+      "best": 3108.3,
       "popular": 2669.1
      },
      "sustained_30s": {
-      "best": 6696.1,
+      "best": 6648.8,
       "popular": 5445.4
      }
     },
     "18000": {
      "burst_5s": {
-      "best": 2528.1,
+      "best": 2528.6,
       "popular": 936.6
      },
      "fight_15s": {
-      "best": 5888.3,
-      "popular": 3835.9
+      "best": 5890.0,
+      "popular": 3836.6
      },
      "sustained_30s": {
-      "best": 11705.2,
-      "popular": 7532.3
+      "best": 11480.6,
+      "popular": 7533.0
      }
     },
     "27000": {
@@ -2860,40 +2860,40 @@
       "popular": 1222.0
      },
      "fight_15s": {
-      "best": 10052.6,
-      "popular": 4700.6
+      "best": 9779.3,
+      "popular": 4699.7
      },
      "sustained_30s": {
-      "best": 21380.6,
-      "popular": 9502.2
+      "best": 20814.7,
+      "popular": 9501.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 6434.0,
+      "best": 6481.2,
       "popular": 1457.1
      },
      "fight_15s": {
-      "best": 15561.6,
-      "popular": 5579.3
+      "best": 15079.3,
+      "popular": 5576.0
      },
      "sustained_30s": {
-      "best": 31193.2,
-      "popular": 10726.4
+      "best": 30670.4,
+      "popular": 10710.1
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 8062.3,
-      "popular": 1465.1
+      "best": 7947.6,
+      "popular": 1442.1
      },
      "fight_15s": {
-      "best": 22681.4,
-      "popular": 6149.4
+      "best": 22751.0,
+      "popular": 6027.4
      },
      "sustained_30s": {
       "best": 44237.9,
-      "popular": 11460.2
+      "popular": 11636.9
      }
     }
    }
@@ -2918,53 +2918,53 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1919.9,
+      "best": 1911.8,
       "popular": 981.8
      },
      "fight_15s": {
-      "best": 3760.4,
+      "best": 3761.9,
       "popular": 1980.5
      },
      "sustained_30s": {
-      "best": 7091.8,
+      "best": 7094.8,
       "popular": 3608.8
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3740.9,
-      "popular": 2056.4
+      "best": 3865.3,
+      "popular": 2055.8
      },
      "fight_15s": {
-      "best": 6243.3,
-      "popular": 3769.0
+      "best": 6240.4,
+      "popular": 3768.0
      },
      "sustained_30s": {
-      "best": 11865.6,
-      "popular": 5604.2
+      "best": 11858.6,
+      "popular": 5602.4
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 6256.3,
-      "popular": 2318.9
+      "best": 6249.1,
+      "popular": 2316.6
      },
      "fight_15s": {
-      "best": 8834.8,
-      "popular": 4571.6
+      "best": 8747.5,
+      "popular": 4568.6
      },
      "sustained_30s": {
-      "best": 18203.8,
-      "popular": 7841.4
+      "best": 18167.2,
+      "popular": 7829.0
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 9288.1,
+      "best": 9164.9,
       "popular": 2971.9
      },
      "fight_15s": {
-      "best": 13920.2,
+      "best": 14310.8,
       "popular": 6845.4
      },
      "sustained_30s": {
@@ -2988,7 +2988,7 @@
       "popular": 1074.4
      },
      "sustained_30s": {
-      "best": 2634.2,
+      "best": 2602.3,
       "popular": 1901.5
      }
     },
@@ -2998,11 +2998,11 @@
       "popular": 959.3
      },
      "fight_15s": {
-      "best": 2692.2,
+      "best": 2705.7,
       "popular": 1498.6
      },
      "sustained_30s": {
-      "best": 4936.9,
+      "best": 4960.4,
       "popular": 2667.9
      }
     },
@@ -3012,26 +3012,26 @@
       "popular": 1272.6
      },
      "fight_15s": {
-      "best": 4520.5,
+      "best": 4494.6,
       "popular": 2119.7
      },
      "sustained_30s": {
-      "best": 7794.4,
+      "best": 7790.9,
       "popular": 3763.3
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 4291.2,
-      "popular": 1431.5
+      "best": 4276.2,
+      "popular": 1332.9
      },
      "fight_15s": {
-      "best": 6350.9,
-      "popular": 2513.5
+      "best": 5984.8,
+      "popular": 2236.7
      },
      "sustained_30s": {
-      "best": 10474.1,
-      "popular": 4732.4
+      "best": 10624.3,
+      "popular": 3971.2
      }
     },
     "50000": {
@@ -3040,7 +3040,7 @@
       "popular": 2271.5
      },
      "fight_15s": {
-      "best": 12068.8,
+      "best": 12002.7,
       "popular": 3597.6
      },
      "sustained_30s": {
@@ -3070,49 +3070,49 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1475.3,
-      "popular": 977.8
+      "best": 1469.1,
+      "popular": 1010.3
      },
      "fight_15s": {
-      "best": 3272.2,
-      "popular": 2103.7
+      "best": 3248.8,
+      "popular": 2179.8
      },
      "sustained_30s": {
-      "best": 5757.7,
-      "popular": 3952.9
+      "best": 5701.3,
+      "popular": 4102.9
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2146.1,
-      "popular": 1594.1
+      "best": 2144.8,
+      "popular": 1593.1
      },
      "fight_15s": {
-      "best": 5213.8,
-      "popular": 3174.3
+      "best": 5207.8,
+      "popular": 3173.0
      },
      "sustained_30s": {
-      "best": 9203.4,
-      "popular": 5803.6
+      "best": 9195.0,
+      "popular": 5801.4
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 2581.3,
-      "popular": 1891.2
+      "best": 2641.3,
+      "popular": 1887.6
      },
      "fight_15s": {
-      "best": 6925.7,
-      "popular": 3884.6
+      "best": 6811.0,
+      "popular": 3879.8
      },
      "sustained_30s": {
-      "best": 12986.5,
-      "popular": 7049.4
+      "best": 12717.5,
+      "popular": 7041.5
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 3709.8,
+      "best": 3695.6,
       "popular": 2316.3
      },
      "fight_15s": {
@@ -3120,7 +3120,7 @@
       "popular": 5887.9
      },
      "sustained_30s": {
-      "best": 19872.5,
+      "best": 19759.9,
       "popular": 12750.5
      }
     }
@@ -3132,7 +3132,7 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 1235.0,
+      "best": 1187.6,
       "popular": 525.4
      },
      "fight_15s": {
@@ -3146,57 +3146,57 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1938.9,
+      "best": 1933.3,
       "popular": 920.5
      },
      "fight_15s": {
-      "best": 4925.3,
+      "best": 4795.2,
       "popular": 3509.5
      },
      "sustained_30s": {
-      "best": 7983.1,
+      "best": 7986.2,
       "popular": 5372.0
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 2670.2,
-      "popular": 1600.6
+      "best": 2669.1,
+      "popular": 1599.9
      },
      "fight_15s": {
-      "best": 8535.8,
-      "popular": 4325.7
+      "best": 8529.6,
+      "popular": 4324.7
      },
      "sustained_30s": {
-      "best": 14436.7,
-      "popular": 6394.1
+      "best": 14421.9,
+      "popular": 6392.7
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 3180.1,
-      "popular": 1309.4
+      "best": 3241.5,
+      "popular": 1307.2
      },
      "fight_15s": {
-      "best": 11539.9,
-      "popular": 5217.7
+      "best": 11126.2,
+      "popular": 5214.1
      },
      "sustained_30s": {
-      "best": 19355.4,
-      "popular": 8189.3
+      "best": 18769.0,
+      "popular": 8177.1
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 4959.3,
+      "best": 4878.6,
       "popular": 1729.1
      },
      "fight_15s": {
-      "best": 17996.6,
+      "best": 16705.6,
       "popular": 6876.1
      },
      "sustained_30s": {
-      "best": 30869.3,
+      "best": 30120.2,
       "popular": 10449.5
      }
     }
@@ -3208,7 +3208,7 @@
    "budgets": {
     "10000": {
      "burst_5s": {
-      "best": 729.3,
+      "best": 710.8,
       "popular": 364.4
      },
      "fight_15s": {
@@ -3222,58 +3222,58 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 1695.5,
+      "best": 1627.2,
       "popular": 887.5
      },
      "fight_15s": {
-      "best": 3805.9,
+      "best": 3772.2,
       "popular": 1805.2
      },
      "sustained_30s": {
-      "best": 5436.6,
-      "popular": 3719.2
+      "best": 5438.5,
+      "popular": 3720.7
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 3759.1,
+      "best": 3702.3,
       "popular": 1231.1
      },
      "fight_15s": {
-      "best": 8501.6,
+      "best": 8499.1,
       "popular": 2837.2
      },
      "sustained_30s": {
-      "best": 10376.7,
-      "popular": 5421.0
+      "best": 10368.1,
+      "popular": 5419.0
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 5490.3,
-      "popular": 1769.2
+      "best": 5596.2,
+      "popular": 1383.4
      },
      "fight_15s": {
-      "best": 15060.5,
-      "popular": 4652.8
+      "best": 14844.6,
+      "popular": 3187.0
      },
      "sustained_30s": {
-      "best": 20482.1,
-      "popular": 9079.7
+      "best": 18615.7,
+      "popular": 6130.7
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 8583.6,
-      "popular": 2128.7
+      "best": 8351.3,
+      "popular": 1997.9
      },
      "fight_15s": {
-      "best": 22264.7,
-      "popular": 5924.7
+      "best": 21175.9,
+      "popular": 5333.9
      },
      "sustained_30s": {
-      "best": 29421.1,
-      "popular": 10002.2
+      "best": 27186.9,
+      "popular": 10177.7
      }
     }
    }
@@ -3298,49 +3298,49 @@
     },
     "18000": {
      "burst_5s": {
-      "best": 967.6,
+      "best": 968.0,
       "popular": 124.7
      },
      "fight_15s": {
-      "best": 3508.0,
+      "best": 3464.2,
       "popular": 1419.3
      },
      "sustained_30s": {
-      "best": 5588.7,
+      "best": 5574.9,
       "popular": 2939.4
      }
     },
     "27000": {
      "burst_5s": {
-      "best": 1328.5,
+      "best": 1327.9,
       "popular": 158.2
      },
      "fight_15s": {
-      "best": 5703.1,
+      "best": 5384.5,
       "popular": 2049.5
      },
      "sustained_30s": {
-      "best": 10224.9,
+      "best": 9498.6,
       "popular": 4009.8
      }
     },
     "37000": {
      "burst_5s": {
-      "best": 1659.5,
+      "best": 1657.2,
       "popular": 176.8
      },
      "fight_15s": {
-      "best": 7600.7,
+      "best": 7449.2,
       "popular": 2418.0
      },
      "sustained_30s": {
-      "best": 14026.8,
+      "best": 14659.5,
       "popular": 5342.0
      }
     },
     "50000": {
      "burst_5s": {
-      "best": 2556.5,
+      "best": 2501.0,
       "popular": 231.7
      },
      "fight_15s": {
