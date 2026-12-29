@@ -48,6 +48,7 @@ class Item:
     stat_type: dict    # property name -> MODIFIER_VALUE_* (for any property that names one)
     sections: list     # [(section_type, [property names])]
     scale: dict        # property name -> (scale class, stat type, stat_scale) for spirit-scaled values
+    event: bool = False  # an event's item the shop doesn't sell (normalize_game.py): never in a build we make
 
     def p(self, key, default=0.0):
         v = self.props.get(key)
@@ -120,7 +121,7 @@ class Game:
                     scale[k] = (rs.get("class_name"), rs.get("specific_stat_scale_type"), _num(rs.get("stat_scale")) or 0.0)
             self.items[s["id"]] = Item(s["id"], s["name"], s["class_name"], s["slot"], s["tier"], s["cost"],
                                        s["activation"], s.get("components") or [], props, innate, stat_type,
-                                       sections, scale)
+                                       sections, scale, s.get("event", False))
         self.items_by_class = {i.class_name: i for i in self.items.values()}
         self.items_by_name = {i.name.lower(): i for i in self.items.values()}
 

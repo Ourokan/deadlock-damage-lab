@@ -150,7 +150,7 @@ PINNED = [   # re-pinned 2026-10-21 for range spread (mechanics range_drift, all
     ("Paradox", "Abrams", None, 30.0, 2548.9, 1575.2),   # re-pinned 2026-11-08: Paradox real ability order + refit
     ("Venator", "Lash", "Venator (A)", 18.1, 2186.0, 921.7),
     # re-pinned 2026-12-28: the rerun's fresh ability orders (data/builds/aggregates), no sim change
-    ("Warden", "Seven", "Warden (A)", 11.3, 1849.4, 1753.9),   # re-pinned 2026-11-08: others soak barriers, trigger barrier items not always ready
+    ("Warden", "Seven", "Warden (A)", 11.3, 1849.4, 1753.9),
 ]
 
 

@@ -222,7 +222,7 @@ def candidates(limit, usage):
     caps = caps_for_limit(limit, BRACKET)
     out = []
     for it in g.items.values():
-        if it.cost <= 0 or it.cost > limit or it.class_name in EXCLUDE:
+        if it.cost <= 0 or it.cost > limit or it.event or it.class_name in EXCLUDE:
             continue
         if not (it.class_name in MODELED or it.innate):
             continue
